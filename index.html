@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yapay zekâ nasıl çalışır? | Emre Kaya</title>
+<meta name="description" content="Yapay zekâ, makine öğrenmesi ve dil modellerine sade bir Türkçe giriş. Bir dil modelinin cümleyi nasıl kurduğunu kendiniz deneyin.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231D1A33'/%3E%3Crect x='7' y='18' width='4' height='7' fill='%23E2A12B'/%3E%3Crect x='14' y='11' width='4' height='14' fill='%23E2A12B'/%3E%3Crect x='21' y='15' width='4' height='10' fill='%23E2A12B'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #E9E7F1;
+    --paper-deep: #DCD9E8;
+    --ink: #1D1A33;
+    --ink-soft: #57536F;
+    --amber: #E2A12B;
+    --amber-deep: #9A6410;
+    --line: #C3BFD6;
+    --display: "Bricolage Grotesque", system-ui, sans-serif;
+    --text: "Literata", Georgia, serif;
+    --measure: 66ch;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--text);
+    font-size: 1.125rem;
+    line-height: 1.7;
+  }
+  a { color: inherit; text-decoration-color: var(--amber); text-underline-offset: 0.2em; text-decoration-thickness: 2px; }
+  a:hover { text-decoration-color: var(--ink); }
+  :focus-visible { outline: 3px solid var(--amber-deep); outline-offset: 3px; border-radius: 4px; }
+
+  .wrap { width: min(100% - 2.5rem, 72rem); margin-inline: auto; }
+
+  /* Site header */
+  .site-head {
+    display: flex; justify-content: space-between; align-items: baseline;
+    padding-block: 1.5rem;
+    font-family: var(--display);
+  }
+  .site-head .name { font-weight: 800; font-size: 1.1rem; text-decoration: none; }
+  .site-head nav { display: flex; gap: 1.5rem; font-size: 1rem; }
+  .site-head nav a { text-decoration: none; color: var(--ink-soft); }
+  .site-head nav a:hover { color: var(--ink); }
+
+  /* Hero */
+  .hero { padding-block: 3rem 5rem; }
+  .hero h1 {
+    font-family: var(--display);
+    font-weight: 800;
+    font-size: clamp(2.75rem, 8vw, 6.5rem);
+    line-height: 0.95;
+    letter-spacing: -0.035em;
+    margin: 0 0 1.5rem;
+    max-width: 12ch;
+  }
+  .hero .lede { max-width: 54ch; font-size: 1.25rem; color: var(--ink-soft); margin: 0 0 3rem; }
+
+  /* Next-word demo */
+  .demo {
+    background: var(--ink);
+    color: var(--paper);
+    border-radius: 20px;
+    padding: clamp(1.5rem, 4vw, 3rem);
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: clamp(1.5rem, 4vw, 3.5rem);
+  }
+  .demo-text { display: flex; flex-direction: column; justify-content: space-between; }
+  .sentence {
+    font-family: var(--display);
+    font-weight: 600;
+    font-size: clamp(1.75rem, 3.6vw, 2.75rem);
+    line-height: 1.2;
+    letter-spacing: -0.015em;
+    margin: 0;
+    min-height: 3.6em;
+  }
+  .sentence .word-new { color: var(--amber); }
+  .sentence .caret {
+    display: inline-block; width: 0.08em; height: 0.95em; margin-left: 0.12em;
+    background: var(--amber); vertical-align: -0.1em;
+    animation: blink 1.1s steps(1) infinite;
+  }
+  @keyframes blink { 50% { opacity: 0; } }
+  .demo-note { color: #B9B5CF; font-size: 1rem; margin: 1.5rem 0 0; max-width: 46ch; }
+
+  .cands h2 {
+    font-family: var(--display); font-weight: 600; font-size: 1.05rem;
+    margin: 0 0 1rem; color: #CFCBE2;
+  }
+  .cand-list { list-style: none; margin: 0 0 1.5rem; padding: 0; display: grid; gap: 0.5rem; }
+  .cand {
+    width: 100%;
+    display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 0.25rem 1rem;
+    background: transparent; color: var(--paper);
+    border: 1px solid #3A3658; border-radius: 10px;
+    padding: 0.6rem 0.8rem;
+    font: inherit; font-size: 1.05rem; text-align: left; cursor: pointer;
+  }
+  .cand:hover { border-color: var(--amber); }
+  .cand .pct { font-family: var(--display); font-variant-numeric: tabular-nums; color: #CFCBE2; }
+  .cand .bar { grid-column: 1 / -1; height: 6px; background: #2C2848; border-radius: 3px; overflow: hidden; }
+  .cand .bar span { display: block; height: 100%; background: var(--amber); border-radius: 3px; transition: width 0.35s ease; }
+
+  .controls { display: grid; gap: 1rem; }
+  .temp label { display: flex; justify-content: space-between; font-family: var(--display); font-size: 1rem; color: #CFCBE2; }
+  .temp input { width: 100%; accent-color: var(--amber); }
+  .temp small { display: block; color: #9792B3; font-size: 0.9rem; line-height: 1.5; }
+  .btns { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+  .btn {
+    font-family: var(--display); font-weight: 600; font-size: 1rem;
+    border-radius: 999px; padding: 0.65rem 1.15rem; cursor: pointer;
+    border: 1px solid var(--amber); background: var(--amber); color: var(--ink);
+  }
+  .btn.ghost { background: transparent; color: var(--paper); border-color: #4A4670; }
+  .btn:hover { filter: brightness(1.08); }
+  .btn.ghost:hover { border-color: var(--paper); }
+
+  /* Content sections */
+  section.block { padding-block: 4.5rem; border-top: 1px solid var(--line); }
+  .block h2 {
+    font-family: var(--display); font-weight: 800;
+    font-size: clamp(2rem, 4.5vw, 3.25rem); line-height: 1.05; letter-spacing: -0.025em;
+    margin: 0 0 1.5rem; max-width: 20ch;
+  }
+  .block p { max-width: var(--measure); margin: 0 0 1.1rem; }
+  .split { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center; }
+
+  /* Nested diagram */
+  .nest { width: 100%; max-width: 30rem; height: auto; display: block; margin-inline: auto; }
+  .nest text { font-family: var(--display); fill: var(--ink); }
+
+  /* Learning steps */
+  .steps { list-style: none; counter-reset: step; padding: 0; margin: 2rem 0 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; }
+  .steps li { counter-increment: step; }
+  .steps li::before {
+    content: counter(step);
+    display: block; font-family: var(--display); font-weight: 800; font-size: 3rem; line-height: 1;
+    color: var(--amber-deep); margin-bottom: 0.75rem;
+  }
+  .steps h3 { font-family: var(--display); font-weight: 600; font-size: 1.25rem; margin: 0 0 0.4rem; }
+  .steps p { font-size: 1rem; color: var(--ink-soft); margin: 0; }
+
+  /* Timeline */
+  .timeline { list-style: none; padding: 0; margin: 2rem 0 0; max-width: 52rem; }
+  .timeline li { display: grid; grid-template-columns: 6rem 1fr; gap: 1.5rem; padding-block: 1.1rem; border-bottom: 1px solid var(--line); }
+  .timeline li:last-child { border-bottom: 0; }
+  .timeline .yr { font-family: var(--display); font-weight: 800; font-size: 1.6rem; line-height: 1.2; font-variant-numeric: tabular-nums; }
+  .timeline h3 { font-family: var(--display); font-weight: 600; font-size: 1.2rem; margin: 0 0 0.2rem; }
+  .timeline p { margin: 0; color: var(--ink-soft); font-size: 1rem; }
+
+  /* Glossary */
+  .glossary { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2rem 3rem; margin: 2rem 0 0; }
+  .glossary dt { font-family: var(--display); font-weight: 600; font-size: 1.25rem; }
+  .glossary dd { margin: 0.25rem 0 0; color: var(--ink-soft); font-size: 1rem; max-width: 46ch; }
+
+  /* Cautions */
+  .cautions { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; margin-top: 2rem; }
+  .caution { background: var(--paper-deep); border-radius: 14px; padding: 1.5rem; }
+  .caution h3 { font-family: var(--display); font-weight: 600; font-size: 1.25rem; margin: 0 0 0.5rem; }
+  .caution p { font-size: 1rem; margin: 0; color: var(--ink-soft); }
+
+  footer { padding-block: 3rem; border-top: 1px solid var(--line); font-family: var(--display); color: var(--ink-soft); font-size: 1rem; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem; }
+
+  @media (max-width: 860px) {
+    .demo, .split { grid-template-columns: 1fr; }
+    .sentence { min-height: 2.5em; }
+    .steps { grid-template-columns: 1fr 1fr; }
+    .cautions { grid-template-columns: 1fr; }
+    .glossary { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 520px) {
+    .site-head nav { display: none; }
+    .steps { grid-template-columns: 1fr; }
+    .timeline li { grid-template-columns: 4.5rem 1fr; gap: 1rem; }
+    .timeline .yr { font-size: 1.3rem; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .sentence .caret { animation: none; }
+    .cand .bar span { transition: none; }
+  }
+</style>
+</head>
+<body>
+
+<header class="wrap site-head">
+  <a class="name" href="/">Emre Kaya</a>
+  <nav aria-label="Bölümler">
+    <a href="#kavramlar">Kavramlar</a>
+    <a href="#tarihce">Tarihçe</a>
+    <a href="#sozluk">Sözlük</a>
+  </nav>
+</header>
+
+<main>
+  <section class="wrap hero">
+    <h1>Bir sonraki kelime ne?</h1>
+    <p class="lede">Sohbet eden yapay zekâlar metni tek tek kelime tahmin ederek yazar. Aşağıdaki küçük modelle bunu kendiniz deneyin, sonra perde arkasına birlikte bakalım.</p>
+
+    <div class="demo">
+      <div class="demo-text">
+        <p class="sentence" id="sentence" aria-live="polite"></p>
+        <p class="demo-note">Bu, birkaç düzine kelimelik bir oyuncak model. Gerçek dil modelleri aynı işi milyarlarca parametreyle ve on binlerce kelimelik bir sözlük üzerinden yapar.</p>
+      </div>
+      <div class="cands">
+        <h2 id="cand-title">Model sıradaki kelime için şunları düşünüyor</h2>
+        <ul class="cand-list" id="cands" aria-labelledby="cand-title"></ul>
+        <div class="controls">
+          <div class="temp">
+            <label for="temp"><span>Sıcaklık</span><output id="temp-out" for="temp">1,0</output></label>
+            <input type="range" id="temp" min="0.2" max="2" step="0.1" value="1">
+            <small>Düşük sıcaklık en olası kelimeye yaslanır, yüksek sıcaklık şaşırtıcı seçimlere kapı açar.</small>
+          </div>
+          <div class="btns">
+            <button class="btn" id="sample" type="button">Model seçsin</button>
+            <button class="btn ghost" id="reset" type="button">Baştan başla</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="kavramlar">
+    <div class="wrap split">
+      <div>
+        <h2>Yapay zekâ, makine öğrenmesi, derin öğrenme</h2>
+        <p>Bu üç terim sık sık birbirinin yerine kullanılır ama iç içe geçmiş halkalar gibidir.</p>
+        <p><strong>Yapay zekâ</strong>, bilgisayarlara insan zekâsı gerektiren işleri yaptırma çabasının genel adıdır. Elle yazılmış kurallarla çalışan eski satranç programları da buna dahildir.</p>
+        <p><strong>Makine öğrenmesi</strong>, kuralları tek tek yazmak yerine bilgisayarın örneklerden öğrenmesidir. Binlerce spam e-postayı görüp yenisini tanıyan filtre buna örnektir.</p>
+        <p><strong>Derin öğrenme</strong> ise çok katmanlı yapay sinir ağlarıyla yapılan makine öğrenmesidir. Bugünkü görüntü tanıma, ses tanıma ve sohbet botlarının çoğu bunun üzerine kuruludur.</p>
+      </div>
+      <svg class="nest" viewBox="0 0 400 400" role="img" aria-labelledby="nest-title">
+        <title id="nest-title">Derin öğrenme, makine öğrenmesinin; makine öğrenmesi de yapay zekânın içinde yer alır.</title>
+        <circle cx="200" cy="200" r="190" fill="#DCD9E8"/>
+        <circle cx="200" cy="245" r="140" fill="#C3BFD6"/>
+        <circle cx="200" cy="290" r="88" fill="#1D1A33"/>
+        <text x="200" y="52" text-anchor="middle" font-size="22" font-weight="800">Yapay zekâ</text>
+        <text x="200" y="148" text-anchor="middle" font-size="20" font-weight="600">Makine öğrenmesi</text>
+        <text x="200" y="296" text-anchor="middle" font-size="19" font-weight="600" style="fill:#E2A12B">Derin öğrenme</text>
+      </svg>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="wrap">
+      <h2>Bir model nasıl öğrenir?</h2>
+      <p>İster spam filtresi olsun ister dil modeli, öğrenme süreci kabaca aynı dört adımdan geçer.</p>
+      <ol class="steps">
+        <li>
+          <h3>Veri toplanır</h3>
+          <p>Model neyi öğrenecekse ondan bol miktarda örnek gerekir: metinler, fotoğraflar, ses kayıtları.</p>
+        </li>
+        <li>
+          <h3>Tahmin yapılır</h3>
+          <p>Model bir örneğe bakar ve bir tahminde bulunur. Başta tahminleri neredeyse rastgeledir.</p>
+        </li>
+        <li>
+          <h3>Hata ölçülür</h3>
+          <p>Tahmin doğru cevapla karşılaştırılır ve ne kadar yanıldığı bir sayıyla ifade edilir.</p>
+        </li>
+        <li>
+          <h3>Ayar yapılır</h3>
+          <p>Modelin içindeki sayılar hatayı azaltacak yönde biraz değiştirilir. Bu döngü milyonlarca kez tekrarlanır.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="block" id="tarihce">
+    <div class="wrap">
+      <h2>Kısa bir tarihçe</h2>
+      <p>Yapay zekâ yeni bir fikir değil. Bugünkü sıçrama, yetmiş yılı aşkın bir birikimin üzerine geldi.</p>
+      <ol class="timeline">
+        <li><span class="yr">1950</span><div><h3>Turing'in sorusu</h3><p>Alan Turing "Makineler düşünebilir mi?" sorusunu sorar ve bugün Turing testi olarak bilinen deneyi önerir.</p></div></li>
+        <li><span class="yr">1956</span><div><h3>Alanın doğuşu</h3><p>Dartmouth'taki yaz çalıştayında "yapay zekâ" terimi ilk kez bir araştırma alanının adı olarak kullanılır.</p></div></li>
+        <li><span class="yr">1997</span><div><h3>Deep Blue</h3><p>IBM'in satranç bilgisayarı, dünya şampiyonu Garri Kasparov'u bir maçta yener.</p></div></li>
+        <li><span class="yr">2012</span><div><h3>Derin öğrenme patlaması</h3><p>AlexNet adlı sinir ağı, görüntü tanıma yarışmasında rakiplerini büyük farkla geride bırakır.</p></div></li>
+        <li><span class="yr">2016</span><div><h3>AlphaGo</h3><p>DeepMind'ın programı, satrançtan çok daha karmaşık olan Go oyununda dünyanın en iyi oyuncularından Lee Sedol'u yener.</p></div></li>
+        <li><span class="yr">2017</span><div><h3>Transformer mimarisi</h3><p>"Attention Is All You Need" makalesi, bugünkü büyük dil modellerinin temelini oluşturan mimariyi tanıtır.</p></div></li>
+        <li><span class="yr">2022</span><div><h3>Sohbet botları herkesin elinde</h3><p>ChatGPT'nin yayınlanmasıyla büyük dil modelleri kısa sürede yüz milyonlarca kişinin günlük aracı olur.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="block" id="sozluk">
+    <div class="wrap">
+      <h2>Küçük bir sözlük</h2>
+      <dl class="glossary">
+        <div><dt>Model</dt><dd>Verilerden öğrenilmiş, girdiyi alıp bir çıktı üreten matematiksel yapı.</dd></div>
+        <div><dt>Parametre</dt><dd>Modelin içinde eğitim sırasında ayarlanan sayılar. Büyük dil modellerinde bunlar milyarlarcadır.</dd></div>
+        <div><dt>Token</dt><dd>Dil modellerinin metni böldüğü küçük parçalar. Bir token bir kelime, bir hece ya da tek bir harf olabilir.</dd></div>
+        <div><dt>Eğitim</dt><dd>Modelin örneklere bakıp parametrelerini hatasını azaltacak şekilde güncellediği süreç.</dd></div>
+        <div><dt>Sıcaklık</dt><dd>Modelin bir sonraki kelimeyi seçerken ne kadar risk alacağını belirleyen ayar. Yukarıdaki demoda deneyebilirsiniz.</dd></div>
+        <div><dt>Halüsinasyon</dt><dd>Modelin kulağa inandırıcı gelen ama gerçekte yanlış ya da uydurma bir bilgi üretmesi.</dd></div>
+        <div><dt>Bağlam penceresi</dt><dd>Bir dil modelinin bir seferde dikkate alabildiği en uzun metin miktarı.</dd></div>
+        <div><dt>İnce ayar</dt><dd>Önceden eğitilmiş bir modelin belirli bir iş için daha küçük ve özel bir veriyle yeniden eğitilmesi.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="wrap">
+      <h2>Kullanırken aklınızda olsun</h2>
+      <p>Yapay zekâ güçlü bir araç ama her araç gibi sınırları var.</p>
+      <div class="cautions">
+        <div class="caution">
+          <h3>Emin görünür, yanılabilir</h3>
+          <p>Model en olası kelimeyi seçer, en doğru bilgiyi değil. Önemli bilgileri güvenilir bir kaynaktan doğrulayın.</p>
+        </div>
+        <div class="caution">
+          <h3>Verisindeki önyargıyı taşır</h3>
+          <p>Model öğrendiği metinlerdeki önyargıları tekrar edebilir. Sonuçlara eleştirel gözle bakın.</p>
+        </div>
+        <div class="caution">
+          <h3>Paylaştığınız şeye dikkat edin</h3>
+          <p>Şifre, kimlik numarası ya da başkasına ait özel bilgileri sohbet botlarına yazmayın.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">
+  <span>Emre Kaya, 2026</span>
+  <a href="https://github.com/emre1132">GitHub'da emre1132</a>
+</footer>
+
+<script>
+(() => {
+  // Oyuncak dil modeli: son kelimeye göre bir sonraki kelimenin olasılıkları.
+  const model = {
+    "zekâ":        { "verilerden": .34, "bugün": .26, "insanların": .22, "bazen": .18 },
+    "verilerden":  { "öğrenir": .5, "örüntüler": .3, "anlam": .2 },
+    "öğrenir":     { ".": .45, "ve": .35, "ama": .2 },
+    "örüntüler":   { "çıkarır": .7, "bulur": .3 },
+    "anlam":       { "çıkarır": 1 },
+    "çıkarır":     { ".": .6, "ve": .4 },
+    "bulur":       { ".": .6, "ve": .4 },
+    "bugün":       { "her": .4, "birçok": .35, "telefonlarda": .25 },
+    "her":         { "yerde": .7, "gün": .3 },
+    "yerde":       { "kullanılıyor": .85, ".": .15 },
+    "gün":         { "gelişiyor": 1 },
+    "birçok":      { "alanda": .6, "işi": .4 },
+    "alanda":      { "kullanılıyor": .7, "gelişiyor": .3 },
+    "işi":         { "hızlandırıyor": .6, "kolaylaştırıyor": .4 },
+    "telefonlarda":{ "çalışıyor": .6, "kullanılıyor": .4 },
+    "kullanılıyor":{ ".": .6, "ve": .4 },
+    "gelişiyor":   { ".": .6, "ve": .4 },
+    "çalışıyor":   { ".": .6, "ve": .4 },
+    "hızlandırıyor":{ ".": .6, "ve": .4 },
+    "kolaylaştırıyor":{ ".": .6, "ve": .4 },
+    "insanların":  { "işini": .5, "sorularını": .5 },
+    "işini":       { "kolaylaştırıyor": .7, "hızlandırıyor": .3 },
+    "sorularını":  { "yanıtlar": .7, "anlar": .3 },
+    "yanıtlar":    { ".": .4, "ama": .35, "ve": .25 },
+    "anlar":       { ".": .4, "ama": .35, "ve": .25 },
+    "bazen":       { "yanılır": .6, "uydurur": .4 },
+    "yanılır":     { ".": .5, "ama": .2, "ve": .3 },
+    "uydurur":     { ".": .7, "ve": .3 },
+    "ve":          { "bazen": .3, "birçok": .25, "verilerden": .25, "her": .2 },
+    "ama":         { "bazen": .55, "her": .45 }
+  };
+  const START = ["Yapay", "zekâ"];
+  const MAX_WORDS = 14;
+
+  const sentenceEl = document.getElementById("sentence");
+  const candsEl = document.getElementById("cands");
+  const tempEl = document.getElementById("temp");
+  const tempOut = document.getElementById("temp-out");
+  const sampleBtn = document.getElementById("sample");
+  const resetBtn = document.getElementById("reset");
+
+  let words = [...START];
+  let lastAdded = -1;
+
+  const finished = () => words[words.length - 1] === ".";
+
+  function candidates() {
+    if (finished()) return [];
+    const last = words[words.length - 1];
+    let dist = model[last] || { ".": 1 };
+    if (words.length >= MAX_WORDS) dist = { ".": 1 };
+    const t = parseFloat(tempEl.value);
+    const entries = Object.entries(dist).map(([w, p]) => [w, Math.pow(p, 1 / t)]);
+    const sum = entries.reduce((s, [, p]) => s + p, 0);
+    return entries.map(([w, p]) => ({ word: w, p: p / sum })).sort((a, b) => b.p - a.p);
+  }
+
+  function renderSentence() {
+    sentenceEl.textContent = "";
+    words.forEach((w, i) => {
+      if (w === ".") { sentenceEl.append("."); return; }
+      if (i > 0) sentenceEl.append(" ");
+      if (i === lastAdded) {
+        const s = document.createElement("span");
+        s.className = "word-new";
+        s.textContent = w;
+        sentenceEl.append(s);
+      } else {
+        sentenceEl.append(w);
+      }
+    });
+    if (!finished()) {
+      const c = document.createElement("span");
+      c.className = "caret";
+      c.setAttribute("aria-hidden", "true");
+      sentenceEl.append(c);
+    }
+  }
+
+  const label = (w) => (w === "." ? "nokta (cümleyi bitir)" : w);
+  const pct = (p) => "%" + Math.round(p * 100);
+
+  function renderCands() {
+    const list = candidates();
+    candsEl.textContent = "";
+    if (!list.length) {
+      const li = document.createElement("li");
+      li.textContent = "Cümle bitti. Yeni bir cümle için Baştan başla'ya basın.";
+      li.style.color = "#CFCBE2";
+      candsEl.append(li);
+      sampleBtn.disabled = true;
+      sampleBtn.style.opacity = .5;
+      return;
+    }
+    sampleBtn.disabled = false;
+    sampleBtn.style.opacity = 1;
+    list.forEach(({ word, p }) => {
+      const li = document.createElement("li");
+      const b = document.createElement("button");
+      b.type = "button";
+      b.className = "cand";
+      b.setAttribute("aria-label", `${label(word)}, olasılık ${pct(p)}. Bu kelimeyi ekle`);
+      const w = document.createElement("span"); w.textContent = label(word);
+      const n = document.createElement("span"); n.className = "pct"; n.textContent = pct(p);
+      const bar = document.createElement("span"); bar.className = "bar";
+      const fill = document.createElement("span"); fill.style.width = "0%";
+      bar.append(fill);
+      b.append(w, n, bar);
+      b.addEventListener("click", () => add(word));
+      li.append(b);
+      candsEl.append(li);
+      requestAnimationFrame(() => { fill.style.width = (p * 100).toFixed(1) + "%"; });
+    });
+  }
+
+  function add(word) {
+    words.push(word);
+    lastAdded = words.length - 1;
+    render();
+  }
+
+  function sample() {
+    const list = candidates();
+    if (!list.length) return;
+    let r = Math.random();
+    for (const c of list) { r -= c.p; if (r <= 0) return add(c.word); }
+    add(list[list.length - 1].word);
+  }
+
+  function render() { renderSentence(); renderCands(); }
+
+  tempEl.addEventListener("input", () => {
+    tempOut.textContent = parseFloat(tempEl.value).toFixed(1).replace(".", ",");
+    renderCands();
+  });
+  sampleBtn.addEventListener("click", sample);
+  resetBtn.addEventListener("click", () => { words = [...START]; lastAdded = -1; render(); });
+
+  render();
+})();
+</script>
+</body>
+</html>
