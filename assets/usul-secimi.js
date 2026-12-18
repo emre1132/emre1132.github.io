@@ -1,11 +1,7 @@
 // Karar türü seçimi ve tatil verisi uyarısı.
-// "Kısa karar / tefhim (7 gün)" ön ayarı sitede gösterilmez: 7188 s. Kanun'dan bu yana CMK 273/1 istinaf
-// süresi 2 haftadır. Yüzüne karşı açıklanan hükümde "Gerekçeli karar" + "Tefhim" tebliğ türünü kullanın.
-const SITEDE_GIZLI_USUL = ["kisa_karar_tefhim"];
 
 function usulSeceneklerini(select, elleDahil) {
   const ops = Object.entries(USUL_TURLERI)
-    .filter(([k]) => !SITEDE_GIZLI_USUL.includes(k))
     .map(([k, v]) => `<option value="${k}">${esc(v.etiket)} · ${v.sure_value} ${v.sure_birim}</option>`);
   if (elleDahil) ops.push(`<option value="elle">Süreyi elle gireceğim</option>`);
   select.innerHTML = ops.join("");
