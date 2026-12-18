@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gecikmeli yargı kontrolü | Kalem araçları</title>
+<meta name="description" content="Dosyanın açılışından bu yana geçen süreyi ve 36 aylık (ya da seçtiğiniz) eşiği aşıp aşmadığını hesaplar.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;700&family=Spectral:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="ust"><div class="kap">
+  <a class="marka" href="./">Kalem araçları</a>
+  <nav aria-label="Ana menü">
+    <a href="kesinlesme.html">Kesinleşme ve süre</a>
+    <a href="gecikmeli-yargi.html" aria-current="page">Gecikmeli yargı</a>
+    <a href="is-cetveli.html">Hâkim iş cetveli</a>
+    <a href="teftis-rehberi.html">Teftiş rehberi</a>
+    <a href="baglantilar.html">Bağlantılar</a>
+  </nav>
+</div></header>
+
+<main class="kap">
+  <h1>Gecikmeli yargı kontrolü</h1>
+  <p class="giris">Dosyanın ilk açılışından referans tarihine kadar geçen süreyi bulur ve eşiği aşıp aşmadığını gösterir.
+    Eşik tarihinin kendisi aşım sayılmaz; aşım, eşik tarihinden sonraki günden başlar.</p>
+
+  <div class="sekmeler" role="tablist">
+    <button role="tab" aria-selected="true" aria-controls="tek" id="sekme-tek">Tek dosya</button>
+    <button role="tab" aria-selected="false" aria-controls="liste" id="sekme-liste">Liste</button>
+  </div>
+
+  <div class="panel" style="margin-bottom:22px">
+    <div class="yan" style="max-width:640px">
+      <div><label for="ref">Referans tarihi <span class="ipucu">Genellikle bildirim dönemi sonu.</span></label><input type="date" id="ref"></div>
+      <div><label for="ay">Eşik (ay)</label><input type="number" id="ay" min="0" max="1200" value="36"></div>
+      <div><label for="gun">+ gün</label><input type="number" id="gun" min="0" max="366" value="0"></div>
+    </div>
+  </div>
+
+  <section id="tek" role="tabpanel" aria-labelledby="sekme-tek">
+    <div class="arac">
+      <form class="panel" id="f-tek" novalidate>
+        <label for="ilk">İlk açılış tarihi <span class="ipucu">Dosya önceki bir esastan geldiyse ilk esasın açılışı. Yoksa boş bırakın.</span></label>
+        <input type="date" id="ilk">
+        <label for="acilis">Mevcut esasın açılış tarihi</label>
+        <input type="date" id="acilis">
+        <label for="karar">Karar tarihi <span class="ipucu">Karar verildiyse süre karar gününde durur.</span></label>
+        <input type="date" id="karar">
+        <button class="dugme" type="submit">Kontrol et</button>
+      </form>
+      <div id="t-sonuc" aria-live="polite"><p class="bos">Geçen süre ve eşik tarihi burada görünür.</p></div>
+    </div>
+  </section>
+
+  <section id="liste" role="tabpanel" aria-labelledby="sekme-liste" hidden>
+    <div class="arac">
+      <form class="panel" id="f-liste" novalidate>
+        <label for="metin">Her satıra bir dosya
+          <span class="ipucu">Biçim: <code>etiket ; açılış tarihi ; karar tarihi</code>. Etiket ve karar tarihi isteğe bağlıdır.
+          Excel’den iki sütunu kopyalayıp yapıştırabilirsiniz.</span></label>
+        <textarea id="metin" spellcheck="false" placeholder="Dosya 1 ; 14.03.2022&#10;Dosya 2 ; 02.11.2023 ; 05.06.2025&#10;01.07.2021"></textarea>
+        <button class="dugme" type="submit">Listeyi kontrol et</button>
+      </form>
+      <div id="l-sonuc" aria-live="polite"><p class="bos">Eşiği aşan dosyalar en üstte, aşım gününe göre sıralanır.</p></div>
+    </div>
+  </section>
+
+  <div class="not">Hesap, Mahkeme Dosya Takip programının derdest modülüyle aynıdır: başlangıç ilk açılış tarihi, yoksa mevcut esasın
+    açılışıdır; karar verilmiş dosya karar tarihinde süre dışına çıkar. Programla 4.000 rastgele senaryoda aynı sonucu verdiği sınanmıştır.</div>
+</main>
+
+<footer class="alt"><div class="kap">
+  <p>Hesaplar yalnızca tarayıcınızda yapılır; girdiğiniz bilgiler hiçbir sunucuya gönderilmez ve kaydedilmez.</p>
+  <p>Listede esas numarası yerine kendi etiketinizi kullanabilirsiniz. Taraf adı ya da kimlik bilgisi girmeyin.</p>
+  <p>emrekaya.tech</p>
+</div></footer>
+
+<script src="assets/kesinlesme-motor.js"></script>
+<script src="assets/coklu-taraf.js"></script>
+<script src="assets/derdest.js"></script>
+<script src="assets/ortak.js"></script>
+<script>
+sekmeleriKur(document);
+$("#ref").value = bugunIso();
+const ayar = () => {
+  const ref = $("#ref").value, ay = parseInt($("#ay").value, 10), gun = parseInt($("#gun").value || "0", 10);
+  if (!ref) throw new Error("Referans tarihini girin.");
+  if (!(ay >= 0 && ay <= 1200) || !(gun >= 0 && gun <= 366)) throw new Error("Eşik 0–1200 ay ve 0–366 gün olmalı.");
+  return { ref, ay, gun };
+};
+const esikMetni = (a) => `${a.ay} ay${a.gun ? ` ${a.gun} gün` : ""}`;
+const durumRozet = (r) => `<span class="durum ${r.gec ? "gec" : r.durum === "Derdest" ? "derdest" : "diger"}">${esc(r.durum)}</span>`;
+
+$("#f-tek").addEventListener("submit", (e) => {
+  e.preventDefault();
+  const kutu = $("#t-sonuc");
+  try {
+    const a = ayar();
+    const r = derdestHesap({ ilk: $("#ilk").value, acilis: $("#acilis").value, karar: $("#karar").value }, a.ref, a.ay, a.gun);
+    if (!r.baslangic) throw new Error("Açılış tarihini girin.");
+    let h = r.gec
+      ? muhur("Eşik aşıldı", r.esik, `eşik tarihi · ${r.gecgun} gün aşım`)
+      : `<p>${durumRozet(r)}</p>`;
+    h += `<table><tbody>
+      <tr><th>Başlangıç</th><td>${trTarih(r.baslangic)}</td></tr>
+      <tr><th>Geçen süre</th><td>${esc(r.sure)}</td></tr>
+      <tr><th>Eşik (${esc(esikMetni(a))})</th><td>${trTarih(r.esik)}</td></tr>
+      <tr><th>Durum</th><td>${durumRozet(r)}</td></tr></tbody></table>`;
+    const uyarilar = r.hata.filter((x) => x !== "Açılış tarihi eksik");
+    if (uyarilar.length) h += kontrolListesi(uyarilar.map((m) => ({ seviye: "UYARI", mesaj: m })));
+    kutu.innerHTML = h;
+  } catch (err) { kutu.innerHTML = `<p class="hata-yazi">${esc(err.message)}</p>`; }
+});
+
+let sonListe = [];
+$("#f-liste").addEventListener("submit", (e) => {
+  e.preventDefault();
+  const kutu = $("#l-sonuc");
+  try {
+    const a = ayar();
+    const hatali = [];
+    const kayit = $("#metin").value.split(/\r?\n/).map((s) => s.trim()).filter(Boolean).map((satir, i) => {
+      const p = satir.split(/\s*[;\t]\s*/).filter((x) => x !== "");
+      const tarihMi = (x) => ksParseStrict(x);
+      let etiket = `Satır ${i + 1}`, ac, kar;
+      if (p.length && !tarihMi(p[0])) etiket = p.shift();
+      ac = p[0] ? tarihMi(p[0]) : null;
+      kar = p[1] ? tarihMi(p[1]) : null;
+      if (!ac || (p[1] && !kar)) { hatali.push(`${i + 1}. satır okunamadı: ${satir.slice(0, 60)}`); return null; }
+      const r = derdestHesap({ acilis: isoTarih(ac), karar: kar ? isoTarih(kar) : "" }, a.ref, a.ay, a.gun);
+      return { etiket, ...r };
+    }).filter(Boolean);
+    if (!kayit.length && !hatali.length) throw new Error("Listeye en az bir satır girin.");
+    kayit.sort((x, y) => (y.gec - x.gec) || (y.gecgun - x.gecgun) || x.baslangic.localeCompare(y.baslangic));
+    sonListe = kayit;
+    const gec = kayit.filter((r) => r.gec).length;
+    kutu.innerHTML = (gec ? muhur("Eşiği aşan", a.ref, `${gec} / ${kayit.length} dosya · ${esikMetni(a)}`).replace(/<span class="tarih">[^<]*<\/span>/, `<span class="tarih">${gec}</span>`)
+        : `<p><span class="durum derdest">Eşiği aşan dosya yok</span> · ${kayit.length} dosya</p>`) +
+      (hatali.length ? kontrolListesi(hatali.map((m) => ({ seviye: "HATA", mesaj: m }))) : "") +
+      `<div class="tablo-kap"><table><thead><tr><th>Etiket</th><th>Başlangıç</th><th>Geçen süre</th><th>Eşik tarihi</th><th class="s">Aşım (gün)</th><th>Durum</th></tr></thead><tbody>` +
+      kayit.map((r) => `<tr><td>${esc(r.etiket)}</td><td>${trTarih(r.baslangic)}</td><td>${esc(r.sure)}</td><td>${trTarih(r.esik)}</td><td class="s">${r.gec ? r.gecgun : ""}</td><td>${durumRozet(r)}</td></tr>`).join("") +
+      `</tbody></table></div><button class="dugme ikincil kucuk" type="button" id="csv">CSV olarak indir</button>`;
+    $("#csv").addEventListener("click", () => {
+      const sat = [["Etiket", "Başlangıç", "Geçen süre", "Eşik tarihi", "Aşım (gün)", "Durum"],
+        ...sonListe.map((r) => [r.etiket, trTarih(r.baslangic), r.sure, trTarih(r.esik), r.gec ? r.gecgun : "", r.durum])];
+      const csv = "﻿" + sat.map((s) => s.map((x) => `"${String(x).replace(/"/g, '""')}"`).join(";")).join("\r\n");
+      const u = URL.createObjectURL(new Blob([csv], { type: "text/csv;charset=utf-8" }));
+      Object.assign(document.createElement("a"), { href: u, download: `gecikmeli-yargi-${a.ref}.csv` }).click();
+      setTimeout(() => URL.revokeObjectURL(u), 1000);
+    });
+  } catch (err) { kutu.innerHTML = `<p class="hata-yazi">${esc(err.message)}</p>`; }
+});
+</script>
+</body>
+</html>

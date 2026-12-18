@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kesinleşme ve süre hesabı | Kalem araçları</title>
+<meta name="description" content="Tebliğ tarihinden son gün ve kesinleşme tarihi: resmî tatil, arife, adlî tatil, elektronik tebligat ve çok taraflı dosyalar.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;700&family=Spectral:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="ust"><div class="kap">
+  <a class="marka" href="./">Kalem araçları</a>
+  <nav aria-label="Ana menü">
+    <a href="kesinlesme.html" aria-current="page">Kesinleşme ve süre</a>
+    <a href="gecikmeli-yargi.html">Gecikmeli yargı</a>
+    <a href="is-cetveli.html">Hâkim iş cetveli</a>
+    <a href="teftis-rehberi.html">Teftiş rehberi</a>
+    <a href="baglantilar.html">Bağlantılar</a>
+  </nav>
+</div></header>
+
+<main class="kap">
+  <h1>Kesinleşme ve süre hesabı</h1>
+  <p class="giris">Tebliğ tarihinden son günü ve kesinleşme tarihini bulur. Son gün hafta sonuna, resmî tatile ya da
+    arifeye denk gelirse izleyen iş gününe, adlî tatile denk gelirse tatil bitimine uzatılır. Her adım gerekçesiyle gösterilir.</p>
+
+  <div class="sekmeler" role="tablist">
+    <button role="tab" aria-selected="true" aria-controls="tek" id="sekme-tek">Tek tebliğ</button>
+    <button role="tab" aria-selected="false" aria-controls="coklu" id="sekme-coklu">Birden çok taraf</button>
+  </div>
+
+  <section id="tek" role="tabpanel" aria-labelledby="sekme-tek">
+    <div class="arac">
+      <form class="panel" id="f-tek" novalidate>
+        <label for="t-tarih">Tebliğ tarihi
+          <span class="ipucu">Elektronik tebligatta adrese ulaştığı tarihi girin; 5 gün eklenir.</span></label>
+        <input type="date" id="t-tarih" required>
+        <label for="t-tur">Tebliğ türü</label>
+        <select id="t-tur"></select>
+        <label for="t-usul">Karar türü</label>
+        <select id="t-usul"></select>
+        <div id="t-elle" hidden></div>
+        <button class="dugme" type="submit">Hesapla</button>
+      </form>
+      <div id="t-sonuc" aria-live="polite"><p class="bos">Sonuç, takvim şeridi ve hesabın adımları burada görünür.</p></div>
+    </div>
+  </section>
+
+  <section id="coklu" role="tabpanel" aria-labelledby="sekme-coklu" hidden>
+    <form class="panel" id="f-coklu" novalidate>
+      <p style="margin-top:0">Her taraf için tebliğ tarihini girin. Dosya, en son kesinleşen tarafla kesinleşir.
+        Kanun yoluna başvuran tarafı işaretleyin; o taraf süre takibinin dışında kalır.</p>
+      <div class="not uyari" style="margin-top:0">Taraf sütununa gerçek ad yazmayın; “Sanık 1”, “Katılan” gibi sıfat yeterlidir.</div>
+      <div class="tablo-kap">
+        <table>
+          <thead><tr><th>Taraf</th><th>Tebliğ tarihi</th><th>Tebliğ türü</th><th>Kanun yoluna başvurdu</th><th><span class="gizli">Sil</span></th></tr></thead>
+          <tbody id="c-satirlar"></tbody>
+        </table>
+      </div>
+      <button class="dugme ikincil kucuk" type="button" id="c-ekle">Taraf ekle</button>
+      <div class="yan" style="max-width:720px">
+        <div><label for="c-usul">Karar türü</label><select id="c-usul"></select></div>
+      </div>
+      <div id="c-elle" hidden style="max-width:720px"></div>
+      <button class="dugme" type="submit">Dosyanın kesinleşmesini hesapla</button>
+    </form>
+    <div id="c-sonuc" aria-live="polite" style="margin-top:24px"></div>
+  </section>
+
+  <h2>Hesabın dayandığı kurallar</h2>
+  <details><summary>Sürenin başlangıcı ve bitişi</summary>
+    <p>Gün olarak belirlenen sürede tebliğ günü sayılmaz; hafta ve ay olarak belirlenen süre, başlangıç gününe karşılık gelen günün
+      bitiminde sona erer. Kesinleşme tarihi son günden bir sonraki gündür.</p></details>
+  <details><summary>Tatil ve arife</summary>
+    <p>Son gün hafta sonuna, resmî tatile ya da yarım gün tatil olan arifeye rastlarsa süre izleyen ilk iş gününe uzar
+      (Yargıtay CGK 2020/255 E., 2022/365 K.). Resmî tatiller 2024–2035 için tanımlıdır.</p></details>
+  <details><summary>Adlî tatil (20 Temmuz – 31 Ağustos)</summary>
+    <p>Tebliğ adlî tatilde yapılmışsa sürenin hesabında 1 Eylül esas alınır. Son gün adlî tatile rastlarsa ceza dosyasında tatil
+      bitiminden itibaren 3 gün (CMK 331/4), hukuk ve idari dosyada 1 hafta (HMK 104/1) uzatılır. Adlî tatilde de görülen işlerde
+      (ör. tutuklu dosyalar) uzatmanın uygulanıp uygulanmayacağını ayrıca değerlendirin; bu araç bu ayrımı yapmaz.</p></details>
+  <details><summary>Tebliğ türleri</summary>
+    <p>Elektronik tebligatta muhatabın adresine ulaştığı tarihi izleyen 5. günün sonunda tebliğ yapılmış sayılır (7201 s. K. md. 7/a).
+      Tebliğ yerine geçen işlemlerde (md. 21/2, 35) 15 gün eklenir. Tefhimde ek gün yoktur.</p></details>
+  <div class="not">Bu araç, Mahkeme Dosya Takip programındaki kesinleşme motorunun birebir kopyasıyla çalışır ve 2024–2035 arasındaki
+    her gün için programla aynı sonucu verdiği sınanmıştır. Yine de sonucu tebligat evrakı ve dosya üzerinden doğrulayınız.</div>
+</main>
+
+<footer class="alt"><div class="kap">
+  <p>Hesaplar yalnızca tarayıcınızda yapılır; girdiğiniz bilgiler hiçbir sunucuya gönderilmez ve kaydedilmez.</p>
+  <p>Sonuçlar yardımcıdır. Kararı tebligat evrakı, dosya ve güncel mevzuat üzerinden doğrulayınız.</p>
+  <p>emrekaya.tech</p>
+</div></footer>
+
+<script src="assets/kesinlesme-motor.js"></script>
+<script src="assets/coklu-taraf.js"></script>
+<script src="assets/ortak.js"></script>
+<script src="assets/usul-secimi.js"></script>
+<script>
+sekmeleriKur(document);
+const turSecenek = Object.entries(TEBLIG_TURLERI)
+  .map(([k, v]) => `<option value="${k}">${esc(v.etiket)}${v.ek_gun ? ` (+${v.ek_gun} gün)` : ""}</option>`).join("");
+$("#t-tur").innerHTML = turSecenek;
+
+const elleHtml = (p) => `<div class="yan"><div><label for="${p}-sv">Süre</label><input type="number" id="${p}-sv" min="1" max="999" value="15"></div>
+  <div><label for="${p}-sb">Birim</label><select id="${p}-sb"><option value="gün">gün</option><option value="hafta">hafta</option><option value="ay">ay</option></select></div></div>
+  <label for="${p}-dt">Dosya tipi <span class="ipucu">Adlî tatil uzatmasını belirler.</span></label>
+  <select id="${p}-dt"><option value="ceza">Ceza (3 gün, CMK 331/4)</option><option value="hukuk">Hukuk (1 hafta, HMK 104/1)</option><option value="idari">İdari (1 hafta)</option></select>`;
+
+function elleKur(sel, kutu, p) {
+  kutu.innerHTML = elleHtml(p);
+  const guncelle = () => { kutu.hidden = sel.value !== "elle"; };
+  sel.addEventListener("change", guncelle); guncelle();
+}
+usulSeceneklerini($("#t-usul"), true); elleKur($("#t-usul"), $("#t-elle"), "t");
+usulSeceneklerini($("#c-usul"), true); elleKur($("#c-usul"), $("#c-elle"), "c");
+
+function usulParam(sel, p) {
+  if (sel.value !== "elle") return [sel.value, null, null, null];
+  const sv = parseInt($(`#${p}-sv`).value, 10);
+  if (!(sv >= 1 && sv <= 999)) throw new Error("Süre 1 ile 999 arasında olmalı.");
+  return [VARSAYILAN_USUL, sv, $(`#${p}-sb`).value, $(`#${p}-dt`).value];
+}
+function sureMetni(r) {
+  const tip = { ceza: "ceza", hukuk: "hukuk", idari: "idari" }[r.dosya_tipi];
+  return `${r.sure_value} ${r.sure_birim}, ${tip} dosyası`;
+}
+
+// ---- tek tebliğ
+$("#f-tek").addEventListener("submit", (e) => {
+  e.preventDefault();
+  const kutu = $("#t-sonuc");
+  try {
+    const t = $("#t-tarih").value;
+    if (!t) throw new Error("Tebliğ tarihini girin.");
+    const [usul, sv, sb, dt] = usulParam($("#t-usul"), "t");
+    const r = hesaplaCokluTaraf([{ ad: "Taraf", teblig_tarihi: t, teblig_turu: $("#t-tur").value }], usul, sv, sb, dt);
+    const s = r.taraflar[0];
+    if (s.durum !== "hesaplandi") throw new Error(s.mesaj);
+    const ayr = calculateLastDayJS(s.gecerli_teblig, r.sure_value, r.sure_birim, r.dosya_tipi);
+    const adimlar = [];
+    if (s.ek_gun) adimlar.push(`${TEBLIG_TURLERI[s.teblig_turu].etiket}: ${trTarih(s.teblig_tarihi)} + ${s.ek_gun} gün = geçerli tebliğ ${trTarih(s.gecerli_teblig)}`);
+    adimlar.push(...ayr.kronoloji.map((x) => x.replace(/->/g, "→")));
+    const usulDayanak = $("#t-usul").value === "elle" ? "Süre elle girildi" : USUL_TURLERI[r.usul].dayanak;
+    kutu.innerHTML = muhur("Kesinleşme", s.kesinlesme) +
+      `<p>Son gün <strong>${trTarih(s.son_gun)} ${gunAdi(s.son_gun)}</strong> · ${esc(sureMetni(r))}</p>` +
+      takvimSeridi(s.gecerli_teblig, s.son_gun, s.kesinlesme) +
+      `<h3>Hesabın adımları</h3><ol class="kronoloji">${adimlar.map((x) => `<li>${esc(x)}</li>`).join("")}</ol>` +
+      `<h3>Dayanak</h3><ul class="dayanak"><li>${esc(usulDayanak)}</li>${s.ek_gun ? `<li>${esc(TEBLIG_TURLERI[s.teblig_turu].dayanak || "")}</li>` : ""}` +
+      `${ayr.dayanak.map((x) => `<li>${esc(x.replace(/->/g, "→"))}</li>`).join("")}</ul>` + tatilVerisiUyarisi(s.gecerli_teblig);
+  } catch (err) {
+    kutu.innerHTML = `<p class="hata-yazi">${esc(err.message)}</p>`;
+  }
+});
+
+// ---- çoklu taraf
+function satirEkle(ad = "") {
+  const tr = document.createElement("tr");
+  const n = $$("#c-satirlar tr").length + 1;
+  tr.innerHTML = `<td><input type="text" aria-label="Taraf ${n}" value="${esc(ad || `Taraf ${n}`)}" maxlength="40"></td>
+    <td><input type="date" aria-label="Taraf ${n} tebliğ tarihi"></td>
+    <td><select aria-label="Taraf ${n} tebliğ türü">${turSecenek}</select></td>
+    <td style="text-align:center"><input type="checkbox" aria-label="Taraf ${n} kanun yoluna başvurdu" style="width:18px;height:18px;accent-color:var(--muhur)"></td>
+    <td><button type="button" class="sil">Sil</button></td>`;
+  $(".sil", tr).addEventListener("click", () => tr.remove());
+  $("#c-satirlar").appendChild(tr);
+}
+["Sanık 1", "Katılan", "C. Savcısı"].forEach(satirEkle);
+$("#c-ekle").addEventListener("click", () => satirEkle());
+
+$("#f-coklu").addEventListener("submit", (e) => {
+  e.preventDefault();
+  const kutu = $("#c-sonuc");
+  try {
+    const taraflar = $$("#c-satirlar tr").map((tr) => {
+      const [ad, tarih] = $$("input", tr);
+      return { ad: ad.value.trim(), teblig_tarihi: tarih.value, teblig_turu: $("select", tr).value, istinaf_mi: $("input[type=checkbox]", tr).checked };
+    });
+    if (!taraflar.length) throw new Error("En az bir taraf ekleyin.");
+    const [usul, sv, sb, dt] = usulParam($("#c-usul"), "c");
+    const r = hesaplaCokluTaraf(taraflar, usul, sv, sb, dt);
+    const satir = r.taraflar.map((s) => s.durum === "hesaplandi"
+      ? `<tr class="${s.en_gec ? "vurgu" : ""}"><td>${esc(s.ad)}</td><td>${trTarih(s.teblig_tarihi)}</td><td>${esc(TEBLIG_TURLERI[s.teblig_turu].etiket)}</td>
+         <td>${trTarih(s.gecerli_teblig)}</td><td>${trTarih(s.son_gun)}${s.adli_tatil ? " *" : ""}</td><td>${trTarih(s.kesinlesme)}</td><td>${s.en_gec ? "En geç" : ""}</td></tr>`
+      : `<tr><td>${esc(s.ad)}</td><td colspan="6"><span class="durum ${s.durum === "istinaf" ? "diger" : "gec"}">${esc(s.mesaj)}</span></td></tr>`).join("");
+    let ust = r.dosya_kesinlesme_tarihi
+      ? muhur("Dosyanın kesinleşmesi", r.dosya_kesinlesme_tarihi, `En geç kesinleşen: ${r.en_gec_taraf}`)
+      : `<p class="bos">Hesaplanabilen taraf yok.</p>`;
+    if (r.eksik_taraf_sayisi) ust += `<p class="not uyari">${r.eksik_taraf_sayisi} tarafın tebliğ tarihi eksik ya da hatalı. Bu taraflara tebliğ tamamlanmadan dosya kesinleşmiş sayılmaz.</p>`;
+    if (r.taraflar.some((s) => s.durum === "istinaf")) ust += `<p class="not">Kanun yoluna başvuran taraf varsa karar, o başvuru sonuçlanmadan kesinleşmez. Yukarıdaki tarih yalnızca başvurmayan taraflar içindir.</p>`;
+    kutu.innerHTML = ust + `<p>${esc(sureMetni(r))}</p><div class="tablo-kap"><table><thead><tr><th>Taraf</th><th>Tebliğ</th><th>Tür</th><th>Geçerli tebliğ</th><th>Son gün</th><th>Kesinleşme</th><th></th></tr></thead><tbody>${satir}</tbody></table></div>` +
+      (r.taraflar.some((s) => s.adli_tatil) ? `<p class="ipucu">* Adlî tatil uzatması uygulandı.</p>` : "") +
+      (r.dosya_kesinlesme_tarihi ? tatilVerisiUyarisi(r.dosya_kesinlesme_tarihi) : "");
+  } catch (err) {
+    kutu.innerHTML = `<p class="hata-yazi">${esc(err.message)}</p>`;
+  }
+});
+</script>
+</body>
+</html>

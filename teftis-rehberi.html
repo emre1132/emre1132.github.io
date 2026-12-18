@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teftiş rehberi ve kontrol listesi | Kalem araçları</title>
+<meta name="description" content="Ceza mahkemesi kalem denetimi için dokuz form, sütunları ve hazırlık kontrol listesi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;700&family=Spectral:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="ust"><div class="kap">
+  <a class="marka" href="./">Kalem araçları</a>
+  <nav aria-label="Ana menü">
+    <a href="kesinlesme.html">Kesinleşme ve süre</a>
+    <a href="gecikmeli-yargi.html">Gecikmeli yargı</a>
+    <a href="is-cetveli.html">Hâkim iş cetveli</a>
+    <a href="teftis-rehberi.html" aria-current="page">Teftiş rehberi</a>
+    <a href="baglantilar.html">Bağlantılar</a>
+  </nav>
+</div></header>
+
+<main class="kap">
+  <h1>Teftiş rehberi</h1>
+  <p class="giris">Ceza mahkemesi kalem denetimine hazırlık için adım adım kontrol listesi ve dokuz formun sütunları.
+    Esas olan, teftiş kurulunun güncel talimatı ve şablonlarıdır; bu sayfa bir hatırlatma listesidir.</p>
+
+  <div class="arac genis">
+    <section class="panel" aria-labelledby="liste-baslik">
+      <h2 id="liste-baslik" style="margin-top:0">Hazırlık kontrol listesi</h2>
+      <p class="ipucu" id="ilerleme" aria-live="polite"></p>
+      <div id="liste"></div>
+      <button type="button" class="dugme ikincil kucuk" id="sifirla">İşaretleri temizle</button>
+    </section>
+    <aside class="panel">
+      <h2 style="margin-top:0">Eşikler hakkında</h2>
+      <p>İddianame değerlendirme, tensip, basit yargılama, gerekçeli karar, kesinleştirme ve infaz için gecikme eşikleri
+        her denetimde teftiş ölçütüne göre belirlenir. Eşiği listeye almadan önce yazılı ölçütle teyit edin ve çıktıda belirtin.</p>
+      <p>Süre karşılaştırmasında “eşik ve üzeri” mi “eşiği aşan” mı istendiğine dikkat edin: sınır gününe denk gelen kayıt bu ayrımla listeye girer ya da girmez.</p>
+      <p>Kesinleşme tarihini doğrulamak için <a href="kesinlesme.html">kesinleşme hesaplayıcısını</a> kullanabilirsiniz.</p>
+    </aside>
+  </div>
+
+  <h2>Dokuz form ve sütunları</h2>
+  <p>Ortak biçim: A4 yatay, Times New Roman, ilk satırda birleştirilmiş birim adı, ikinci satırda form başlığı, veriler ortalı.
+    Tablonun altında “Kayıtlara uygundur.” ve tarih; solda yazı işleri müdürü, sağda hâkim (ad soyad ve sicil üstte, unvan altta).</p>
+  <div id="formlar"></div>
+</main>
+
+<footer class="alt"><div class="kap">
+  <p>Kontrol listesindeki işaretleriniz yalnızca bu tarayıcıda saklanır; hiçbir sunucuya gönderilmez.</p>
+  <p>emrekaya.tech</p>
+</div></footer>
+
+<script src="assets/ortak.js"></script>
+<script>
+const MADDELER = [
+  "Denetim aralığını yazılı ölçütten teyit et: başlangıç dâhil mi, bitiş dâhil mi?",
+  "Her form için UYAP listesini aynı denetim aralığıyla al; birim adı ve aralık başlıkta doğru mu bak.",
+  "Orijinal UYAP dosyalarını sakla; çalışmayı her zaman kopya üzerinde yap.",
+  "Tarih sütunlarını tek biçime çevir: aynı dosyada metin (gg/aa/yyyy), gerçek tarih ve Excel seri sayısı karışık gelebilir.",
+  "Sayfa sonlarında tekrarlanan başlık satırlarını ve aynı esas/karar için çift kayıtları işaretle; kayıt sayısına katma.",
+  "Gecikme sütununun işaretini kontrol et: UYAP pozitif verir, kendi formülün negatif çıkabilir; formda gün sayısı pozitif yazılır.",
+  "Eşikleri teftiş ölçütüne göre belirle ve çıktıya yaz; eşik belli değilse kural uydurma, sor.",
+  "Listeye giren her kaydı dosyadan doğrula; açıklamaya dosyadaki gerçek sebebi yaz, tahmin etme.",
+  "HAGB kararlarında yalnızca kesinleştirme gecikmesini değerlendir; infaza verme bu kararlarda uygulanmaz.",
+  "Yargılama giderinde eksi süre görünen kayıtları ve tutarı belirsiz olanları ayrıca incele; otomatik hatalı sayma.",
+  "Hedef süre formunda öngörülen süre ile aşım gününü UYAP’taki gibi aktar; hâkimin girdiği sebebi değiştirme.",
+  "Formda SIRA sütununu 1’den yeniden numaralandır.",
+  "Kayıt sayılarını mutabakatla: UYAP listesi = forma giren + gerekçesiyle dışarıda bırakılan.",
+  "Veri yoksa formu boş bırak; altına yalnızca “Kayıtlara uygundur.”, tarih ve imza bloğunu koy.",
+  "Çıktıyı hâkimin kontrolüne sun; imza ve tarih atılmadan göndermeyin.",
+];
+const ANAHTAR = "kalem-teftis-liste-v1";
+let isaret = {};
+try { isaret = JSON.parse(localStorage.getItem(ANAHTAR) || "{}"); } catch { isaret = {}; }
+function ciz() {
+  $("#liste").innerHTML = MADDELER.map((m, i) => `<div class="liste-madde"><input type="checkbox" id="m${i}" ${isaret[i] ? "checked" : ""}>
+    <label for="m${i}">${i + 1}. ${esc(m)}</label></div>`).join("");
+  $$("#liste input").forEach((c, i) => c.addEventListener("change", () => {
+    isaret[i] = c.checked; try { localStorage.setItem(ANAHTAR, JSON.stringify(isaret)); } catch {} ilerleme();
+  }));
+  ilerleme();
+}
+function ilerleme() {
+  const n = Object.values(isaret).filter(Boolean).length;
+  $("#ilerleme").textContent = `${n} / ${MADDELER.length} adım tamamlandı`;
+}
+$("#sifirla").addEventListener("click", () => { isaret = {}; try { localStorage.removeItem(ANAHTAR); } catch {} ciz(); });
+ciz();
+
+const FORMLAR = [
+  ["İddianame değerlendirme", "Sıra · İddianame no · Değerlendirme no · Gönderildiği tarih · Değerlendirme tarihi · Kabul / iade · Süre (gün) · Hâkim",
+    "Süre, değerlendirme süresini aşan kısımdır; UYAP’ta eksi işaretli gelebilir, forma mutlak değer yazılır. Açıklama forma alınmaz."],
+  ["Tensip", "Sıra · Esas no · İddianame kabul tarihi · Tensip tarihi · Süre (gün) · Hâkim",
+    "Tensip yapılmamışsa tarih boş, süre sütununda “Tensip yapılmamıştır” yazılır."],
+  ["Duruşma kaçağı", "Sıra · Esas no · Duruşma günü · Duruşmanın yapıldığı tarih · Süre (gün) · İlgili hâkim",
+    "UYAP’ta “kayıt bulunmamakta” dönen satırları dosyadan kontrol edin."],
+  ["Basit yargılama usulü", "Sıra · Esas no · Usulün uygulanmasına karar tarihi · Son işlem tarihi · Gerekçeli karar tarihi · Süre · Açıklama · İlgili hâkim",
+    "Bu formda açıklama sütunu vardır; tebligat dönüş süresi gibi dosyadan gelen bilgiyle doldurun."],
+  ["Gerekçeli karar", "Sıra · Esas no · Karar türü · Kısa karar tarihi · Gerekçeli karar (onay) tarihi · Gecikme süresi · Hâkim",
+    "Açıklama sütunu yoktur. Uzun karar türü metnini kısaltırken anlamı koruyun."],
+  ["Kanun yolu", "Beş tablo: karar kesin olduğu hâlde gönderilen · henüz gönderilmeyen · geç gönderilen · hatalı daireye gönderilen",
+    "UYAP listesi her zaman yoktur; dosyadan elle tespit edilir. Boş tablo da imza bloğuyla düzenlenir."],
+  ["Kesinleştirme ve infaz", "Sıra · Esas · Karar no · Karar tarihi · Karar türü ve mahiyeti · Kesinleşme tarihi · Kesinleştirme işlem tarihi · Kesinleştirme gecikmesi (gün ve açıklama) · İnfaza veriliş tarihi · İnfaza verme gecikmesi",
+    "Gecikme ve açıklama aynı hücrede yazılır. Kesinleştirme ve infaz eşikleri birbirinden bağımsızdır. Aynı dosyanın birden çok ceza kalemi için tek satır gösterin."],
+  ["Yargılama gideri", "İki tablo: tahsil müzekkeresi yazılmayan (kesinleşme tarihi · denetime kadar süre · miktar · açıklama) ve geç yazılan (müzekkere tarihi · süre · miktar · açıklama)",
+    "Eksi süre görünen kayıtlar forma alınmaz, ayrıca incelenir. Beraat ve düşme gibi gidersiz kararları açıklamada belirtin."],
+  ["Hedef süre", "Sıra · Esas no · Suç · Öngörülen hedef süre · Hedef süreyi aşma (gün) · Sebebin sisteme işlenip işlenmediği",
+    "Hâkimin sisteme girdiği sebep aynen aktarılır; “sebep girilmemiştir” bir sebep değildir."],
+];
+$("#formlar").innerHTML = FORMLAR.map(([ad, sut, not], i) =>
+  `<details><summary>${i + 1}. ${esc(ad)}</summary><p><strong>Sütunlar:</strong> ${esc(sut)}</p><p>${esc(not)}</p></details>`).join("");
+</script>
+</body>
+</html>
