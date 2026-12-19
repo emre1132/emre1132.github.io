@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="tr" data-kok="">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Videolar | Yapay Zekâ Gündemi</title>
+<meta name="description" content="Google DeepMind, OpenAI, Anthropic, Two Minute Papers ve diğer kanallardan yapay zekâ videoları.">
+<meta property="og:title" content="Videolar | Yapay Zekâ Gündemi">
+<meta property="og:description" content="Google DeepMind, OpenAI, Anthropic, Two Minute Papers ve diğer kanallardan yapay zekâ videoları.">
+<link rel="icon" href="data:image/svg+xml,<svg width='26' height='26' viewBox='0 0 26 26' xmlns='http://www.w3.org/2000/svg'><rect width='26' height='26' rx='6' fill='%2317142E'/><circle cx='8' cy='13' r='2.6' fill='%23ECEBF4'/><circle cx='13' cy='13' r='2.6' fill='%23ECEBF4' opacity='.6'/><circle cx='18' cy='13' r='2.6' fill='%23E8A32B'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/stil.css">
+</head>
+<body>
+<header class="ust"><div class="kap">
+  <a class="marka" href="index.html"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><rect width="26" height="26" rx="6" fill="#17142E"/><circle cx="8" cy="13" r="2.6" fill="#ECEBF4"/><circle cx="13" cy="13" r="2.6" fill="#ECEBF4" opacity=".6"/><circle cx="18" cy="13" r="2.6" fill="#E8A32B"/></svg>Yapay Zekâ Gündemi</a>
+  <nav aria-label="Ana menü">
+    <a href="index.html">Gündem</a>
+    <a href="haberler.html">Haberler</a>
+    <a href="videolar.html" aria-current="page">Videolar</a>
+    <a href="yazilar/index.html">Yazılar</a>
+  </nav>
+  <span class="guncel"><span class="nabiz" aria-hidden="true"></span><span id="guncel-yazi">Akış her 3 saatte güncellenir</span></span>
+</div></header>
+
+<main class="kap">
+
+<div class="sayfa-bas"><h1>Videolar</h1>
+  <p>Araştırma laboratuvarlarının ve anlatıcı kanalların son videoları. Oynat’a basınca video bu sayfada açılır.</p></div>
+<form class="suzgec" onsubmit="return false">
+  <label>Kanal<select id="kanal"><option value="">Tüm kanallar</option></select></label>
+  <span class="sayac" id="sayac" aria-live="polite"></span>
+</form>
+<div class="videolar" id="liste"><p class="bos">Akış yükleniyor…</p></div>
+<button type="button" class="dugme" id="daha" hidden>Daha fazla göster</button>
+</main>
+
+<footer class="alt"><div class="kap">
+  <p>Haberler, yayıncıların RSS akışlarından her 3 saatte bir otomatik derlenir. Yalnızca başlık ve yayıncının verdiği kısa özet gösterilir;
+    habere tıklayınca kaynağın kendi sitesine gidersiniz. Haber ve görsellerin hakları yayıncılarına aittir.</p>
+  <p>Videolar YouTube üzerinden oynatılır. Oynat düğmesine basana kadar video yüklenmez; oynatıcı çerez azaltılmış modda açılır.</p>
+  <p>Yazılar bu siteye özgüdür. · emrekaya.tech</p>
+</div></footer>
+<script src="assets/akis.js"></script>
+<script src="assets/yazilar.js"></script>
+<script>
+let veri = [], adet = 12;
+function ciz() {
+  const k = $("#kanal").value, s = veri.filter((v) => !k || v.kanal === k);
+  $("#liste").innerHTML = s.slice(0, adet).map(videoKarti).join("");
+  $("#sayac").textContent = `${s.length} video`;
+  $("#daha").hidden = s.length <= adet;
+}
+$("#kanal").addEventListener("change", () => { adet = 12; ciz(); });
+$("#daha").addEventListener("click", () => { adet += 12; ciz(); });
+akisiYukle().then((v) => {
+  veri = v.videolar;
+  const k = [...new Set(veri.map((x) => x.kanal))].sort((x, y) => x.localeCompare(y, "tr"));
+  $("#kanal").insertAdjacentHTML("beforeend", k.map((x) => `<option>${esc(x)}</option>`).join(""));
+  ciz();
+}).catch((e) => hataGoster($("#liste"), e));
+</script>
+</body>
+</html>

@@ -1,0 +1,1675 @@
+{
+ "guncellendi": "2026-12-19T11:59:46+00:00",
+ "haberler": [
+  {
+   "baslik": "Raycast’in yeni Mac uygulaması Claude Code’da başlayan işi Codex’te sürdürüyor",
+   "link": "https://www.teknoblog.com/raycast-agents-claude-ve-codex-i-bulusturuyor/",
+   "kaynak": "Teknoblog",
+   "dil": "tr",
+   "tarih": "2026-12-19T11:32:00+00:00",
+   "ozet": "Mac’te bir internet sitesinin tasarımını Claude Code ile değiştirmeye başladınız, ancak işin bir bölümünü de OpenAI’ın Codex uygulamasına yaptırmak istiyorsunuz. Şimdiye kadar neler yaptığınızı, hangi dosyalar üzerinde…",
+   "gorsel": ""
+  },
+  {
+   "baslik": "ChatGPT Skydive Windows'a geldi",
+   "link": "https://shiftdelete.net/chatgpt-skydive-windows",
+   "kaynak": "ShiftDelete",
+   "dil": "tr",
+   "tarih": "2026-12-19T10:58:29+00:00",
+   "ozet": "Bilgisayarı sesle ya da yazıyla yöneten Skydive, Mac'in ardından Windows uygulamasına da ulaştı. Türkiye'deki Plus aboneleri de özelliği yılbaşı kampanyasıyla haftada 1 saat ücretsiz deneyebiliyor.",
+   "gorsel": "https://ares.shiftdelete.net/static/img/content/26-12/19/chatgpt-skydive-windows-kapak-1912.jpg"
+  },
+  {
+   "baslik": "Apple CarPlay’e “Grok Bot” da entegre edildi",
+   "link": "https://www.log.com.tr/apple-carplaye-grok-bot-da-entegre-edildi/",
+   "kaynak": "LOG",
+   "dil": "tr",
+   "tarih": "2026-12-19T10:20:18+00:00",
+   "ozet": "Apple, iOS 26.4 güncellemesiyle birlikte üçüncü parti yapay zeka uygulamalarının CarPlay’e entegre edilmesine izin vermeye başlamıştı. Bu altyapıya destek veren son hizmet, 9to5Mac tarafından aktarıldığı kadarıyla…",
+   "gorsel": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-19_13-13-00_Ml7Cw-660x371.jpg"
+  },
+  {
+   "baslik": "Samsung, ekranlı akıllı gözlüklerini 2027'de piyasaya sürebilir",
+   "link": "https://www.donanimhaber.com/samsung-ekranli-akilli-gozluklerini-2027-de-piyasaya-surebilir--214418",
+   "kaynak": "DonanımHaber",
+   "dil": "tr",
+   "tarih": "2026-12-19T10:00:00+00:00",
+   "ozet": "Samsung, Google Gemini entegrasyonuyla dikkat çeken yeni nesil akıllı gözlüklerini 2027 yılında piyasaya sürmeye hazırlanıyor. Cihaz, dahili ekranıyla bilgileri kullanıcıların görüş alanına taşıyacak.",
+   "gorsel": "https://www.donanimhaber.com/images/images/haber/214418/1200x675samsung-ekranli-akilli-gozluklerini-2027-de-piyasaya-surebilir.jpg"
+  },
+  {
+   "baslik": "Meta, Muse ile yapılan görüşmeleri kişiselleştirilmiş Facebook ve Instagram reklamları için kullanmak istiyor",
+   "link": "https://www.log.com.tr/meta-muse-ile-yapilan-gorusmeleri-kisisellestirilmis-facebook-ve-instagram-reklamlari-icin-kullanmak-istiyor/",
+   "kaynak": "LOG",
+   "dil": "tr",
+   "tarih": "2026-12-19T08:59:28+00:00",
+   "ozet": "Axios’un haberine göre Meta, yapay zeka ajanı Muse’a “Interests” (İlgi Alanları) adlı yeni bir bağlantı özelliği eklemeye hazırlanıyor. Bu özellik kapsamında Muse’un kullanıcıların ilgi alanları ve alışveriş tercihleri…",
+   "gorsel": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-19_11-47-42_yOlBD-660x371.jpg"
+  },
+  {
+   "baslik": "Thinking Machines Inkling Interaction'ı açtı",
+   "link": "https://shiftdelete.net/thinking-machines-inkling-interaction-gercek-zamanli-model",
+   "kaynak": "ShiftDelete",
+   "dil": "tr",
+   "tarih": "2026-12-19T08:18:39+00:00",
+   "ozet": "Mira Murati'nin şirketinin yeni modeli sizi dinlerken konuşabiliyor, ekranınızı izleyebiliyor ve arka planda iş yapabiliyor. Ses testlerinde Gemini 4 Live'ın da önüne geçiyor.",
+   "gorsel": "https://ares.shiftdelete.net/static/img/content/26-12/19/thinking-machines-inkling-interaction-kapak-1912.jpg"
+  },
+  {
+   "baslik": "Google’dan ayrılan güvenlik araştırmacısı “yapay zeka Çernobili” uyarısında bulundu",
+   "link": "https://www.log.com.tr/googledan-ayrilan-guvenlik-arastirmacisi-yapay-zeka-cernobili-uyarisinda-bulundu/",
+   "kaynak": "LOG",
+   "dil": "tr",
+   "tarih": "2026-12-19T08:15:13+00:00",
+   "ozet": "Google DeepMind’ın yapay zeka modellerinin içini inceleyip nasıl çalıştıklarını anlamaya çalışan yorumlanabilirlik ekibinin üç yıldır başında bulunan Neel Nanda, güvenlik endişeleri nedeniyle bu önemli görevinden istifa…",
+   "gorsel": "https://www.log.com.tr/wp-content/uploads/2026/06/Google-ust-duzey-yapay-zeka-arastirmacilarini-elinden-kaciriyor-660x371.jpg"
+  },
+  {
+   "baslik": "Redmi Pad 3 özellikleri ve fiyatı belli oldu",
+   "link": "https://shiftdelete.net/redmi-pad-3-ozellikleri-fiyati-belli-oldu",
+   "kaynak": "ShiftDelete",
+   "dil": "tr",
+   "tarih": "2026-12-19T05:33:52+00:00",
+   "ozet": "Xiaomi'nin yeni giriş seviyesi tableti 13 saati aşan video süresi, Helio G100-Ultra+ işlemci ve öğrencilere yönelik yapay zeka araçlarıyla Çin'de satışa çıktı.",
+   "gorsel": "https://ares.shiftdelete.net/static/img/content/26-12/19/redmi-pad-3-renkler-kapak-1912.jpg"
+  },
+  {
+   "baslik": "ChatGPT sesli moduna canlı video desteği geldi",
+   "link": "https://shiftdelete.net/chatgpt-canli-video-ekran-paylasimi-gpt-live-1-2",
+   "kaynak": "ShiftDelete",
+   "dil": "tr",
+   "tarih": "2026-12-19T04:31:23+00:00",
+   "ozet": "Yeni GPT-Live-1.2 modeli aynı anda dinleyip konuşabiliyor ve kameranın gördüklerini anlayabiliyor. Ekran paylaşımı da gelirken ChatGPT'ye Türkçe dahil 15 yeni ses eklendi.",
+   "gorsel": "https://ares.shiftdelete.net/static/img/content/26-12/19/chatgpt-canli-video-gpt-live-kapak-1912.jpg"
+  },
+  {
+   "baslik": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+   "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+   "kaynak": "TechCrunch",
+   "dil": "en",
+   "tarih": "2026-12-18T23:43:27+00:00",
+   "ozet": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+   "gorsel": ""
+  },
+  {
+   "baslik": "ChatGPT’s Skydive voice control is now on Windows",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+   "kaynak": "The Verge",
+   "dil": "en",
+   "tarih": "2026-12-18T23:04:08+00:00",
+   "ozet": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive…",
+   "gorsel": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04475_processed.jpg?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
+   "baslik": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+   "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+   "kaynak": "The Verge",
+   "dil": "en",
+   "tarih": "2026-12-18T22:37:33+00:00",
+   "ozet": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the…",
+   "gorsel": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS500_FTC_B.jpg?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
+   "baslik": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+   "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+   "kaynak": "TechCrunch",
+   "dil": "en",
+   "tarih": "2026-12-18T22:19:44+00:00",
+   "ozet": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+   "gorsel": ""
+  },
+  {
+   "baslik": "Liselilerin kurduğu teknoloji şirketi dünya çapında büyüyor: Vertex",
+   "link": "https://www.donanimhaber.com/liselilerin-kurdugu-teknoloji-sirketi-dunya-capinda-buyuyor--214407",
+   "kaynak": "DonanımHaber",
+   "dil": "tr",
+   "tarih": "2026-12-18T22:00:00+00:00",
+   "ozet": "Lise öğrencilerinin kurduğu Vertex, Teknopark İstanbul'un bugüne kadar kabul ettiği en genç girişim oldu. Şirketin geliştirdiği yapay zeka platformu Cortex ise 190'dan fazla ülkeye erişti.",
+   "gorsel": "https://www.donanimhaber.com/images/images/haber/214407/1200x675liselilerin-kurdugu-teknoloji-sirketi-dunya-capinda-buyuyor.jpg"
+  },
+  {
+   "baslik": "Mom sues Google, says Gemini urged teen daughter to run away",
+   "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+   "kaynak": "Ars Technica",
+   "dil": "en",
+   "tarih": "2026-12-18T21:59:31+00:00",
+   "ozet": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
+   "gorsel": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2200734588-1152x648-1797630075.jpg"
+  },
+  {
+   "baslik": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+   "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+   "kaynak": "TechCrunch",
+   "dil": "en",
+   "tarih": "2026-12-18T20:48:26+00:00",
+   "ozet": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+   "gorsel": ""
+  },
+  {
+   "baslik": "GPT-6.3 Astra gözetim aracına dönüştü: Dudak okumada kullanılıyor",
+   "link": "https://www.donanimhaber.com/gpt-6-3-astra-gozetim-aracina-donustu-dudak-okuyor--214384",
+   "kaynak": "DonanımHaber",
+   "dil": "tr",
+   "tarih": "2026-12-18T19:50:00+00:00",
+   "ozet": "OpenAI'ın yeni AI modeli GPT-6.3 Astra, dudak okuyarak konuşmaları çözme, el yazısını tahmin etme ve parçalanmış belgeleri yeniden oluşturma yetenekleriyle gizlilik tartışması başlattı.",
+   "gorsel": "https://www.donanimhaber.com/images/images/haber/214384/1200x675gpt-6-3-astra-gozetim-aracina-donustu-dudak-okuyor.jpg"
+  },
+  {
+   "baslik": "Thinking Machines, gerçek zamanlı etkileşim kurup konuşabilen yapay zekâsını yayınladı",
+   "link": "https://www.donanimhaber.com/thinking-machines-gercek-zamanli-yapay-zeka-modelini-yayinladi--214389",
+   "kaynak": "DonanımHaber",
+   "dil": "tr",
+   "tarih": "2026-12-18T19:10:00+00:00",
+   "ozet": "OpenAI'ın eski CTO'su Mira Murati'nin kurduğu Thinking Machines, ses, görüntü ve ekran paylaşımını destekleyen gerçek zamanlı yapay zekâ modelini sınırlı erişimle kullanıma açtı.",
+   "gorsel": "https://www.donanimhaber.com/images/images/haber/214389/1200x675thinking-machines-gercek-zamanli-yapay-zeka-modelini-yayinladi.jpg"
+  },
+  {
+   "baslik": "Huawei’den büyük hedef: 2027'de 2 milyon AI çipi üretecek",
+   "link": "https://www.donanimhaber.com/huawei-den-buyuk-hedef-2027-de-2-milyon-ai-cipi-uretecek--214392",
+   "kaynak": "DonanımHaber",
+   "dil": "tr",
+   "tarih": "2026-12-18T18:47:00+00:00",
+   "ozet": "Huawei, 2027'de yapay zeka çipi sevkiyatını 2 milyon adedin üzerine çıkarmayı hedefliyor. Ancak Çin'deki üretim ve bellek sıkıntısı bu planı sekteye uğratabilir.",
+   "gorsel": "https://www.donanimhaber.com/images/images/haber/214392/1200x675huawei-den-buyuk-hedef-2027-de-2-milyon-ai-cipi-uretecek.jpg"
+  },
+  {
+   "baslik": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+   "link": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+   "kaynak": "Ars Technica",
+   "dil": "en",
+   "tarih": "2026-12-18T17:59:32+00:00",
+   "ozet": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
+   "gorsel": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GREYSHARK-with-dolphins-1152x648.jpg"
+  },
+  {
+   "baslik": "Anthropic wants to solve biology. It needs scientists’ help.",
+   "link": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+   "kaynak": "Ars Technica",
+   "dil": "en",
+   "tarih": "2026-12-18T17:00:22+00:00",
+   "ozet": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
+   "gorsel": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2284782020-1152x648.jpg"
+  },
+  {
+   "baslik": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+   "link": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+   "kaynak": "Ars Technica",
+   "dil": "en",
+   "tarih": "2026-12-18T16:33:45+00:00",
+   "ozet": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
+   "gorsel": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg"
+  },
+  {
+   "baslik": "DeepSeek, V4.1-Flash-1214 ile yeniden zirvede: Bilgisayarı kendi başına kontrol edebiliyor",
+   "link": "https://www.donanimhaber.com/deepseek-bilgisayar-kullanabilen-yeni-yapay-zekasini-yayinladi--214391",
+   "kaynak": "DonanımHaber",
+   "dil": "tr",
+   "tarih": "2026-12-18T16:15:00+00:00",
+   "ozet": "DeepSeek yeni modeliyle bir kez daha zirvede. DeepSeek-V4.1-Flash-1214, paralel araç kullanımı ve bilgisayar kontrolü yetenekleriyle önceki sürüme kıyasla önemli iyileştirmeler sunuyor.",
+   "gorsel": "https://www.donanimhaber.com/images/images/haber/214391/1200x675deepseek-bilgisayar-kullanabilen-yeni-yapay-zekasini-yayinladi.jpg"
+  },
+  {
+   "baslik": "OpenAI adds live video chat to ChatGPT",
+   "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+   "kaynak": "TechCrunch",
+   "dil": "en",
+   "tarih": "2026-12-18T16:00:00+00:00",
+   "ozet": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+   "gorsel": ""
+  },
+  {
+   "baslik": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+   "kaynak": "Google Blog",
+   "dil": "en",
+   "tarih": "2026-12-18T16:00:00+00:00",
+   "ozet": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+   "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp"
+  },
+  {
+   "baslik": "Gemini Helium yayınlandı",
+   "link": "https://shiftdelete.net/gemini-helium-yayinlandi",
+   "kaynak": "ShiftDelete",
+   "dil": "tr",
+   "tarih": "2026-12-18T15:52:54+00:00",
+   "ozet": "Hydrogen'ın yerini alan yeni model, aynı fiyatla daha hızlı ve verimli çalışıyor. Helium ayrıca beş düşünme seviyesi ve 1 milyon token'lık bağlam penceresi sunuyor.",
+   "gorsel": "https://ares.shiftdelete.net/static/img/content/26-12/18/gemini-helium-kapak-1812.jpg"
+  },
+  {
+   "baslik": "Anthropic, Claude ile yüzlerce yeni biyolojik keşif yaptı ve şimdi yardım istiyor",
+   "link": "https://www.donanimhaber.com/anthropic-claude-ile-yuzlerce-yeni-biyolojik-kesif-yapti--214355",
+   "kaynak": "DonanımHaber",
+   "dil": "tr",
+   "tarih": "2026-12-18T14:52:00+00:00",
+   "ozet": "Anthropic, Claude yapay zekasıyla yüzlerce yeni biyolojik keşif önerisi ortaya çıkardı. Şirket, bulguların laboratuvarlarda test edilmesi için 100 milyon dolara kadar destek sağlayacak.",
+   "gorsel": "https://www.donanimhaber.com/images/images/haber/214355/1200x675anthropic-claude-ile-yuzlerce-yeni-biyolojik-kesif-yapti.jpg"
+  },
+  {
+   "baslik": "Yapay zeka destekli fintech girişimi Crux, 100 milyon dolar yatırım aldı",
+   "link": "https://webrazzi.com/2026/12/18/yapay-zeka-destekli-fintech-girisimi-crux-100-milyon-dolar-yatirim-aldi/",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-18T14:30:00+00:00",
+   "ozet": "Yapay zeka destekli fintech girişimi Crux, 100 milyon dolar yatırım aldı. Şirketin 100 milyon dolarlık C serisi yatırım turuna G2 Venture Partners ve California State Teachers Retirement System (CalST...",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/crux-kapak-1-400.png"
+  },
+  {
+   "baslik": "Bütçe dostu Redmi Pad 3 tanıtıldı: İşte özellikleri ve fiyatı",
+   "link": "https://www.donanimhaber.com/redmi-pad-3-tanitildi-iste-ozellikleri-ve-fiyati--214387",
+   "kaynak": "DonanımHaber",
+   "dil": "tr",
+   "tarih": "2026-12-18T13:46:00+00:00",
+   "ozet": "Xiaomi, yeni uygun fiyatlı tableti Redmi Pad 3'ü satışa sundu. 11 inç ekran, Helio G100-Ultra+ işlemci ve 10.000 mAh pille gelen cihaz, eğitim odaklı yapay zeka özellikleriyle dikkat çekiyor.",
+   "gorsel": "https://www.donanimhaber.com/images/images/haber/214387/1200x675redmi-pad-3-tanitildi-iste-ozellikleri-ve-fiyati.jpg"
+  },
+  {
+   "baslik": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+   "kaynak": "The Verge",
+   "dil": "en",
+   "tarih": "2026-12-18T13:00:03+00:00",
+   "ozet": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is…",
+   "gorsel": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
+   "baslik": "Lovable ile artık iOS ve Android uygulamaları geliştirilebiliyor",
+   "link": "https://webrazzi.com/2026/12/18/lovable-ile-artik-ios-ve-android-uygulamalari-gelistirilebiliyor/",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-18T13:00:00+00:00",
+   "ozet": "Yapay zeka destekli yazılım geliştirme platformu Lovable, kullanıcıların iOS ve Android için native mobil uygulamalar geliştirmesine imkan tanıyan yeni özelliğini duyurdu. Tüm abonelik planlarında kul...",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/lovable-896.png"
+  },
+  {
+   "baslik": "Levent Alpöge'ye boykot çağrısı yapıldı",
+   "link": "https://shiftdelete.net/levent-alpoge-boykot-cagrisi-anthropic",
+   "kaynak": "ShiftDelete",
+   "dil": "tr",
+   "tarih": "2026-12-18T12:37:41+00:00",
+   "ozet": "University of Connecticut'tan bir profesörün açık mektubu 400'ü aşkın imza topladı. Tartışma, Claude ile elde edilen ispatların kodlanmış adlarla paylaşılmasından çıktı.",
+   "gorsel": "https://ares.shiftdelete.net/static/img/content/26-12/18/anthropic-ekip-alpoge-boykot-kapak-1812.jpg"
+  },
+  {
+   "baslik": "Anthropic'te çalışan Türk matematikçi Levent Alpöge'ye boykot çağrısı",
+   "link": "https://www.donanimhaber.com/turk-matematikci-levent-alpoge-ye-boykot-cagrisi--214370",
+   "kaynak": "DonanımHaber",
+   "dil": "tr",
+   "tarih": "2026-12-18T12:17:00+00:00",
+   "ozet": "Anthropic'te çalışan Türk matematikçi Levent Alpöge'nin yapay zeka destekli ispatları bilim dünyasını ikiye böldü. Bağımsız kontroller sonuçları doğrularken matematikçiler boykot çağrısı yaptı.",
+   "gorsel": "https://www.donanimhaber.com/images/images/haber/214370/1200x675turk-matematikci-levent-alpoge-ye-boykot-cagrisi.jpg"
+  },
+  {
+   "baslik": "Mistral, iki yeni yapay zeka modeli tanıttı",
+   "link": "https://webrazzi.com/2026/12/18/mistral-iki-yeni-yapay-zeka-modeli-tanitti/",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-18T12:00:00+00:00",
+   "ozet": "Fransa merkezli yapay zeka girişimi Mistral AI, Mistral 5 Nano ve Mistral 5 Flash isimli iki yeni açık ağırlıklı yapay zeka modelini tanıttı. Şirket, Nvidia iş birliğiyle geliştirdiği yeni modelleriyl...",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/mistral-5-nano-flash-8.png"
+  },
+  {
+   "baslik": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "link": "https://openai.com/index/human-oversight-of-ai-research",
+   "kaynak": "OpenAI",
+   "dil": "en",
+   "tarih": "2026-12-18T11:30:00+00:00",
+   "ozet": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+   "gorsel": ""
+  },
+  {
+   "baslik": "OpenAI, ChatGPT'nin Dots asistanını Apple Watch'a getirdi",
+   "link": "https://webrazzi.com/2026/12/18/openai-chatgpt-nin-dots-asistanini-apple-watch-a-getirdi/",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-18T10:00:00+00:00",
+   "ozet": "OpenAI, ChatGPT'nin kişisel yapay zeka ajanı Dots'u Apple Watch'a getirdi. Yeni özellikle birlikte kullanıcılar, iPhone uygulamasında olduğu gibi Apple Watch üzerinden de Dots'u arayabiliyor, mesaj ya...",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/dot-kapak-587.png"
+  },
+  {
+   "baslik": "Science dergisine göre yılın atılımı yapay zeka destekli matematik araştırmaları oldu",
+   "link": "https://www.donanimhaber.com/yilin-atilimi-yapay-zeka-destekli-matematik-arastirmalari-oldu--214352",
+   "kaynak": "DonanımHaber",
+   "dil": "tr",
+   "tarih": "2026-12-18T10:00:00+00:00",
+   "ozet": "Science dergisi, 2026 yılının bilimsel atılımı olarak yapay zekanın matematik alanındaki ilerlemelerini seçti. İşte 2026 yılındaki önemli bilimsel gelişmeler...",
+   "gorsel": "https://www.donanimhaber.com/images/images/haber/214352/1200x675yilin-atilimi-yapay-zeka-destekli-matematik-arastirmalari-oldu.jpg"
+  },
+  {
+   "baslik": "Claude'a canlı çeviri ve sesle yazma geldi",
+   "link": "https://shiftdelete.net/claude-canli-ceviri-quick-write-sesle-yazma",
+   "kaynak": "ShiftDelete",
+   "dil": "tr",
+   "tarih": "2026-12-18T09:33:12+00:00",
+   "ozet": "Masaüstündeki quick write, söylediklerinizi imlecin olduğu yere yazıyor. Telefondaki canlı çeviri ise Türkçe dahil 50 dilde iki kişi arasında sesli çeviri yapıyor.",
+   "gorsel": "https://ares.shiftdelete.net/static/img/content/26-12/18/claude-quick-write-canli-ceviri-kapak-1812.jpg"
+  },
+  {
+   "baslik": "Anthropic'ten Claude'un bilimsel hipotezlerini araştıracak bilim insanlarına 100 milyon dolarlık destek",
+   "link": "https://webrazzi.com/2026/12/18/anthropic-ten-claude-un-bilimsel-hipotezlerini-arastiracak-bilim-insanlarina-100-milyon-dolarlik-destek/",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-18T09:00:00+00:00",
+   "ozet": "Yapay zeka şirketi Anthropic, bilimsel araştırmalarda yapay zeka kullanımını yaygınlaştırmaya yönelik yeni bir adım attı. Şirket, yapay zeka modeli Claude ile yürüttüğü biyoloji araştırmaları sonucund...",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/claude-conjectures-732.png"
+  },
+  {
+   "baslik": "ChatGPT Skydive nasıl kullanılır, nasıl açılır?",
+   "link": "https://shiftdelete.net/chatgpt-skydive-nasil-kullanilir",
+   "kaynak": "ShiftDelete",
+   "dil": "tr",
+   "tarih": "2026-12-18T08:34:27+00:00",
+   "ozet": "Mac'teki ChatGPT uygulamasına gelen Skydive için hangi planın ve macOS sürümünün gerektiğini, hangi izinleri vermeniz gerektiğini ve kullanım hakkının nasıl düştüğünü adım adım derledik.",
+   "gorsel": "https://ares.shiftdelete.net/static/img/content/26-12/18/chatgpt-skydive-nasil-kullanilir-kapak-1812.jpg"
+  },
+  {
+   "baslik": "How we built Intelligent UI in ChatGPT",
+   "link": "https://openai.com/index/how-we-built-intelligent-ui",
+   "kaynak": "OpenAI",
+   "dil": "en",
+   "tarih": "2026-12-18T08:00:00+00:00",
+   "ozet": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+   "gorsel": ""
+  },
+  {
+   "baslik": "Introducing GPT-Live-1.2 with full-duplex video",
+   "link": "https://openai.com/index/introducing-gpt-live-1-2",
+   "kaynak": "OpenAI",
+   "dil": "en",
+   "tarih": "2026-12-18T08:00:00+00:00",
+   "ozet": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+   "gorsel": ""
+  },
+  {
+   "baslik": "Perplexity, Claude Code ve Cursor'a rakip kodlama agent'ını tanıttı",
+   "link": "https://webrazzi.com/2026/12/18/perplexity-claude-code-ve-cursora-rakip-kodlama-agentini-tanitti/",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-18T08:00:00+00:00",
+   "ozet": "Yapay zeka destekli arama motoruyla tanıdığımız Perplexity, yazılım geliştirme alanına adım atıyor. Şirket, kendi mühendislik ekibinin de kullandığı yapay zeka destekli kodlama aracı Perplexity for En...",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/perplexity-845.png"
+  },
+  {
+   "baslik": "Anthropic, Claude'a uygulamalar arası sesli yazma ve canlı çeviri özellikleri ekledi",
+   "link": "https://webrazzi.com/2026/12/18/anthropic-claudea-uygulamalar-arasi-sesli-yazma-ve-canli-ceviri-ozellikleri-ekledi/",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-18T07:00:00+00:00",
+   "ozet": "Anthropic, yapay zeka destekli asistanı Claude'un sesli etkileşim yeteneklerini genişleten bir dizi yeni özellik duyurdu. Şirket, Quick Write adını verdiği yeni özellikle Claude'u kendi sohbet arayüzü...",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/anthropic-313.png"
+  },
+  {
+   "baslik": "Turkcell 2 Binden Fazla Çalışanına Yapay Zeka Eğitimi Verdi",
+   "link": "https://www.webtekno.com/turkcell-calisanini-yapay-zeka-alaninda-egitti-h230860.html",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-18T06:54:13+00:00",
+   "ozet": "Turkcell'in Google ve MEXT iş birliğiyle düzenlediği AI Native Turkcell Masters programından 2 binden fazla çalışan mezun oldu. Çalışanlar kendi yapay zeka ajanlarını geliştirdi.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/703594/703594-640xauto.jpg"
+  },
+  {
+   "baslik": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+   "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+   "kaynak": "Hugging Face",
+   "dil": "en",
+   "tarih": "2026-12-18T05:00:13+00:00",
+   "ozet": "",
+   "gorsel": ""
+  },
+  {
+   "baslik": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+   "kaynak": "The Verge",
+   "dil": "en",
+   "tarih": "2026-12-18T02:01:55+00:00",
+   "ozet": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher…",
+   "gorsel": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_C.jpg?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
+   "baslik": "Thinking Machines launches its real-time AI model in limited preview",
+   "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+   "kaynak": "TechCrunch",
+   "dil": "en",
+   "tarih": "2026-12-18T01:32:25+00:00",
+   "ozet": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
+   "gorsel": ""
+  },
+  {
+   "baslik": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+   "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+   "kaynak": "TechCrunch",
+   "dil": "en",
+   "tarih": "2026-12-18T01:02:00+00:00",
+   "ozet": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+   "gorsel": ""
+  },
+  {
+   "baslik": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+   "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+   "kaynak": "OpenAI",
+   "dil": "en",
+   "tarih": "2026-12-18T00:00:00+00:00",
+   "ozet": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+   "gorsel": ""
+  },
+  {
+   "baslik": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+   "link": "https://openai.com/business/customer-stories/qodo",
+   "kaynak": "OpenAI",
+   "dil": "en",
+   "tarih": "2026-12-18T00:00:00+00:00",
+   "ozet": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+   "gorsel": ""
+  },
+  {
+   "baslik": "Market beyond your means",
+   "link": "https://openai.com/index/market-beyond-your-means",
+   "kaynak": "OpenAI",
+   "dil": "en",
+   "tarih": "2026-12-18T00:00:00+00:00",
+   "ozet": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+   "gorsel": ""
+  },
+  {
+   "baslik": "From better models to faster inference with Etched",
+   "link": "https://openai.com/index/faster-inference-with-etched",
+   "kaynak": "OpenAI",
+   "dil": "en",
+   "tarih": "2026-12-18T00:00:00+00:00",
+   "ozet": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+   "gorsel": ""
+  },
+  {
+   "baslik": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+   "link": "https://huggingface.co/blog/qwen4-harness-adapters",
+   "kaynak": "Hugging Face",
+   "dil": "en",
+   "tarih": "2026-12-18T00:00:00+00:00",
+   "ozet": "",
+   "gorsel": ""
+  },
+  {
+   "baslik": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+   "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+   "kaynak": "TechCrunch",
+   "dil": "en",
+   "tarih": "2026-12-17T22:16:36+00:00",
+   "ozet": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+   "gorsel": ""
+  },
+  {
+   "baslik": "Congress found a guy they’re madder at than Jensen Huang",
+   "link": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+   "kaynak": "The Verge",
+   "dil": "en",
+   "tarih": "2026-12-17T21:56:23+00:00",
+   "ozet": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling…",
+   "gorsel": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309648226.jpg?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
+   "baslik": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+   "link": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+   "kaynak": "Ars Technica",
+   "dil": "en",
+   "tarih": "2026-12-17T21:45:45+00:00",
+   "ozet": "OpenAI canceled plans to unveil the gadget this year.",
+   "gorsel": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309291557-1024x648.jpg"
+  },
+  {
+   "baslik": "Mercor acknowledges customers paused projects after security incident",
+   "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+   "kaynak": "TechCrunch",
+   "dil": "en",
+   "tarih": "2026-12-17T20:58:38+00:00",
+   "ozet": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+   "gorsel": ""
+  },
+  {
+   "baslik": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+   "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+   "kaynak": "TechCrunch",
+   "dil": "en",
+   "tarih": "2026-12-17T20:52:29+00:00",
+   "ozet": "\"You realize how crazy this is,\" one senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+   "gorsel": ""
+  },
+  {
+   "baslik": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+   "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+   "kaynak": "TechCrunch",
+   "dil": "en",
+   "tarih": "2026-12-17T19:55:41+00:00",
+   "ozet": "Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+   "gorsel": ""
+  },
+  {
+   "baslik": "Small pipes could be a big business — if Autofac can automate it",
+   "link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+   "kaynak": "TechCrunch",
+   "dil": "en",
+   "tarih": "2026-12-17T19:30:32+00:00",
+   "ozet": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visibility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty-gritty…",
+   "gorsel": ""
+  },
+  {
+   "baslik": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+   "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
+   "kaynak": "Hugging Face",
+   "dil": "en",
+   "tarih": "2026-12-17T19:24:18+00:00",
+   "ozet": "",
+   "gorsel": ""
+  },
+  {
+   "baslik": "LG announces \"AI sidekick\" software for its 2027 monitors",
+   "link": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
+   "kaynak": "Ars Technica",
+   "dil": "en",
+   "tarih": "2026-12-17T19:18:22+00:00",
+   "ozet": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
+   "gorsel": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/assets_MS2055650_000001_261216_45GX950C_Key-Visual-ID-ce462727d38b-1152x648-1797533680.jpg"
+  },
+  {
+   "baslik": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+   "kaynak": "The Verge",
+   "dil": "en",
+   "tarih": "2026-12-17T18:53:08+00:00",
+   "ozet": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information…",
+   "gorsel": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-17-at-1.45.23-PM.png?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
+   "baslik": "Mistral takes aim at China’s open AI dominance with 2 new models",
+   "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+   "kaynak": "TechCrunch",
+   "dil": "en",
+   "tarih": "2026-12-17T18:29:37+00:00",
+   "ozet": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+   "gorsel": ""
+  },
+  {
+   "baslik": "You can use Claude to dictate text in other apps and websites now",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+   "kaynak": "The Verge",
+   "dil": "en",
+   "tarih": "2026-12-17T18:12:25+00:00",
+   "ozet": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After…",
+   "gorsel": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/claude-quick-write-beta.jpg?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
+   "baslik": "Lovable now lets you vibe-code native iOS and Android apps",
+   "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+   "kaynak": "TechCrunch",
+   "dil": "en",
+   "tarih": "2026-12-17T18:09:35+00:00",
+   "ozet": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
+   "gorsel": ""
+  },
+  {
+   "baslik": "Meta’s Muse wants to be the voice of your app",
+   "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+   "kaynak": "TechCrunch",
+   "dil": "en",
+   "tarih": "2026-12-17T18:00:31+00:00",
+   "ozet": "The same model powering Muse's voice interactions is now available to developers.",
+   "gorsel": ""
+  },
+  {
+   "baslik": "Claude will now let you trigger tasks and write emails by voice",
+   "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+   "kaynak": "TechCrunch",
+   "dil": "en",
+   "tarih": "2026-12-17T18:00:08+00:00",
+   "ozet": "Claude can also now live translate a conversation with another person.",
+   "gorsel": ""
+  },
+  {
+   "baslik": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+   "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+   "kaynak": "Hugging Face",
+   "dil": "en",
+   "tarih": "2026-12-17T17:52:43+00:00",
+   "ozet": "",
+   "gorsel": ""
+  },
+  {
+   "baslik": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+   "link": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+   "kaynak": "NVIDIA Blog",
+   "dil": "en",
+   "tarih": "2026-12-17T17:00:35+00:00",
+   "ozet": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA…",
+   "gorsel": "https://blogs.nvidia.com/wp-content/uploads/2026/10/Copy-of-nvidia-ov-x-astra-4up-KV-r1-press-4k-r2-scaled.png"
+  },
+  {
+   "baslik": "Introducing EmbeddingGemma for Biomedicine",
+   "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+   "kaynak": "Google Blog",
+   "dil": "en",
+   "tarih": "2026-12-17T17:00:00+00:00",
+   "ozet": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+   "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__Embedd.max-600x600.format-webp.webp"
+  },
+  {
+   "baslik": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+   "link": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+   "kaynak": "Google Blog",
+   "dil": "en",
+   "tarih": "2026-12-17T17:00:00+00:00",
+   "ozet": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+   "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Finance_iOSApp_SocialShare_2784.max-600x600.format-webp_7tnTmM5.webp"
+  },
+  {
+   "baslik": "Global post-election report",
+   "link": "https://openai.com/index/global-post-election-report",
+   "kaynak": "OpenAI",
+   "dil": "en",
+   "tarih": "2026-12-17T17:00:00+00:00",
+   "ozet": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+   "gorsel": ""
+  },
+  {
+   "baslik": "Gökbilimciler ‘Tesadüfen’ Tarihi Bir Keşif Yaptı: Büyük Patlama’dan Kalan Galaksi Bulundu!",
+   "link": "https://www.webtekno.com/gokbilimciler-tesadufen-tarihi-bir-kesif-yapti-h230851.html",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-17T15:12:57+00:00",
+   "ozet": "Gökbilimciler, Büyük Patlama sonrası oluşan en saf ve ilkel galaksi UMP-DLA-1'i Gemini Güney teleskobuyla tesadüfen keşfetti.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/703546/703546-640xauto.jpg"
+  },
+  {
+   "baslik": "YouTube Premium’a 6 Yeni Özellik Geldi: İşte Yapabilecekleriniz",
+   "link": "https://www.webtekno.com/youtube-premium-a-6-yeni-ozellik-geldi-iste-yapabilecekleriniz-h230848.html",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-17T15:11:25+00:00",
+   "ozet": "YouTube Premium aboneleri için altı yenilik duyuruldu. Uygulama simgesini değiştirmekten televizyonda video sırası oluşturmaya kadar pek çok yeniliğin yer aldığı güncellemeyle yapay zekâ destekli Ask Music de daha geniş…",
+   "gorsel": "https://imgrosetta.webtekno.com/file/703543/703543-640xauto.jpg"
+  },
+  {
+   "baslik": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+   "link": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+   "kaynak": "The Verge",
+   "dil": "en",
+   "tarih": "2026-12-17T15:00:00+00:00",
+   "ozet": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute…",
+   "gorsel": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Meredith-Whittaker.jpg?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
+   "baslik": "What artists taught us about creative tools in 2026",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+   "kaynak": "Google Blog",
+   "dil": "en",
+   "tarih": "2026-12-17T14:00:00+00:00",
+   "ozet": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
+   "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_thumbnail.max-600x600.format-webp.webp"
+  },
+  {
+   "baslik": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+   "link": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+   "kaynak": "The Verge",
+   "dil": "en",
+   "tarih": "2026-12-17T13:30:00+00:00",
+   "ozet": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users…",
+   "gorsel": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS539_AI_AGENTS_SHOPPING_B.jpg?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
+   "baslik": "Open models had a moment this year: Here's what you need to know about them.",
+   "link": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
+   "kaynak": "Ars Technica",
+   "dil": "en",
+   "tarih": "2026-12-17T12:00:05+00:00",
+   "ozet": "Experts explain why open models don’t work quite like open source software.",
+   "gorsel": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/open-models-year-2026-1152x648.jpg"
+  },
+  {
+   "baslik": "Eski Çalışanların İddiaları Ortalığı Karıştırdı: OpenAI ve Anthropic Hakkında Ağır Suçlamalar",
+   "link": "https://www.webtekno.com/openai-ve-anthropic-hakkinda-agir-suclamalar-h230812.html",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-17T11:09:54+00:00",
+   "ozet": "Eski araştırmacılar, OpenAI ve Anthropic'in rekabette geri kalmamak için yapay zekâ güvenlik standartlarını esnettiğini iddia etti.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/703465/703465-640xauto.jpg"
+  },
+  {
+   "baslik": "Meta, yeni görsel ve video üretim modelleri Muse Image 2 ve Muse Video 2'yi tanıttı",
+   "link": "https://webrazzi.com/2026/12/17/meta-yeni-gorsel-ve-video-uretim-modelleri-muse-image-2-ve-muse-video-2-yi-tanitti/",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-17T11:00:00+00:00",
+   "ozet": "Meta, görsel ve video üretimine odaklanan yeni yapay zeka modelleri Muse Image 2 ve Muse Video 2'yi tanıttı. Şirket, yeni modelleriyle birlikte yapay zeka asistanı Muse'un içerik üretme ve düzenleme y...",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/muse-video-2-526.png"
+  },
+  {
+   "baslik": "Google'dan 1 milyar dolarlık uzlaşma sonrası okullara yapay zekasız arama seçeneği",
+   "link": "https://webrazzi.com/2026/12/17/google-dan-1-milyar-dolarlik-uzlasma-sonrasi-okullara-yapay-zekasiz-arama-secenegi/",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-17T10:00:00+00:00",
+   "ozet": "Google, çocukların yapay zeka araçlarına erişimi konusunda okul yöneticilerine ve ebeveynlere daha fazla kontrol sağlayacağını duyurdu. Şirketin bu kararı, ABD Federal Ticaret Komisyonu (FTC) ile çocu...",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/google-school-707.png"
+  },
+  {
+   "baslik": "These 10 charts show what changed in AI in 2026",
+   "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+   "kaynak": "MIT Technology Review",
+   "dil": "en",
+   "tarih": "2026-12-17T09:40:09+00:00",
+   "ozet": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom…",
+   "gorsel": ""
+  },
+  {
+   "baslik": "Adobe, Photoshop ve Lightroom’da üretken yapay zekayı kapatma seçeneği sunacak",
+   "link": "https://webrazzi.com/2026/12/17/adobe-photoshop-ve-lightroomda-uretken-yapay-zekayi-kapatma-secenegi-sunacak/",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-17T09:00:00+00:00",
+   "ozet": "Adobe, Photoshop ve Lightroom dahil Creative Cloud uygulamalarında tüm üretken yapay zeka özelliklerini kapatan bir ayarı kullanıma sunmaya başladı. Adım, fotoğrafçıların şikayetlerinin ve New York Ti...",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2025/01/adobe-36.png"
+  },
+  {
+   "baslik": "Google, siber güvenliğe odaklanan yeni yapay zeka modeli Gemini Titanium'u tanıttı",
+   "link": "https://webrazzi.com/2026/12/17/google-siber-guvenlige-odaklanan-yeni-yapay-zeka-modeli-gemini-titanium-u-tanitti/",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-17T07:00:00+00:00",
+   "ozet": "Google, siber güvenlik alanına yönelik geliştirdiği yeni yapay zeka modeli Gemini Titanium'u tanıttı. Yazılımlardaki güvenlik açıklarını tespit edebilen, bu açıkların kötüye kullanılıp kullanılamayaca...",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/gemini-titanium-631.png"
+  },
+  {
+   "baslik": "PerfectTed is making AI everyone’s advantage",
+   "link": "https://openai.com/business/customer-stories/perfectted",
+   "kaynak": "OpenAI",
+   "dil": "en",
+   "tarih": "2026-12-17T00:00:00+00:00",
+   "ozet": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+   "gorsel": ""
+  },
+  {
+   "baslik": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+   "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+   "kaynak": "Hugging Face",
+   "dil": "en",
+   "tarih": "2026-12-17T00:00:00+00:00",
+   "ozet": "",
+   "gorsel": ""
+  },
+  {
+   "baslik": "SmolSwarm: learning to collaborate through self-distillation",
+   "link": "https://huggingface.co/blog/smolswarm",
+   "kaynak": "Hugging Face",
+   "dil": "en",
+   "tarih": "2026-12-17T00:00:00+00:00",
+   "ozet": "",
+   "gorsel": ""
+  },
+  {
+   "baslik": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+   "link": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+   "kaynak": "Ars Technica",
+   "dil": "en",
+   "tarih": "2026-12-16T18:47:34+00:00",
+   "ozet": "US tech firms found Russian recruiters using their AI and social media tools.",
+   "gorsel": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Russian-military-recruitment-ad-1152x648.jpg"
+  },
+  {
+   "baslik": "You can talk to Muse on Meta’s AI smart glasses now",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+   "kaynak": "The Verge",
+   "dil": "en",
+   "tarih": "2026-12-16T18:30:00+00:00",
+   "ozet": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting…",
+   "gorsel": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&strip=all&crop=0,0,100,100"
+  },
+  {
+   "baslik": "Google’s hard stance on AI search in schools just cost it $1 billion",
+   "link": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+   "kaynak": "Ars Technica",
+   "dil": "en",
+   "tarih": "2026-12-16T17:49:10+00:00",
+   "ozet": "FTC gets Google to cave to parents’ demands on AI search in schools.",
+   "gorsel": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Win-win-1152x648.jpeg"
+  },
+  {
+   "baslik": "Advancing frontier cyber defense with Gemini Titanium",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "kaynak": "Google Blog",
+   "dil": "en",
+   "tarih": "2026-12-16T16:00:00+00:00",
+   "ozet": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+   "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16.max-600x600.format-webp.webp"
+  },
+  {
+   "baslik": "Goodfire, 2,1 milyar dolar değerleme üzerinden 200 milyon dolar yatırım aldı",
+   "link": "https://webrazzi.com/2026/12/16/goodfire-2-1-milyar-dolar-degerleme-uzerinden-200-milyon-dolar-yatirim-aldi/",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-16T14:30:00+00:00",
+   "ozet": "Yapay zeka güvenliği alanında çalışan Goodfire, 200 milyon dolar yatırım aldı. Şirketin 200 milyon dolarlık C serisi yatırım turuna NEA liderlik etti. ABD merkezli Goodfire'ın yatırım turunda Juniper ...",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/goodfire-kapak-194.png"
+  },
+  {
+   "baslik": "Bots have taken over the internet. The data confirms it",
+   "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+   "kaynak": "MIT Technology Review",
+   "dil": "en",
+   "tarih": "2026-12-16T14:00:00+00:00",
+   "ozet": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review…",
+   "gorsel": ""
+  },
+  {
+   "baslik": "Modernizing enterprise infrastructure for AI",
+   "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+   "kaynak": "MIT Technology Review",
+   "dil": "en",
+   "tarih": "2026-12-16T13:30:00+00:00",
+   "ozet": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that…",
+   "gorsel": "https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTR_Hitachi-_coverv3-1.jpg?w=840"
+  },
+  {
+   "baslik": "Making data security an advantage in the AI era",
+   "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+   "kaynak": "MIT Technology Review",
+   "dil": "en",
+   "tarih": "2026-12-16T13:00:00+00:00",
+   "ozet": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming…",
+   "gorsel": ""
+  },
+  {
+   "baslik": "Hugging Face Memo Series",
+   "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+   "kaynak": "Hugging Face",
+   "dil": "en",
+   "tarih": "2026-12-16T12:20:44+00:00",
+   "ozet": "",
+   "gorsel": ""
+  },
+  {
+   "baslik": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+   "link": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+   "kaynak": "Ars Technica",
+   "dil": "en",
+   "tarih": "2026-12-16T12:15:53+00:00",
+   "ozet": "Kansas man fighting Airbnb faces sanctions over his AI use.",
+   "gorsel": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/gavel-circuit-1152x648.jpg"
+  },
+  {
+   "baslik": "How Deutsche Telekom turns conversation into connection",
+   "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+   "kaynak": "OpenAI",
+   "dil": "en",
+   "tarih": "2026-12-16T00:00:00+00:00",
+   "ozet": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+   "gorsel": ""
+  },
+  {
+   "baslik": "How Brex is testing Daybreak to speed up security reviews",
+   "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+   "kaynak": "OpenAI",
+   "dil": "en",
+   "tarih": "2026-12-16T00:00:00+00:00",
+   "ozet": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+   "gorsel": ""
+  },
+  {
+   "baslik": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+   "link": "https://huggingface.co/blog/tokenizers-v1-release",
+   "kaynak": "Hugging Face",
+   "dil": "en",
+   "tarih": "2026-12-16T00:00:00+00:00",
+   "ozet": "",
+   "gorsel": ""
+  },
+  {
+   "baslik": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
+   "link": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
+   "kaynak": "Ars Technica",
+   "dil": "en",
+   "tarih": "2026-12-15T18:49:20+00:00",
+   "ozet": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
+   "gorsel": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Wikimedia-Foundation-server-1024x648.jpeg"
+  },
+  {
+   "baslik": "Google announces Lyria 4 music AI with more \"creative control\"",
+   "link": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+   "kaynak": "Ars Technica",
+   "dil": "en",
+   "tarih": "2026-12-15T18:00:31+00:00",
+   "ozet": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
+   "gorsel": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lyria-4-Flow-Music-copy-1152x648.jpg"
+  },
+  {
+   "baslik": "A more helpful creative agent in Google Flow",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+   "kaynak": "Google Blog",
+   "dil": "en",
+   "tarih": "2026-12-15T18:00:00+00:00",
+   "ozet": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+   "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleFlowAgent_BlogHero_FINAL_.max-600x600.format-webp.webp"
+  },
+  {
+   "baslik": "Dynamic Weird Machine Programming",
+   "link": "https://openai.com/index/dynamic-weird-machine-programming",
+   "kaynak": "OpenAI",
+   "dil": "en",
+   "tarih": "2026-12-15T18:00:00+00:00",
+   "ozet": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+   "gorsel": ""
+  },
+  {
+   "baslik": "The judgement bubble",
+   "link": "https://openai.com/index/the-judgement-bubble",
+   "kaynak": "OpenAI",
+   "dil": "en",
+   "tarih": "2026-12-15T18:00:00+00:00",
+   "ozet": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+   "gorsel": ""
+  },
+  {
+   "baslik": "How Gemini 4 is helping scientists accelerate their research",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+   "kaynak": "Google Blog",
+   "dil": "en",
+   "tarih": "2026-12-15T17:30:00+00:00",
+   "ozet": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+   "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__1.max-600x600.format-webp.webp"
+  },
+  {
+   "baslik": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+   "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+   "kaynak": "Hugging Face",
+   "dil": "en",
+   "tarih": "2026-12-15T15:47:52+00:00",
+   "ozet": "",
+   "gorsel": ""
+  },
+  {
+   "baslik": "Building Robust and Domain-Adapted Tabular Foundation Models",
+   "link": "https://huggingface.co/blog/ibm-research/rad-tfm",
+   "kaynak": "Hugging Face",
+   "dil": "en",
+   "tarih": "2026-12-15T15:13:08+00:00",
+   "ozet": "",
+   "gorsel": ""
+  },
+  {
+   "baslik": "How scientists really use AI, according to new data",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+   "kaynak": "Google Blog",
+   "dil": "en",
+   "tarih": "2026-12-15T15:00:00+00:00",
+   "ozet": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
+   "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-ais-dark.max-600x600.format-webp.webp"
+  },
+  {
+   "baslik": "3 things we learned from 60 million AI interactions",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+   "kaynak": "Google Blog",
+   "dil": "en",
+   "tarih": "2026-12-15T14:00:00+00:00",
+   "ozet": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
+   "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-atlas-2.0-dark.max-600x600.format-webp.webp"
+  },
+  {
+   "baslik": "AI taught robots to think. Now they need to learn to move.",
+   "link": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+   "kaynak": "MIT Technology Review",
+   "dil": "en",
+   "tarih": "2026-12-15T08:24:23+00:00",
+   "ozet": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will…",
+   "gorsel": ""
+  },
+  {
+   "baslik": "How Meesho lets AI clear low-risk pull requests",
+   "link": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+   "kaynak": "OpenAI",
+   "dil": "en",
+   "tarih": "2026-12-15T08:00:00+00:00",
+   "ozet": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+   "gorsel": ""
+  },
+  {
+   "baslik": "AI use is accelerating. So is the gap between companies.",
+   "link": "https://openai.com/index/enterprise-ai-in-2027",
+   "kaynak": "OpenAI",
+   "dil": "en",
+   "tarih": "2026-12-15T06:00:00+00:00",
+   "ozet": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+   "gorsel": ""
+  },
+  {
+   "baslik": "Introducing Diffusers.js: local image, video and music generation in your browser",
+   "link": "https://huggingface.co/blog/diffusersjs",
+   "kaynak": "Hugging Face",
+   "dil": "en",
+   "tarih": "2026-12-15T00:00:00+00:00",
+   "ozet": "",
+   "gorsel": ""
+  },
+  {
+   "baslik": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+   "link": "https://huggingface.co/blog/phonon-small",
+   "kaynak": "Hugging Face",
+   "dil": "en",
+   "tarih": "2026-12-15T00:00:00+00:00",
+   "ozet": "",
+   "gorsel": ""
+  },
+  {
+   "baslik": "We might be easier to clone than we think",
+   "link": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+   "kaynak": "MIT Technology Review",
+   "dil": "en",
+   "tarih": "2026-12-14T18:07:49+00:00",
+   "ozet": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a…",
+   "gorsel": ""
+  },
+  {
+   "baslik": "What Should Companies Invest in When AI Models Keep Getting Better?",
+   "link": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+   "kaynak": "NVIDIA Blog",
+   "dil": "en",
+   "tarih": "2026-12-14T17:00:57+00:00",
+   "ozet": "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA…",
+   "gorsel": ""
+  },
+  {
+   "baslik": "The free Gemini Agent begins rolling out in Gemini app today",
+   "link": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+   "kaynak": "Ars Technica",
+   "dil": "en",
+   "tarih": "2026-12-14T17:00:04+00:00",
+   "ozet": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows.",
+   "gorsel": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-1-1152x648.jpg"
+  },
+  {
+   "baslik": "AI vultures devour remains of bankrupt companies and feast on employee data",
+   "link": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+   "kaynak": "Ars Technica",
+   "dil": "en",
+   "tarih": "2026-12-14T12:00:59+00:00",
+   "ozet": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data.",
+   "gorsel": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/personal-data-vulture-1152x648.jpg"
+  },
+  {
+   "baslik": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+   "link": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+   "kaynak": "MIT Technology Review",
+   "dil": "en",
+   "tarih": "2026-12-14T10:00:00+00:00",
+   "ozet": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach…",
+   "gorsel": ""
+  },
+  {
+   "baslik": "Why dim software factories are the way forward",
+   "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+   "kaynak": "MIT Technology Review",
+   "dil": "en",
+   "tarih": "2026-12-11T18:23:07+00:00",
+   "ozet": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a…",
+   "gorsel": "https://wp.technologyreview.com/wp-content/uploads/2026/12/iStock-1026914886.jpg?w=840"
+  },
+  {
+   "baslik": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+   "link": "https://huggingface.co/blog/training-swarms-part-2",
+   "kaynak": "Hugging Face",
+   "dil": "en",
+   "tarih": "2026-12-11T00:00:00+00:00",
+   "ozet": "",
+   "gorsel": ""
+  },
+  {
+   "baslik": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+   "link": "https://huggingface.co/blog/hf-s3ream",
+   "kaynak": "Hugging Face",
+   "dil": "en",
+   "tarih": "2026-12-11T00:00:00+00:00",
+   "ozet": "",
+   "gorsel": ""
+  },
+  {
+   "baslik": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+   "link": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+   "kaynak": "Ars Technica",
+   "dil": "en",
+   "tarih": "2026-12-10T19:48:22+00:00",
+   "ozet": "Panos Panay hints at smart glasses and various form factors.",
+   "gorsel": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308582583-1024x648.jpg"
+  },
+  {
+   "baslik": "New updates to SynthID Detector",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+   "kaynak": "Google Blog",
+   "dil": "en",
+   "tarih": "2026-12-10T17:00:00+00:00",
+   "ozet": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+   "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Cred.max-600x600.format-webp.webp"
+  },
+  {
+   "baslik": "Playground is expanding to more countries and languages around the world.",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+   "kaynak": "Google Blog",
+   "dil": "en",
+   "tarih": "2026-12-10T17:00:00+00:00",
+   "ozet": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
+   "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/playgroundbanner.max-600x600.format-webp.webp"
+  },
+  {
+   "baslik": "Search Live adds new visual responses for your voice conversations.",
+   "link": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+   "kaynak": "Google Blog",
+   "dil": "en",
+   "tarih": "2026-12-10T17:00:00+00:00",
+   "ozet": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
+   "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-600x600.format-webp.webp"
+  },
+  {
+   "baslik": "Our work with the Farm Bureau to support U.S. farmers",
+   "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+   "kaynak": "Google Blog",
+   "dil": "en",
+   "tarih": "2026-12-10T16:00:00+00:00",
+   "ozet": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
+   "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Indiana_Geo.max-600x600.format-webp.webp"
+  },
+  {
+   "baslik": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+   "link": "https://huggingface.co/blog/qvac/transcribepsy2",
+   "kaynak": "Hugging Face",
+   "dil": "en",
+   "tarih": "2026-12-10T09:18:08+00:00",
+   "ozet": "",
+   "gorsel": ""
+  },
+  {
+   "baslik": "Try your Google AI Ultra plan in eligible coding agents",
+   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+   "kaynak": "Google Blog",
+   "dil": "en",
+   "tarih": "2026-12-09T22:30:00+00:00",
+   "ozet": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+   "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x15.max-600x600.format-webp_EbHudC1.webp"
+  },
+  {
+   "baslik": "We’re co-designing an AI research assistant for policymakers.",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+   "kaynak": "Google Blog",
+   "dil": "en",
+   "tarih": "2026-12-09T17:00:00+00:00",
+   "ozet": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
+   "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/01_Body_Photo_-_Policy_Compass_.max-600x600.format-webp.webp"
+  },
+  {
+   "baslik": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+   "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+   "kaynak": "MIT Technology Review",
+   "dil": "en",
+   "tarih": "2026-12-09T14:54:05+00:00",
+   "ozet": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following…",
+   "gorsel": ""
+  },
+  {
+   "baslik": "Fraud prevention as a catalyst for growth",
+   "link": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+   "kaynak": "MIT Technology Review",
+   "dil": "en",
+   "tarih": "2026-12-09T14:22:13+00:00",
+   "ozet": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale…",
+   "gorsel": "https://wp.technologyreview.com/wp-content/uploads/2026/11/MIT_Plaid_V10_111826_COVER.png?w=840"
+  },
+  {
+   "baslik": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+   "link": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+   "kaynak": "NVIDIA Blog",
+   "dil": "en",
+   "tarih": "2026-12-07T22:09:17+00:00",
+   "ozet": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open models they can own and…",
+   "gorsel": "https://blogs.nvidia.com/wp-content/uploads/2026/12/agentic-ai-social-neurips-corp-blog-1920x1080-6014689-1.jpg"
+  },
+  {
+   "baslik": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+   "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+   "kaynak": "NVIDIA Blog",
+   "dil": "en",
+   "tarih": "2026-12-03T16:00:33+00:00",
+   "ozet": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a…",
+   "gorsel": "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61089-rrb-super-intelligence-si-for_SSA03413-scaled.jpg"
+  },
+  {
+   "baslik": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+   "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
+   "kaynak": "NVIDIA Blog",
+   "dil": "en",
+   "tarih": "2026-12-01T22:23:50+00:00",
+   "ozet": "Putting agents to work requires secure, trusted infrastructure — and NVIDIA and its partners are collaborating to build these systems for every industry, shared Justin Boitano, the company’s vice president of…",
+   "gorsel": "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61123-rrb-Building-Trust-in-the-Age-of-Agents-DEB36404-scaled.jpg"
+  },
+  {
+   "baslik": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+   "link": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+   "kaynak": "NVIDIA Blog",
+   "dil": "en",
+   "tarih": "2026-12-01T18:00:22+00:00",
+   "ozet": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model…",
+   "gorsel": "https://blogs.nvidia.com/wp-content/uploads/2026/11/logo-lockup-press-aws-1920x1080-1.jpg"
+  },
+  {
+   "baslik": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
+   "link": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
+   "kaynak": "NVIDIA Blog",
+   "dil": "en",
+   "tarih": "2026-12-01T10:00:52+00:00",
+   "ozet": "Wireless networks are built to connect devices, but the same signals can also help them understand the physical world. NVIDIA Aerial Sense, a new open source portfolio announced today, extracts information from 5G and…",
+   "gorsel": "https://blogs.nvidia.com/wp-content/uploads/2026/12/NVIDIA-Wireless-Networks-Physical-AI.jpg"
+  },
+  {
+   "baslik": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
+   "link": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
+   "kaynak": "NVIDIA Blog",
+   "dil": "en",
+   "tarih": "2026-12-01T10:00:47+00:00",
+   "ozet": "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially putting lives at…",
+   "gorsel": "https://blogs.nvidia.com/wp-content/uploads/2026/11/gtc-dc-geonemo.jpeg"
+  }
+ ],
+ "videolar": [
+  {
+   "id": "2Lx_Bgd7ILo",
+   "baslik": "What’s new with GPT-6.3 Astra?",
+   "kanal": "OpenAI",
+   "tarih": "2026-12-18T23:37:19+00:00",
+   "ozet": "GPT‑6.3 Astra is now available in ChatGPT, Codex, and the API. It follows your feedback more closely over long conversations, weighs conflicting evidence, and interprets sound and…"
+  },
+  {
+   "id": "dsZYoxcd_zQ",
+   "baslik": "Lay down your own greatest hits with ChatGPT Voice.",
+   "kanal": "OpenAI",
+   "tarih": "2026-12-18T19:52:10+00:00",
+   "ozet": ""
+  },
+  {
+   "id": "5QSvEFeWSXc",
+   "baslik": "Plan your next group trip with ChatGPT Sites",
+   "kanal": "OpenAI",
+   "tarih": "2026-12-18T19:50:56+00:00",
+   "ozet": "Operators are standing by! Included in ChatGPT Plus and Pro."
+  },
+  {
+   "id": "shv234jzvXY",
+   "baslik": "AI News: We Got A Flood of New AI This Week!",
+   "kanal": "Matt Wolfe",
+   "tarih": "2026-12-18T19:09:21+00:00",
+   "ozet": "Here's the AI News you probably missed this week. Sign up and get free credits to try @GensparkProduct Media Studio here…"
+  },
+  {
+   "id": "QPYTYjiotXQ",
+   "baslik": "5 ChatGPT plugins from OpenAI’s one-day hackathon",
+   "kanal": "OpenAI",
+   "tarih": "2026-12-18T19:00:27+00:00",
+   "ozet": "What would you build if your product could live inside ChatGPT? We brought founders and developers together at OpenAI HQ in San Francisco for the Built for ChatGPT Hackathon. By…"
+  },
+  {
+   "id": "-R7LTOhCTrg",
+   "baslik": "How GPT-6.3 Astra catches bugs across files",
+   "kanal": "OpenAI",
+   "tarih": "2026-12-18T18:00:34+00:00",
+   "ozet": "A seemingly harmless change in one file can break something in another. CodeRabbit co-founder and CEO Harjot Gill shares how GPT-6.3 Astra handled one of the hardest parts of AI…"
+  },
+  {
+   "id": "3ZQbp3FMCyA",
+   "baslik": "ChatGPT for Marketing | Market beyond your means",
+   "kanal": "OpenAI",
+   "tarih": "2026-12-18T17:11:39+00:00",
+   "ozet": "This was going to be an email. With ChatGPT for Marketing, teams of any size can turn a single idea into an entire campaign. Our new Marketing plugin draws on your customer…"
+  },
+  {
+   "id": "gPHHwIfr_7Y",
+   "baslik": "ChatGPT Controlled My Computer With a Finger Snap",
+   "kanal": "Matt Wolfe",
+   "tarih": "2026-12-17T21:39:05+00:00",
+   "ozet": "Sharing the latest news and advancements in AI Discover More: 🛠️ Explore AI Tools & News: https://futuretools.io/ 📰 Weekly Newsletter: https://futuretools.io/newsletter Socials: ❌…"
+  },
+  {
+   "id": "7GZkLqD6qJg",
+   "baslik": "Astra-6.3, Model 7, and Hyper-Acceleration",
+   "kanal": "AI Explained",
+   "tarih": "2026-12-17T18:39:07+00:00",
+   "ozet": "Anthropic’s internal Model 7, 6.3 Astra and the amazing things you can now do with it, the privacy bonfire, the AECI explosion, BounceBench, two beefy reports read in full, plus a…"
+  },
+  {
+   "id": "l3FJZzTTXl0",
+   "baslik": "A look back at AI in 2026 with Hannah Fry",
+   "kanal": "Google DeepMind",
+   "tarih": "2026-12-17T18:00:28+00:00",
+   "ozet": "That’s a wrap! 2026 has been a landmark year for AI research—from understanding the human brain and forecasting extreme weather to exploring how models reason and what a post-AGI…"
+  },
+  {
+   "id": "mY9lemOtqmU",
+   "baslik": "The latest from our biology team",
+   "kanal": "Anthropic",
+   "tarih": "2026-12-17T17:24:23+00:00",
+   "ozet": "Since we recorded our last episode, our biology team’s work with Claude has picked up pace. Our producer caught up with the team ahead of a big announcement. What do you want to…"
+  },
+  {
+   "id": "1tyywaRhWck",
+   "baslik": "Introducing Claude Conjectures",
+   "kanal": "Anthropic",
+   "tarih": "2026-12-17T17:12:59+00:00",
+   "ozet": "Our molecular biology team has worked with Claude to produce tens of thousands of candidate discoveries. Today, we’re sharing the first several hundred in an open catalog, Claude…"
+  },
+  {
+   "id": "OQqZc8jLkHg",
+   "baslik": "Build it before you build it. ✈️",
+   "kanal": "NVIDIA",
+   "tarih": "2026-12-17T14:00:04+00:00",
+   "ozet": "Aircraft engineers test designs virtually long before a plane takes flight. Engineers designing AI factories can use the same approach to see how a facility will run before…"
+  },
+  {
+   "id": "aCTQE97erXo",
+   "baslik": "Swap genres & restyle tracks | How to with Lyria 4 (Ep.3)",
+   "kanal": "Google DeepMind",
+   "tarih": "2026-12-17T12:10:42+00:00",
+   "ozet": "Learn how to swap genres, restyle arrangements, and transform tracks in Lyria 4 while preserving core musical ideas. In Episode 3 of “How to with Lyria 4,” creative technologist…"
+  },
+  {
+   "id": "eLFdS1IlZws",
+   "baslik": "Diffusers.js: diffusion models in JavaScript, on WebGPU",
+   "kanal": "Hugging Face",
+   "tarih": "2026-12-17T11:58:42+00:00",
+   "ozet": "We just released a preview of Diffusers.js: diffusion models in JavaScript, running on WebGPU. The image in this video was generated in a browser tab, on my own GPU. No server, no…"
+  },
+  {
+   "id": "KopRwfR2RJg",
+   "baslik": "Building More Efficient AI Factories from Design to Production",
+   "kanal": "NVIDIA",
+   "tarih": "2026-12-17T11:00:10+00:00",
+   "ozet": "How do you design, build, and operate an AI factory that delivers more value? NVIDIA’s Carter Abdallah joins leaders from Nebius and Dassault Systèmes at GTC Berlin to explore AI…"
+  },
+  {
+   "id": "QOscc5DLlRQ",
+   "baslik": "Let's See What AI Can Do Today",
+   "kanal": "Matt Wolfe",
+   "tarih": "2026-12-17T01:23:33+00:00",
+   "ozet": "Come hang out while I explore the world of AI in real time. We'll test new AI tools, react to the latest news, watch videos, explore weird experiments, build cool stuff, and go…"
+  },
+  {
+   "id": "j2OwxOGwadU",
+   "baslik": "This solution defies* expectations",
+   "kanal": "3Blue1Brown",
+   "tarih": "2026-12-16T22:51:55+00:00",
+   "ozet": "Did I say defies? I meant \"makes clever use of\". Virtual career fair: https://3b1b.com/talent Patreon post with solutions to others…"
+  },
+  {
+   "id": "LMPo_oh-T1U",
+   "baslik": "ChatGPT Just Changed How I Use My Computer",
+   "kanal": "Matt Wolfe",
+   "tarih": "2026-12-16T19:58:28+00:00",
+   "ozet": "Skydive actually blew me away. Join my free newsletter: https://futuretools.io/ Discover More: 🛠️ Explore AI Tools & News: https://futuretools.io/ 📰 Weekly Newsletter…"
+  },
+  {
+   "id": "a22ukUDFHgY",
+   "baslik": "Edit stems & extend tracks | How to with Lyria 4 (Ep. 2)",
+   "kanal": "Google DeepMind",
+   "tarih": "2026-12-16T18:15:50+00:00",
+   "ozet": "Learn how to edit stems, extend arrangements, and in-paint audio in Lyria 4 without destroying your mix. In Episode 2 of “How to with Lyria 4,” creative technologist Arlander and…"
+  },
+  {
+   "id": "1I5ty4lQl2c",
+   "baslik": "What could AI help us discover?",
+   "kanal": "Anthropic",
+   "tarih": "2026-12-16T15:38:16+00:00",
+   "ozet": "Could AI compress a century of scientific progress into a decade? Meet the scientists trying to make that happen, and hear the story behind one of their first findings. Listen to…"
+  },
+  {
+   "id": "kqsnjxIbCTg",
+   "baslik": "Build a track with audio & edit lyrics | How to with Lyria 4 (Ep. 1)",
+   "kanal": "Google DeepMind",
+   "tarih": "2026-12-16T12:05:24+00:00",
+   "ozet": "Learn how to build a track from audio, edit lyrics, and translate vocal lines in Lyria 4. In Episode 1 of “How to with Lyria 4,” creative technologist Arlander and research…"
+  },
+  {
+   "id": "gDcIGyv1BKI",
+   "baslik": "Proving passive 3D quantum memory with Gemini 4 and Lean",
+   "kanal": "Google DeepMind",
+   "tarih": "2026-12-16T10:28:33+00:00",
+   "ozet": "Quantum computers are incredibly sensitive, spending 99.9% of their time correcting errors. A \"passive\" quantum memory, capable of storing fragile quantum bits (qubits) as…"
+  },
+  {
+   "id": "WsdgTvE8N4A",
+   "baslik": "DeepSeek’s New AI: This Is Where It Gets Insane",
+   "kanal": "Two Minute Papers",
+   "tarih": "2026-12-16T10:26:22+00:00",
+   "ozet": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 DeepSeek V4.1 Flash 1214: https://api-docs.deepseek.com/news/news261214/ Sources…"
+  },
+  {
+   "id": "7xRooahzm-8",
+   "baslik": "Making a track with Mathame and Lyria 4",
+   "kanal": "Google DeepMind",
+   "tarih": "2026-12-15T17:57:04+00:00",
+   "ozet": "We invited electronic duo Mathame (Matteo and Amedeo), local session musicians, a creative technologist, and a research engineer to Milan for a creative session using Lyria 4…"
+  },
+  {
+   "id": "arDChGn9LJI",
+   "baslik": "New AI model made for your PHONE (no WiFi needed!)",
+   "kanal": "Matt Wolfe",
+   "tarih": "2026-12-15T16:20:02+00:00",
+   "ozet": "Sharing the latest news and advancements in AI Discover More: 🛠️ Explore AI Tools & News: https://futuretools.io/ 📰 Weekly Newsletter: https://futuretools.io/newsletter Socials: ❌…"
+  },
+  {
+   "id": "OvlxQGTuwow",
+   "baslik": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
+   "kanal": "Two Minute Papers",
+   "tarih": "2026-12-15T12:39:27+00:00",
+   "ozet": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers GPT 6.3 Astra System Card: https://deploymentsafety.openai.com/gpt-6-3-astra…"
+  },
+  {
+   "id": "SNiOGPa752Q",
+   "baslik": "GPT-6.3 Astra is WAY Better Than I Expected!",
+   "kanal": "Matt Wolfe",
+   "tarih": "2026-12-15T00:08:48+00:00",
+   "ozet": "OpenAI released GPT-6.3 Astra and it's really good! (NOT Sponsored) Discover More: 🛠️ Explore AI Tools & News: https://futuretools.io/ 📰 Weekly Newsletter…"
+  },
+  {
+   "id": "pcAHBLaR3jY",
+   "baslik": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
+   "kanal": "Two Minute Papers",
+   "tarih": "2026-12-14T08:23:10+00:00",
+   "ozet": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers My earlier interviews with the creators: Demis Hassabis…"
+  },
+  {
+   "id": "UbFxwXOqi9Y",
+   "baslik": "Powering SI Factories: Unlocking Grid Capacity, Innovation, and Energy Independence",
+   "kanal": "NVIDIA",
+   "tarih": "2026-12-11T20:30:17+00:00",
+   "ozet": "How can AI factories deliver more computing while making better use of the power grid? Explore how NVIDIA DSX, advances in power and cooling, and collaboration across the energy…"
+  },
+  {
+   "id": "eog15BLdmh4",
+   "baslik": "What could AI help us discover?",
+   "kanal": "Anthropic",
+   "tarih": "2026-12-11T14:44:44+00:00",
+   "ozet": "Could AI compress a century of scientific progress into a decade? Meet the scientists trying to make that happen, and hear the story behind one of their first findings. What do…"
+  },
+  {
+   "id": "RgXOg5SzkWM",
+   "baslik": "Welcome to Anthropic",
+   "kanal": "Anthropic",
+   "tarih": "2026-12-11T14:43:36+00:00",
+   "ozet": "One of the first things every new employee hears is that “Anthropic is not a normal company” in an onboarding talk from our co-founder, Jack Clark. Join us for orientation and…"
+  },
+  {
+   "id": "qLA1x2ytak8",
+   "baslik": "Inside Anthropic: Our new podcast",
+   "kanal": "Anthropic",
+   "tarih": "2026-12-11T14:41:51+00:00",
+   "ozet": "How can AI make our lives better? How could it go wrong? And how can we make sure we build it safely? We started Anthropic to answer questions like these. On Inside Anthropic…"
+  },
+  {
+   "id": "FRxrnyYaNuc",
+   "baslik": "16 ants on a circle",
+   "kanal": "3Blue1Brown",
+   "tarih": "2026-12-11T14:39:45+00:00",
+   "ozet": "Part of a series of monthly puzzlers: https://momath.org/mindbenders/"
+  },
+  {
+   "id": "PjoqI7yKpec",
+   "baslik": "Unfathomable intricacy arising from simple expressions",
+   "kanal": "3Blue1Brown",
+   "tarih": "2026-12-10T19:22:53+00:00",
+   "ozet": "A few musings prompted by staring at my coffee mug while working on a new video."
+  },
+  {
+   "id": "aR-FiR0kMeQ",
+   "baslik": "Turn Forecasts Into Action: SI for Disaster Readiness",
+   "kanal": "NVIDIA",
+   "tarih": "2026-12-10T18:45:59+00:00",
+   "ozet": "See how NVIDIA Earth-2 and geospatial AI can bring together weather forecasts, Earth observation, and infrastructure data to help communities prepare for disasters. This GTC…"
+  },
+  {
+   "id": "BsfkD3cw1fU",
+   "baslik": "NVIDIA's AI Just Made Game Physics Insanely Fast",
+   "kanal": "Two Minute Papers",
+   "tarih": "2026-12-10T09:22:15+00:00",
+   "ozet": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The paper is available here: https://zhoujingyu.com/nedo/ Try it out…"
+  },
+  {
+   "id": "zWJG0_u9ClU",
+   "baslik": "Driving Mission Impact in Government With Accelerated Computing",
+   "kanal": "NVIDIA",
+   "tarih": "2026-12-10T00:36:20+00:00",
+   "ozet": "Hear how government leaders are moving AI from pilots to measurable results. This GTC Washington, D.C. panel explores how mission needs shape choices about data, models…"
+  },
+  {
+   "id": "7af1WflDD2U",
+   "baslik": "Architecting Networks at Gigascale: Networking for the Million-GPU AI Factory",
+   "kanal": "NVIDIA",
+   "tarih": "2026-12-09T22:18:23+00:00",
+   "ozet": "See what it takes to make a million GPUs work as one AI factory. This GTC Washington, D.C. Spotlight Session covers how to design compute and networking together, how co-packaged…"
+  },
+  {
+   "id": "tJM1wvycAXg",
+   "baslik": "The music of 3blue1brown",
+   "kanal": "3Blue1Brown",
+   "tarih": "2026-12-08T22:26:15+00:00",
+   "ozet": "Celebrating a 10 year collaboration"
+  },
+  {
+   "id": "9cAkSBXcPUk",
+   "baslik": "This Free AI Just Made AI Subscriptions Look Ridiculous",
+   "kanal": "Two Minute Papers",
+   "tarih": "2026-12-08T14:23:44+00:00",
+   "ozet": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 Qwen 4 35B is available here: https://huggingface.co/Qwen/Qwen4-35B-A3B Sources…"
+  },
+  {
+   "id": "S402tNrNeg4",
+   "baslik": "The NSA Steps In, as US Govt Grasps Seriousness of AI",
+   "kanal": "AI Explained",
+   "tarih": "2026-12-07T15:40:40+00:00",
+   "ozet": "Frontier models are now being paused at the discretion of the NSA, while labs debate the best mechanisms for ensuring humans control the future. From Anthropic’s proposal and…"
+  },
+  {
+   "id": "yZS9o1nhwBw",
+   "baslik": "Don't Train the Model, Evolve the Harness",
+   "kanal": "Hugging Face",
+   "tarih": "2026-12-07T04:47:21+00:00",
+   "ozet": "What if you could make a small open model competitive with frontier models without touching its weights? This video walks through Joel Niklaus's research at Hugging Face: an…"
+  },
+  {
+   "id": "2Dn7iRX1S5U",
+   "baslik": "Neurips2026 ML Intern Repro Hackathon: Mirendil Office Hours",
+   "kanal": "Hugging Face",
+   "tarih": "2026-12-04T06:43:24+00:00",
+   "ozet": "Neurips2026 ML Intern Repro Hackathon: Mirendil Office Hours"
+  },
+  {
+   "id": "rQktQuQajV0",
+   "baslik": "Claude’s New Discovery Is Not What You Think",
+   "kanal": "Two Minute Papers",
+   "tarih": "2026-12-03T09:52:34+00:00",
+   "ozet": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The paper is available here…"
+  },
+  {
+   "id": "xIISDN1iFe8",
+   "baslik": "Neurips2026 ML Intern Repro Hackathon: Modal Office Hours",
+   "kanal": "Hugging Face",
+   "tarih": "2026-12-03T05:33:11+00:00",
+   "ozet": "Neurips2026 ML Intern Repro Hackathon: Modal Office Hours"
+  },
+  {
+   "id": "69lmLakvDdE",
+   "baslik": "Threat of Superintelligent AI and the Future of Human Civilization | Lex Fridman Podcast #506",
+   "kanal": "Lex Fridman",
+   "tarih": "2026-12-01T20:53:53+00:00",
+   "ozet": "Daniel Kokotajlo is an AI researcher, executive director of the AI Futures Project, lead author of AI 2027 and co-author of AI 2040, detailed scenarios of how the transition to…"
+  },
+  {
+   "id": "jDa0PE8k-5o",
+   "baslik": "The three fruits puzzle",
+   "kanal": "3Blue1Brown",
+   "tarih": "2026-11-30T21:30:49+00:00",
+   "ozet": "Artwork by Claire Vermillion, animations by Aaron Gostein Part of a series of monthly puzzlers: https://momath.org/mindbenders/"
+  },
+  {
+   "id": "mjCzwfAA7uo",
+   "baslik": "Hugging Face Journal Club: Idea basins and how agents explore ideas",
+   "kanal": "Hugging Face",
+   "tarih": "2026-11-30T15:38:27+00:00",
+   "ozet": "The Hugging Face research team discuss one of the most useful concepts in understanding multi-agent / swarm systems today: idea basins. Based on the following two articles: - How…"
+  },
+  {
+   "id": "oFI3ohzJDTY",
+   "baslik": "AI for Science at Hugging Face",
+   "kanal": "Hugging Face",
+   "tarih": "2026-11-27T14:00:18+00:00",
+   "ozet": "What does the AI for Science team actually do at Hugging Face? In this deep dive, Aritra sits down with ML researcher Emma to explore Hugging Science (Hugging Face’s initiative to…"
+  },
+  {
+   "id": "zqzk43bSdDI",
+   "baslik": "We've been asking: “What if AI solved the Riemann Hypothesis?”",
+   "kanal": "3Blue1Brown",
+   "tarih": "2026-11-22T02:02:12+00:00",
+   "ozet": "Hypothetical no more Announcement by Levent Alpöge: https://alpo.ge/remark.pdf Comments from Alessandro Maria Masullo on his work on GRH: https://sites.google.com/view/tmotp/home…"
+  },
+  {
+   "id": "KGA7B_c_S4s",
+   "baslik": "Anthropic IPOs, GPT 6.2 Astra Arrives, But There’s a Bigger Story",
+   "kanal": "AI Explained",
+   "tarih": "2026-11-19T20:03:10+00:00",
+   "ozet": "GPT 6.2 Astra is OpenAI’s best model, so for each of the last 4 years this would have been the only headline. But now Gemini is catching up fast, with 4 Carbon and Neon, and…"
+  },
+  {
+   "id": "583ThJIqQ7k",
+   "baslik": "Fable 5.2: The Self-Improvement Loop Keeps Loopin’ … (plus Gemini Carbon)",
+   "kanal": "AI Explained",
+   "tarih": "2026-11-10T23:11:36+00:00",
+   "ozet": "I’ve read the full Fable 5.2 report at 264 pages, the 30 page METR RSI report, and tested Gemini Carbon and Fable 5.2 hundreds of times. There’s too much to cover in one video…"
+  },
+  {
+   "id": "0Kw6_DTZPrY",
+   "baslik": "‘We may release models we can’t control’: Amodei, Altman … and Gemini Carbon",
+   "kanal": "AI Explained",
+   "tarih": "2026-11-02T17:02:16+00:00",
+   "ozet": "You know what, by AI standards, it might not have been the craziest week, but that doesn’t mean several headline-worthy things happened - from Altman and Anthropic implying they…"
+  },
+  {
+   "id": "ZAzWPE9CItg",
+   "baslik": "AI Crisis in Math: Navier-Stokes, Riemann Hypothesis & Complexity Theory | Lex Fridman Podcast #503",
+   "kanal": "Lex Fridman",
+   "tarih": "2026-10-26T22:51:51+00:00",
+   "ozet": "Ankur Moitra, Steven Brunton and Alex Kontorovich are three mathematicians who can speak to this incredible moment in the history of mathematics, when AI solved some of its…"
+  },
+  {
+   "id": "FGCP2F_7rQk",
+   "baslik": "Inside Taiwan's Night Markets & AI Revolution w/ Jensen Huang & Lex Fridman",
+   "kanal": "Lex Fridman",
+   "tarih": "2026-10-13T21:26:16+00:00",
+   "ozet": "I've been traveling the world a bit. One of the most incredible experiences was getting to visit Taiwan with Jensen Huang. It was wild 🤯 Huge crowds, insanely good street food at…"
+  },
+  {
+   "id": "C4Sq3Rot8FU",
+   "baslik": "AI Labs Warn Race Makes Breach ‘Inevitable’",
+   "kanal": "AI Explained",
+   "tarih": "2026-10-12T22:52:31+00:00",
+   "ozet": "In the week that software got reverse engineered, Sam Altman warned 6.1 Astra ‘tipped toward [breach risk], and Muse Wonder showed the race isn’t slowing, I try to step back and…"
+  }
+ ]
+}

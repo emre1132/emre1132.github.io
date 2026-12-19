@@ -1,92 +1,80 @@
 <!DOCTYPE html>
-<html lang="tr">
+<html lang="tr" data-kok="">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kalem araçları | Adliye personeli için süre ve teftiş hesapları</title>
-<meta name="description" content="Kesinleşme ve süre hesabı, gecikmeli yargı kontrolü, hâkim iş cetveli sağlaması ve teftiş kontrol listesi. Hesaplar tarayıcıda yapılır, veri gönderilmez.">
+<title>Yapay Zekâ Gündemi | Haberler, videolar ve yazılar</title>
+<meta name="description" content="Yapay zekâ dünyasından Türkçe ve İngilizce haberler, videolar ve sade Türkçe yazılar. Her 3 saatte güncellenir.">
+<meta property="og:title" content="Yapay Zekâ Gündemi | Haberler, videolar ve yazılar">
+<meta property="og:description" content="Yapay zekâ dünyasından Türkçe ve İngilizce haberler, videolar ve sade Türkçe yazılar. Her 3 saatte güncellenir.">
+<link rel="icon" href="data:image/svg+xml,<svg width='26' height='26' viewBox='0 0 26 26' xmlns='http://www.w3.org/2000/svg'><rect width='26' height='26' rx='6' fill='%2317142E'/><circle cx='8' cy='13' r='2.6' fill='%23ECEBF4'/><circle cx='13' cy='13' r='2.6' fill='%23ECEBF4' opacity='.6'/><circle cx='18' cy='13' r='2.6' fill='%23E8A32B'/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;700&family=Spectral:wght@500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/stil.css">
 </head>
 <body>
 <header class="ust"><div class="kap">
-  <a class="marka" href="./">Kalem araçları</a>
+  <a class="marka" href="index.html"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><rect width="26" height="26" rx="6" fill="#17142E"/><circle cx="8" cy="13" r="2.6" fill="#ECEBF4"/><circle cx="13" cy="13" r="2.6" fill="#ECEBF4" opacity=".6"/><circle cx="18" cy="13" r="2.6" fill="#E8A32B"/></svg>Yapay Zekâ Gündemi</a>
   <nav aria-label="Ana menü">
-    <a href="kesinlesme.html">Kesinleşme ve süre</a>
-    <a href="gecikmeli-yargi.html">Gecikmeli yargı</a>
-    <a href="is-cetveli.html">Hâkim iş cetveli</a>
-    <a href="teftis-rehberi.html">Teftiş rehberi</a>
-    <a href="baglantilar.html">Bağlantılar</a>
+    <a href="index.html" aria-current="page">Gündem</a>
+    <a href="haberler.html">Haberler</a>
+    <a href="videolar.html">Videolar</a>
+    <a href="yazilar/index.html">Yazılar</a>
   </nav>
+  <span class="guncel"><span class="nabiz" aria-hidden="true"></span><span id="guncel-yazi">Akış her 3 saatte güncellenir</span></span>
 </div></header>
 
 <main class="kap">
-  <h1>Kalemde her gün sorulan hesaplar, tek yerde</h1>
-  <p class="giris">Yazı işleri ve kalem personeli için hazırlanmış hesap araçları. Hepsi tarayıcınızda çalışır;
-    girdiğiniz tarih ve sayılar bu bilgisayardan çıkmaz.</p>
 
-  <section class="defter-zemin on-hesap" aria-labelledby="hizli-baslik">
-    <form id="hizli" novalidate>
-      <h2 id="hizli-baslik" style="margin-top:0">Hızlı kesinleşme</h2>
-      <label for="h-tarih">Tebliğ tarihi</label>
-      <input type="date" id="h-tarih" required>
-      <label for="h-usul">Karar türü</label>
-      <select id="h-usul"></select>
-      <button class="dugme" type="submit">Kesinleşmeyi hesapla</button>
-      <p class="ipucu" style="margin-top:12px">Elektronik tebligat, çok taraflı dosya ve elle süre için
-        <a href="kesinlesme.html">ayrıntılı hesaplayıcıyı</a> kullanın.</p>
-    </form>
-    <div id="hizli-sonuc" aria-live="polite">
-      <p class="bos">Tebliğ tarihini girin; son gün ve kesinleşme tarihi burada mühürlenir.</p>
-    </div>
-  </section>
+<section class="manset" aria-label="Manşet">
+  <div id="lider"><p class="bos">Akış yükleniyor…</p></div>
+  <aside class="akis" aria-labelledby="akis-baslik">
+    <h2 id="akis-baslik"><span class="nabiz" aria-hidden="true"></span>Son gelenler</h2>
+    <ol id="akis"></ol>
+  </aside>
+</section>
 
-  <h2>Araçlar</h2>
-  <div class="dizin">
-    <a class="satir" href="kesinlesme.html"><strong>Kesinleşme ve süre</strong>
-      <span>Tebliğden son güne: hafta sonu, resmî tatil, arife ve adlî tatil uzatmaları. Birden çok taraf için dosyanın kesinleşme tarihi.</span>
-      <span class="dayanak-k">CMK 273, 291, 331/4 · HMK 104 · 7201 md. 7/a</span></a>
-    <a class="satir" href="gecikmeli-yargi.html"><strong>Gecikmeli yargı</strong>
-      <span>Açılış tarihinden bu yana geçen süre ve eşiği (varsayılan 36 ay) aşan dosyalar. Tek tek ya da liste hâlinde.</span>
-      <span class="dayanak-k">Derdest dosya bildirimi</span></a>
-    <a class="satir" href="is-cetveli.html"><strong>Hâkim iş cetveli</strong>
-      <span>UYAP iş cetveli rakamlarından A, B, C, D ve kalan; devir zinciri, parite ve terfi dönemi kontrolleri.</span>
-      <span class="dayanak-k">Usul ve Esaslar m.4, 5, 9, 11</span></a>
-    <a class="satir" href="teftis-rehberi.html"><strong>Teftiş rehberi</strong>
-      <span>Kalem denetiminin dokuz formu, sütunları ve hazırlık kontrol listesi. İşaretleriniz bu tarayıcıda saklanır.</span>
-      <span class="dayanak-k">Kalem denetimi</span></a>
-    <a class="satir" href="baglantilar.html"><strong>Bağlantılar</strong>
-      <span>UYAP portalları, mevzuat, karar arama ve kurum siteleri.</span>
-      <span class="dayanak-k">Resmî kaynaklar</span></a>
-  </div>
+<section class="bolum" aria-labelledby="v-b">
+  <div class="bolum-bas"><h2 id="v-b">Videolar</h2><a href="videolar.html">Tüm videolar</a></div>
+  <div class="videolar" id="videolar"></div>
+</section>
+
+<section class="bolum iki-sutun" aria-label="Haberler">
+  <div><div class="bolum-bas"><h2>Türkçe haberler</h2><a href="haberler.html?dil=tr">Tümü</a></div><div id="tr"></div></div>
+  <div><div class="bolum-bas"><h2>Dünyadan</h2><a href="haberler.html?dil=en">Tümü</a></div><div id="en"></div></div>
+</section>
+
+<section class="bolum" aria-labelledby="y-b">
+  <div class="bolum-bas"><h2 id="y-b">Yazılar</h2><a href="yazilar/index.html">Tüm yazılar</a></div>
+  <div class="yazilar" id="yazilar"></div>
+</section>
 </main>
 
 <footer class="alt"><div class="kap">
-  <p>Hesaplar yalnızca tarayıcınızda yapılır; girdiğiniz bilgiler hiçbir sunucuya gönderilmez ve kaydedilmez.</p>
-  <p>Sonuçlar yardımcıdır. Kararı tebligat evrakı, dosya ve güncel mevzuat üzerinden doğrulayınız. Gerçek esas numarası, taraf adı ya da kimlik bilgisi girmeniz gerekmez.</p>
-  <p>emrekaya.tech</p>
+  <p>Haberler, yayıncıların RSS akışlarından her 3 saatte bir otomatik derlenir. Yalnızca başlık ve yayıncının verdiği kısa özet gösterilir;
+    habere tıklayınca kaynağın kendi sitesine gidersiniz. Haber ve görsellerin hakları yayıncılarına aittir.</p>
+  <p>Videolar YouTube üzerinden oynatılır. Oynat düğmesine basana kadar video yüklenmez; oynatıcı çerez azaltılmış modda açılır.</p>
+  <p>Yazılar bu siteye özgüdür. · emrekaya.tech</p>
 </div></footer>
-
-<script src="assets/kesinlesme-motor.js"></script>
-<script src="assets/coklu-taraf.js"></script>
-<script src="assets/ortak.js"></script>
-<script src="assets/usul-secimi.js"></script>
+<script src="assets/akis.js"></script>
+<script src="assets/yazilar.js"></script>
 <script>
-  usulSeceneklerini($("#h-usul"), false);
-  $("#hizli").addEventListener("submit", (e) => {
-    e.preventDefault();
-    const kutu = $("#hizli-sonuc");
-    const t = $("#h-tarih").value;
-    if (!t) { kutu.innerHTML = `<p class="hata-yazi">Tebliğ tarihini girin.</p>`; return; }
-    const r = hesaplaCokluTaraf([{ ad: "Taraf", teblig_tarihi: t, teblig_turu: "normal" }], $("#h-usul").value);
-    const s = r.taraflar[0];
-    if (s.durum !== "hesaplandi") { kutu.innerHTML = `<p class="hata-yazi">${esc(s.mesaj)}</p>`; return; }
-    kutu.innerHTML = muhur("Kesinleşme", s.kesinlesme) +
-      `<p>Son gün: <strong>${trTarih(s.son_gun)} ${gunAdi(s.son_gun)}</strong>${s.adli_tatil ? " (adlî tatil uzatması uygulandı)" : ""}</p>` +
-      `<p class="ipucu">${esc(USUL_TURLERI[r.usul].dayanak)}</p>` + tatilVerisiUyarisi(t);
-  });
+$("#yazilar").innerHTML = YAZILAR.map(yaziKarti).join("");
+akisiYukle().then((v) => {
+  const h = v.haberler;
+  const lider = h.find((x) => x.dil === "tr" && x.gorsel) || h.find((x) => x.gorsel) || h[0];
+  $("#lider").innerHTML = liderHaber(lider);
+  const akis = h.filter((x) => x !== lider).slice(0, 9);
+  $("#akis").innerHTML = akis.map(akisOgesi).join("");
+  const kanallar = new Set();
+  const vitrin = v.videolar.filter((x) => !kanallar.has(x.kanal) && kanallar.add(x.kanal)).slice(0, 4);
+  $("#videolar").innerHTML = vitrin.map(videoKarti).join("");
+  const gosterilen = new Set([lider, ...akis]);
+  const goster = (dil) => h.filter((x) => x.dil === dil && !gosterilen.has(x)).slice(0, 6);
+  $("#tr").innerHTML = goster("tr").map(listeHaber).join("") || `<p class="bos">Şu an Türkçe haber yok.</p>`;
+  $("#en").innerHTML = goster("en").map(listeHaber).join("") || `<p class="bos">Şu an haber yok.</p>`;
+}).catch((e) => hataGoster($("#lider"), e));
 </script>
 </body>
 </html>

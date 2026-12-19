@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="tr" data-kok="">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Haberler | Yapay Zekâ Gündemi</title>
+<meta name="description" content="Yapay zekâ haberleri: TechCrunch, The Verge, MIT Technology Review, Webrazzi ve diğer kaynaklardan otomatik derleme.">
+<meta property="og:title" content="Haberler | Yapay Zekâ Gündemi">
+<meta property="og:description" content="Yapay zekâ haberleri: TechCrunch, The Verge, MIT Technology Review, Webrazzi ve diğer kaynaklardan otomatik derleme.">
+<link rel="icon" href="data:image/svg+xml,<svg width='26' height='26' viewBox='0 0 26 26' xmlns='http://www.w3.org/2000/svg'><rect width='26' height='26' rx='6' fill='%2317142E'/><circle cx='8' cy='13' r='2.6' fill='%23ECEBF4'/><circle cx='13' cy='13' r='2.6' fill='%23ECEBF4' opacity='.6'/><circle cx='18' cy='13' r='2.6' fill='%23E8A32B'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/stil.css">
+</head>
+<body>
+<header class="ust"><div class="kap">
+  <a class="marka" href="index.html"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><rect width="26" height="26" rx="6" fill="#17142E"/><circle cx="8" cy="13" r="2.6" fill="#ECEBF4"/><circle cx="13" cy="13" r="2.6" fill="#ECEBF4" opacity=".6"/><circle cx="18" cy="13" r="2.6" fill="#E8A32B"/></svg>Yapay Zekâ Gündemi</a>
+  <nav aria-label="Ana menü">
+    <a href="index.html">Gündem</a>
+    <a href="haberler.html" aria-current="page">Haberler</a>
+    <a href="videolar.html">Videolar</a>
+    <a href="yazilar/index.html">Yazılar</a>
+  </nav>
+  <span class="guncel"><span class="nabiz" aria-hidden="true"></span><span id="guncel-yazi">Akış her 3 saatte güncellenir</span></span>
+</div></header>
+
+<main class="kap">
+
+<div class="sayfa-bas"><h1>Haberler</h1>
+  <p>Türkçe ve İngilizce kaynaklardan son 30 günün yapay zekâ haberleri. Genel teknoloji sitelerinden yalnızca yapay zekâyla ilgili olanlar alınır.</p></div>
+<form class="suzgec" id="suzgec" role="search" onsubmit="return false">
+  <div><span class="gizli" id="dil-e">Dil</span><div class="secim" role="group" aria-labelledby="dil-e">
+    <button type="button" data-dil="" aria-pressed="true">Tümü</button><button type="button" data-dil="tr" aria-pressed="false">Türkçe</button><button type="button" data-dil="en" aria-pressed="false">İngilizce</button></div></div>
+  <label>Kaynak<select id="kaynak"><option value="">Tüm kaynaklar</option></select></label>
+  <label>Ara<input type="search" id="ara" placeholder="ör. Gemini, robot"></label>
+  <span class="sayac" id="sayac" aria-live="polite"></span>
+</form>
+<div class="izgara" id="liste"><p class="bos">Akış yükleniyor…</p></div>
+<button type="button" class="dugme" id="daha" hidden>Daha fazla göster</button>
+</main>
+
+<footer class="alt"><div class="kap">
+  <p>Haberler, yayıncıların RSS akışlarından her 3 saatte bir otomatik derlenir. Yalnızca başlık ve yayıncının verdiği kısa özet gösterilir;
+    habere tıklayınca kaynağın kendi sitesine gidersiniz. Haber ve görsellerin hakları yayıncılarına aittir.</p>
+  <p>Videolar YouTube üzerinden oynatılır. Oynat düğmesine basana kadar video yüklenmez; oynatıcı çerez azaltılmış modda açılır.</p>
+  <p>Yazılar bu siteye özgüdür. · emrekaya.tech</p>
+</div></footer>
+<script src="assets/akis.js"></script>
+<script src="assets/yazilar.js"></script>
+<script>
+let veri = [], adet = 24, dil = new URLSearchParams(location.search).get("dil") || "";
+const kucuk = (s) => s.toLocaleLowerCase("tr");
+function ciz() {
+  const k = $("#kaynak").value, a = kucuk($("#ara").value.trim());
+  const s = veri.filter((h) => (!dil || h.dil === dil) && (!k || h.kaynak === k) && (!a || kucuk(h.baslik + " " + h.ozet).includes(a)));
+  $("#liste").innerHTML = s.slice(0, adet).map(haberKarti).join("") || `<p class="bos">Bu süzgeçle eşleşen haber yok. Aramayı kısaltın ya da kaynağı “Tüm kaynaklar” yapın.</p>`;
+  $("#sayac").textContent = `${s.length} haber`;
+  $("#daha").hidden = s.length <= adet;
+  $$("[data-dil]").forEach((b) => b.setAttribute("aria-pressed", b.dataset.dil === dil));
+}
+$$("[data-dil]").forEach((b) => b.addEventListener("click", () => { dil = b.dataset.dil; adet = 24; ciz(); }));
+$("#kaynak").addEventListener("change", () => { adet = 24; ciz(); });
+$("#ara").addEventListener("input", () => { adet = 24; ciz(); });
+$("#daha").addEventListener("click", () => { adet += 24; ciz(); });
+akisiYukle().then((v) => {
+  veri = v.haberler;
+  const kaynaklar = [...new Set(veri.map((h) => h.kaynak))].sort((x, y) => x.localeCompare(y, "tr"));
+  $("#kaynak").insertAdjacentHTML("beforeend", kaynaklar.map((k) => `<option>${esc(k)}</option>`).join(""));
+  ciz();
+}).catch((e) => hataGoster($("#liste"), e));
+</script>
+</body>
+</html>

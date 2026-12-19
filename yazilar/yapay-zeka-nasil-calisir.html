@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="tr" data-kok="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yapay zekâ nasıl çalışır? | Yapay Zekâ Gündemi</title>
+<meta name="description" content="Sohbet botlarının arkasındaki temel fikir: bir sonraki kelimeyi tahmin etmek. Etkileşimli örnekle.">
+<meta property="og:title" content="Yapay zekâ nasıl çalışır? | Yapay Zekâ Gündemi">
+<meta property="og:description" content="Sohbet botlarının arkasındaki temel fikir: bir sonraki kelimeyi tahmin etmek. Etkileşimli örnekle.">
+<link rel="icon" href="data:image/svg+xml,<svg width='26' height='26' viewBox='0 0 26 26' xmlns='http://www.w3.org/2000/svg'><rect width='26' height='26' rx='6' fill='%2317142E'/><circle cx='8' cy='13' r='2.6' fill='%23ECEBF4'/><circle cx='13' cy='13' r='2.6' fill='%23ECEBF4' opacity='.6'/><circle cx='18' cy='13' r='2.6' fill='%23E8A32B'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/stil.css">
+</head>
+<body>
+<header class="ust"><div class="kap">
+  <a class="marka" href="../index.html"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><rect width="26" height="26" rx="6" fill="#17142E"/><circle cx="8" cy="13" r="2.6" fill="#ECEBF4"/><circle cx="13" cy="13" r="2.6" fill="#ECEBF4" opacity=".6"/><circle cx="18" cy="13" r="2.6" fill="#E8A32B"/></svg>Yapay Zekâ Gündemi</a>
+  <nav aria-label="Ana menü">
+    <a href="../index.html">Gündem</a>
+    <a href="../haberler.html">Haberler</a>
+    <a href="../videolar.html">Videolar</a>
+    <a href="../yazilar/index.html" aria-current="page">Yazılar</a>
+  </nav>
+  <span class="guncel"><span class="nabiz" aria-hidden="true"></span><span id="guncel-yazi">Akış her 3 saatte güncellenir</span></span>
+</div></header>
+
+<main class="kap">
+
+<article class="makale">
+  <p class="ust-bilgi"><a href="index.html">Yazılar</a> · 7 dk okuma</p>
+  <h1>Yapay zekâ nasıl çalışır?</h1>
+  <p class="sunus">ChatGPT, Gemini ya da Claude ile konuşurken karşınızda düşünen bir zihin yok; çok iyi eğitilmiş bir tahmin makinesi var. Bu yazıda o makinenin ne yaptığını, kendiniz deneyerek göreceksiniz.</p>
+  <div class="kapak" id="kapak"></div>
+  <div class="icerik">
+
+<h2>Her şey bir tahminle başlar</h2>
+<p>Büyük dil modelleri tek bir işi yapar: önlerindeki metne bakıp sıradaki parçanın ne olabileceğini tahmin ederler. “Bugün hava çok…” diye başlayan bir cümleyi okuyan model, aklındaki her kelimeye bir olasılık verir: “güzel” yüksek, “soğuk” daha düşük, “mavi” neredeyse sıfır.</p>
+<p>Model bu olasılıklardan birini seçer, cümlenin sonuna ekler ve aynı işi tekrar yapar. Uzun ve tutarlı bir yanıt, bu küçük adımın yüzlerce kez tekrarlanmasından oluşur.</p>
+
+<div class="oyuncak" id="oyuncak" aria-live="polite">
+  <p style="margin:0 0 8px;color:var(--soluk)">Küçük bir tahmin makinesi. Bir kelimeye tıklayarak cümleyi siz sürdürün ya da seçimi makineye bırakın.</p>
+  <div class="cumle" id="cumle"></div>
+  <div class="adaylar" id="adaylar"></div>
+  <button type="button" class="dugme" id="makine" style="margin-top:4px">Makine seçsin</button>
+  <button type="button" class="dugme" id="bastan" style="margin-top:4px">Baştan başla</button>
+  <p style="font-size:.88rem;color:var(--soluk);margin:12px 0 0">Bu tablo örnek olsun diye elle yazıldı ve yalnızca son kelimeye bakıyor. Gerçek modeller milyarlarca sayıyla bütün metni birlikte değerlendirir.</p>
+</div>
+
+<h2>Kelime değil, token</h2>
+<p>Modeller metni kelime kelime değil, <em>token</em> denen parçalar hâlinde okur. Sık kullanılan bir kelime tek token olabilir; “gözlükçülerden” gibi uzun bir Türkçe kelime ise birkaç parçaya bölünür. Bu yüzden modellerin sınırları ve ücretleri genellikle kelimeyle değil, token sayısıyla ölçülür.</p>
+
+<h2>Model bunu nereden öğreniyor?</h2>
+<h3>Ön eğitim: okuyarak öğrenmek</h3>
+<p>Model önce internetten, kitaplardan ve kod depolarından derlenen devasa bir metin yığınıyla eğitilir. Her adımda bir metnin devamını tahmin etmeye çalışır, yanılınca içindeki sayılar (parametreler) biraz düzeltilir. Milyarlarca düzeltmenin sonunda model dilbilgisini, olguları ve akıl yürütme kalıplarını “sayılara gömülü” biçimde öğrenmiş olur.</p>
+<h3>İnce ayar: yardımcı olmayı öğrenmek</h3>
+<p>Yalnızca ön eğitim almış bir model soruları yanıtlamak yerine metni sürdürmeye çalışır. Ardından örnek soru–yanıt çiftleriyle ve insanların “bu yanıt daha iyi” diye verdiği geri bildirimlerle yeniden eğitilir. Kibar, yardımsever ve zararlı isteklere karşı temkinli tavır bu aşamada kazanılır.</p>
+
+<h2>Neden bazen uyduruyor?</h2>
+<p>Model “doğru olanı” değil, “en olası görüneni” üretir. Çoğu zaman ikisi örtüşür; ama model bir konuyu yeterince görmediyse, kulağa inandırıcı gelen ama gerçek olmayan bir kaynak, tarih ya da sayı üretebilir. Buna <em>halüsinasyon</em> denir. Bu yüzden önemli bilgileri her zaman asıl kaynağından doğrulamak gerekir.</p>
+<blockquote>Kısacası: bir dil modeli bir ansiklopedi değil, çok okumuş ve hızlı konuşan bir tahminci. Ondan taslak, fikir ve açıklama alın; son sözü kaynaklara bırakın.</blockquote>
+<p>Devamı için: <a href="istem-yazma-rehberi.html">iyi bir istem nasıl yazılır?</a></p>
+  </div>
+</article>
+</main>
+
+<footer class="alt"><div class="kap">
+  <p>Haberler, yayıncıların RSS akışlarından her 3 saatte bir otomatik derlenir. Yalnızca başlık ve yayıncının verdiği kısa özet gösterilir;
+    habere tıklayınca kaynağın kendi sitesine gidersiniz. Haber ve görsellerin hakları yayıncılarına aittir.</p>
+  <p>Videolar YouTube üzerinden oynatılır. Oynat düğmesine basana kadar video yüklenmez; oynatıcı çerez azaltılmış modda açılır.</p>
+  <p>Yazılar bu siteye özgüdür. · emrekaya.tech</p>
+</div></footer>
+<script src="../assets/akis.js"></script>
+<script src="../assets/yazilar.js"></script>
+<script>$("#kapak").innerHTML = KAPAK["nasil"];</script><script>
+const T = {
+  "Bugün": [["hava", .55], ["akşam", .25], ["toplantı", .20]],
+  "hava": [["çok", .46], ["güzel", .28], ["soğuk", .16], ["yağmurlu", .10]],
+  "akşam": [["yemeğe", .40], ["eve", .35], ["maç", .25]],
+  "toplantı": [["saat", .50], ["iptal", .30], ["uzun", .20]],
+  "çok": [["güzel", .52], ["soğuk", .24], ["sıcak", .17], ["yoğun", .07]],
+  "güzel": [["olacak", .45], ["görünüyor", .30], [".", .25]],
+  "soğuk": [["olacak", .50], [".", .30], ["görünüyor", .20]],
+  "sıcak": [["olacak", .55], [".", .45]], "yağmurlu": [["olacak", .60], [".", .40]], "yoğun": [["geçecek", .65], [".", .35]],
+  "yemeğe": [["çıkıyoruz", .60], [".", .40]], "eve": [["dönüyorum", .60], [".", .40]], "maç": [["var", .70], [".", .30]],
+  "saat": [["üçte", .60], ["kaçta", .40]], "iptal": [["edildi", .80], [".", .20]], "uzun": [["sürdü", .70], [".", .30]],
+};
+let cumle = ["Bugün"];
+function goster() {
+  const son = cumle[cumle.length - 1], ad = T[son] || [[".", 1]];
+  $("#cumle").innerHTML = cumle.map((k, i) => i ? (k === "." ? "." : " " + esc(k)) : esc(k)).join("").replace(/ ([^ ]+)$/, " <span>$1</span>");
+  const bitti = son === ".";
+  $("#adaylar").innerHTML = bitti ? `<p style="margin:0">Cümle bitti. Baştan başlayıp farklı bir yol deneyin.</p>` :
+    ad.map(([k, p]) => `<button type="button" class="aday" data-k="${esc(k)}"><span>${k === "." ? "(nokta)" : esc(k)}</span>
+      <span><span class="cubuk" style="display:block;width:${Math.round(p * 100)}%"></span></span><span class="y">%${Math.round(p * 100)}</span></button>`).join("");
+  $("#makine").disabled = bitti;
+}
+$("#adaylar").addEventListener("click", (e) => { const b = e.target.closest(".aday"); if (b) { cumle.push(b.dataset.k); goster(); } });
+$("#makine").addEventListener("click", () => {
+  const ad = T[cumle[cumle.length - 1]] || [[".", 1]];
+  let r = Math.random();
+  for (const [k, p] of ad) { r -= p; if (r <= 0) { cumle.push(k); break; } }
+  if (r > 0) cumle.push(ad[ad.length - 1][0]);
+  goster();
+});
+$("#bastan").addEventListener("click", () => { cumle = ["Bugün"]; goster(); });
+goster();
+</script>
+</body>
+</html>
