@@ -371,10 +371,6 @@
   "baslik": "Bu 10 grafik, 2026'da yapay zekâda nelerin değiştiğini gösteriyor",
   "ozet": "Yapay zekâ için çılgın bir yıl oldu. Teknoloji dünya çapında büyük siber saldırılar düzenlemek, matematiğin en zor problemlerinden bazılarını çözmek ve hatta kendini geliştirmek için kullanılıyor. Aynı zamanda yapay zekâ patlaması…"
  },
- "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse": {
-  "baslik": "Meta'nın yapay zekâlı akıllı gözlüklerinde artık Muse ile konuşabilirsiniz",
-  "ozet": "Meta, ABD'de yapay zekâlı akıllı gözlüklerinde Muse'u beta özellik olarak sunmaya başlıyor; kullanıcılar gözlüklerini Muse'un adını söyleyerek uyandırabiliyor. Meta, uyumlu gözlüklerde bu özelliği…"
- },
  "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation": {
   "baslik": "Claude artık diğer uygulama ve web sitelerinde dikte ile yazı yazabiliyor",
   "ozet": "Claude masaüstü uygulamasındaki yeni 'quick write' beta özelliği, Windows, Mac ve Linux'ta konuştukça metni doğrudan diğer uygulamalara yazdırmanızı sağlıyor; dikteyi Claude uygulamasından kopyalamanız gerekmiyor…"
@@ -395,10 +391,6 @@
   "baslik": "ChatGPT'nin Skydive sesli kontrol özelliği artık Windows'ta",
   "ozet": "OpenAI, bilgisayarlar için Skydive sesli kontrol modunu bu hafta başında macOS'ta kullanıma sunmuştu; şirketin bugünkü duyurusuna göre özellik artık Windows için ChatGPT masaüstü uygulamasında da var. Şirket ayrıca Skydive'ı…"
  },
- "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption": {
-  "baslik": "Signal'den Meredith Whittaker uyarıyor: Yapay zekâ iki yıl içinde özel mesajlaşmanın sonunu getirebilir",
-  "ozet": "Bugün şifreli mesajlaşma uygulaması Signal'i yöneten kâr amacı gütmeyen Signal Vakfı'nın başkanı Meredith Whittaker ile konuşuyorum. Meredith aynı zamanda AI Now Institute'un kurucu ortağı ve baş danışmanı…"
- },
  "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing": {
   "baslik": "Kongre, Jensen Huang'dan bile daha çok kızdığı birini buldu",
   "ozet": "Ticaret Bakanı Howard Lutnick, kuşkucu ve çoğu zaman açıkça küçümseyici bir iki partili senatör paneline gözü kara bir enerjiyle karşı çıktı. Ancak üç saat boyunca şüpheli kaçakçılığın suçunu başka yöne çekme çabası…"
@@ -406,9 +398,5 @@
  "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust": {
   "baslik": "FTC ve Adalet Bakanlığı: Ters 'acquihire' anlaşmaları rekabet incelemesinden geçmeli",
   "ozet": "Bir şirketin başka bir şirketin hem çalışanlarını hem teknolojisini satın aldığı anlaşmalar, özellikle yapay zekâ çağında girişimleri yutan teknoloji devleri arasında yaygınlaştı. Şimdi Federal Ticaret Komisyonu (FTC) ve…"
- },
- "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law": {
-  "baslik": "Bir yapay zekâ ajanının paranızla yaptıklarından kim sorumlu? Kimse emin değil",
-  "ozet": "Son birkaç ayda Citibank, Bank of America ve JPMorgan Chase gibi finans kuruluşları müşterilerini uyardı: Hesabınıza bir yapay zekâ ajanının erişmesine izin verirseniz sonra bize şikâyete gelmeyin. Kullanıcılar…"
  }
 }
