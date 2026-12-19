@@ -36,7 +36,8 @@ function gorsel(h, sinif = "gorsel") {
   return `<div class="${sinif}"><img src="${esc(h.gorsel)}" alt="" loading="lazy" referrerpolicy="no-referrer"
     onerror="this.parentNode.classList.add('yok');this.parentNode.textContent='${bas}'"></div>`;
 }
-const dilEtiketi = (h) => (h.dil === "en" ? `<span class="dil" title="İngilizce kaynak">EN</span>` : "");
+const dilEtiketi = (h) => (h.ceviri
+  ? `<span class="dil" title="İngilizce kaynaktan otomatik çeviri. Özgün başlık: ${esc(h.orijinal || "")}">Çeviri</span>` : "");
 const kunye = (h) => `<div class="kunye"><span class="kaynak">${esc(h.kaynak)}</span>${dilEtiketi(h)}<time datetime="${esc(h.tarih)}">${goreli(h.tarih)}</time></div>`;
 const disLink = (h) => `href="${esc(h.link)}" target="_blank" rel="noopener noreferrer"`;
 

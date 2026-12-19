@@ -28,10 +28,10 @@
 <main class="kap">
 
 <div class="sayfa-bas"><h1>Haberler</h1>
-  <p>Türkçe ve İngilizce kaynaklardan son 30 günün yapay zekâ haberleri. Genel teknoloji sitelerinden yalnızca yapay zekâyla ilgili olanlar alınır.</p></div>
+  <p>Türk ve yabancı kaynaklardan son 30 günün yapay zekâ haberleri. Yabancı kaynakların başlık ve özetleri Türkçeye çevrilir; habere tıklayınca özgün metne gidersiniz. Genel teknoloji sitelerinden yalnızca yapay zekâyla ilgili olanlar alınır.</p></div>
 <form class="suzgec" id="suzgec" role="search" onsubmit="return false">
-  <div><span class="gizli" id="dil-e">Dil</span><div class="secim" role="group" aria-labelledby="dil-e">
-    <button type="button" data-dil="" aria-pressed="true">Tümü</button><button type="button" data-dil="tr" aria-pressed="false">Türkçe</button><button type="button" data-dil="en" aria-pressed="false">İngilizce</button></div></div>
+  <div><span class="gizli" id="dil-e">Kaynak türü</span><div class="secim" role="group" aria-labelledby="dil-e">
+    <button type="button" data-dil="" aria-pressed="true">Tümü</button><button type="button" data-dil="tr" aria-pressed="false">Türk kaynakları</button><button type="button" data-dil="en" aria-pressed="false">Yabancı kaynaklar</button></div></div>
   <label>Kaynak<select id="kaynak"><option value="">Tüm kaynaklar</option></select></label>
   <label>Ara<input type="search" id="ara" placeholder="ör. Gemini, robot"></label>
   <span class="sayac" id="sayac" aria-live="polite"></span>
@@ -43,6 +43,7 @@
 <footer class="alt"><div class="kap">
   <p>Haberler, yayıncıların RSS akışlarından her 3 saatte bir otomatik derlenir. Yalnızca başlık ve yayıncının verdiği kısa özet gösterilir;
     habere tıklayınca kaynağın kendi sitesine gidersiniz. Haber ve görsellerin hakları yayıncılarına aittir.</p>
+  <p>Yabancı kaynaklardan gelen başlık ve özetler yapay zekâ ile otomatik olarak Türkçeye çevrilir ve “Çeviri” etiketiyle gösterilir. Çeviride hata olabilir; özgün metin kaynağın sitesindedir.</p>
   <p>Videolar YouTube üzerinden oynatılır. Oynat düğmesine basana kadar video yüklenmez; oynatıcı çerez azaltılmış modda açılır.</p>
   <p>Yazılar bu siteye özgüdür. · emrekaya.tech</p>
 </div></footer>
