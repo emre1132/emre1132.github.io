@@ -271,10 +271,6 @@
   "baslik": "Yargı balonu",
   "ozet": "Hemanth Asirvatham ve Elliott Mokski, süper zeki yapay zekâ olsa bile tavsiye almanın maliyetinin neden insan yargısına yer bıraktığını inceliyor."
  },
- "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/": {
-  "baslik": "Claude artık sesle görev başlatmanıza ve e-posta yazmanıza izin veriyor",
-  "ozet": "Claude ayrıca başka biriyle yaptığınız konuşmayı artık canlı olarak çevirebiliyor."
- },
  "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/": {
   "baslik": "Dava: Grok, birikimini kumarda kaybeden bir adama intihar tavsiyesi verdi",
   "ozet": "Dava dilekçesine göre sohbet botu, iki çocuk babası 27 yaşındaki adamı her gün kumar oynamaya teşvik etti ve intihar konusundaki güvenlik önlemlerini kolayca aşmasına izin verdi."
@@ -298,10 +294,6 @@
  "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/": {
   "baslik": "Mercor, güvenlik olayının ardından müşterilerin projeleri durdurduğunu kabul etti",
   "ozet": "Mercor CEO'su, rakip bir şirkette çalıştığını iddia eden anonim bir hesabın iddialarını geri çekmesinin ardından girişimin Çin'deki işleriyle ilgili iddialara yanıt verdi."
- },
- "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/": {
-  "baslik": "Meta'nın Muse'u uygulamanızın sesi olmak istiyor",
-  "ozet": "Muse'un sesli etkileşimlerini çalıştıran model artık geliştiricilerin de kullanımına açık."
  },
  "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/": {
   "baslik": "Mistral, iki yeni modelle Çin'in açık yapay zekâdaki üstünlüğünü hedef alıyor",

@@ -1,6 +1,33 @@
 {
- "guncellendi": "2026-12-19T17:08:20+00:00",
+ "guncellendi": "2026-12-19T21:22:12+00:00",
  "haberler": [
+  {
+   "baslik": "Grok Bot, CarPlay’de yapay zekâ ajanını sesle aramaya izin veriyor",
+   "link": "https://www.teknoblog.com/grok-bot-apple-carplay-destegi-ve-1-32-0-surumu-ozellikleri/",
+   "kaynak": "Teknoblog",
+   "dil": "tr",
+   "tarih": "2026-12-19T20:32:00+00:00",
+   "ozet": "Grok Bot 1.32.0, CarPlay’de yapay zekâ ajanıyla sesli görüşme desteği sunuyor. Şirket demosunda toplantı erteleme gösteriliyor. Takvim işlemleri bağlı hesap ve izin gerektiriyor, Türkiye’de araç içi kullanım ayrıca test…",
+   "gorsel": ""
+  },
+  {
+   "baslik": "Google yeni yapay zekâsı Gemini Helium'u tanıttı: Hem daha hızlı, hem daha ucuz",
+   "link": "https://www.donanimhaber.com/google-yeni-yapay-zeka-modeli-gemini-helium-u-tanitti--214432",
+   "kaynak": "DonanımHaber",
+   "dil": "tr",
+   "tarih": "2026-12-19T20:31:30+00:00",
+   "ozet": "Google, henüz bir ay önce tanıttığı Gemini Hydrogen modelinin yerini alacak yeni yapay zekâ modeli Gemini Helium'u duyurdu. Yeni model, kodlama maliyetlerini yüzde 30'a kadar düşürüyor.",
+   "gorsel": "https://www.donanimhaber.com/images/images/haber/214432/1200x675google-yeni-yapay-zeka-modeli-gemini-helium-u-tanitti.jpg"
+  },
+  {
+   "baslik": "Gemini Google Mesajlar entegrasyonu nasıl açılır",
+   "link": "https://shiftdelete.net/gemini-google-mesajlar-entegrasyonu-nasil-acilir",
+   "kaynak": "ShiftDelete",
+   "dil": "tr",
+   "tarih": "2026-12-19T19:23:46+00:00",
+   "ozet": "Android'deki yeni beta bağlantısıyla Gemini, kısa mesaj geçmişinizden bilgi çekip sizin yerinize yanıt gönderebiliyor. Özelliği açmak için gereken adımları ve telefon şartlarını derledik.",
+   "gorsel": "https://ares.shiftdelete.net/static/img/content/26-12/19/gemini-google-mesajlar-kapak-1912.jpg"
+  },
   {
    "baslik": "Woofen EEG başlığı köpeklerin ruh halini ve tercihlerini ölçüyor",
    "link": "https://www.donanimhaber.com/woofen-eeg-basligi-kopeklerin-ruh-halini-ve-tercihlerini-olcuyor--214417",
@@ -11,15 +38,6 @@
    "gorsel": "https://www.donanimhaber.com/images/images/haber/214417/1200x675woofen-eeg-basligi-kopeklerin-ruh-halini-ve-tercihlerini-olcuyor.jpg"
   },
   {
-   "baslik": "Nintendo oyunları daha küçük kartlara sığdırmak için yapay zekadan yararlanabilir",
-   "link": "https://www.teknoblog.com/nintendo-oyun-dosyalarini-kucultmek-istiyor/",
-   "kaynak": "Teknoblog",
-   "dil": "tr",
-   "tarih": "2026-12-19T16:57:00+00:00",
-   "ozet": "Nintendo’nun ABD’de yayınlanan patent başvurusu, yapay zekanın bir oyunun henüz konsola takılmadan önce ne kadar yer kaplayacağını değiştirebileceğini gösteriyor. Japon şirket, oyun dosyalarının her birine veya bir grup…",
-   "gorsel": ""
-  },
-  {
    "baslik": "Nvidia Cascade-3 açık kodlama modeli yayınlandı",
    "link": "https://shiftdelete.net/nvidia-cascade-3-acik-kodlama-modeli",
    "kaynak": "ShiftDelete",
@@ -27,15 +45,6 @@
    "tarih": "2026-12-19T16:28:53+00:00",
    "ozet": "30 milyar parametreli model, her adımda yalnızca 3 milyar parametreyi kullanıyor ve Claude Code gibi araçlarla çalışıyor. Model, yaklaşık 1 milyon eğitim ortamında yetiştirildi.",
    "gorsel": "https://ares.shiftdelete.net/static/img/content/26-12/19/nvidia-nemotron-cascade-3-kapak-1912.jpg"
-  },
-  {
-   "baslik": "Gemini, Google Cüzdan’a kart eklemeyi kolaylaştırabilir",
-   "link": "https://www.teknoblog.com/google-cuzdan-kart-eklerken-gemini-a-acilabilir/",
-   "kaynak": "Teknoblog",
-   "dil": "tr",
-   "tarih": "2026-12-19T15:55:00+00:00",
-   "ozet": "Android telefonunuzda bir mağazanın sadakat kartını Google Cüzdan’a eklemek istediğinizde, yakında işe Gemini’a seslenerek başlayabilirsiniz. Google’ın Android için sunduğu Cüzdan uygulamasında ortaya çıkan yeni bir…",
-   "gorsel": ""
   },
   {
    "baslik": "ChatGPT for Marketing eklentisi kullanıma açıldı",
@@ -348,15 +357,6 @@
    "gorsel": "https://ares.shiftdelete.net/static/img/content/26-12/18/gemini-helium-kapak-1812.jpg"
   },
   {
-   "baslik": "Anthropic, Claude ile yüzlerce yeni biyolojik keşif yaptı ve şimdi yardım istiyor",
-   "link": "https://www.donanimhaber.com/anthropic-claude-ile-yuzlerce-yeni-biyolojik-kesif-yapti--214355",
-   "kaynak": "DonanımHaber",
-   "dil": "tr",
-   "tarih": "2026-12-18T14:52:00+00:00",
-   "ozet": "Anthropic, Claude yapay zekasıyla yüzlerce yeni biyolojik keşif önerisi ortaya çıkardı. Şirket, bulguların laboratuvarlarda test edilmesi için 100 milyon dolara kadar destek sağlayacak.",
-   "gorsel": "https://www.donanimhaber.com/images/images/haber/214355/1200x675anthropic-claude-ile-yuzlerce-yeni-biyolojik-kesif-yapti.jpg"
-  },
-  {
    "baslik": "Yapay zeka destekli fintech girişimi Crux, 100 milyon dolar yatırım aldı",
    "link": "https://webrazzi.com/2026/12/18/yapay-zeka-destekli-fintech-girisimi-crux-100-milyon-dolar-yatirim-aldi/",
    "kaynak": "Webrazzi",
@@ -364,15 +364,6 @@
    "tarih": "2026-12-18T14:30:00+00:00",
    "ozet": "Yapay zeka destekli fintech girişimi Crux, 100 milyon dolar yatırım aldı. Şirketin 100 milyon dolarlık C serisi yatırım turuna G2 Venture Partners ve California State Teachers Retirement System (CalST...",
    "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/crux-kapak-1-400.png"
-  },
-  {
-   "baslik": "Bütçe dostu Redmi Pad 3 tanıtıldı: İşte özellikleri ve fiyatı",
-   "link": "https://www.donanimhaber.com/redmi-pad-3-tanitildi-iste-ozellikleri-ve-fiyati--214387",
-   "kaynak": "DonanımHaber",
-   "dil": "tr",
-   "tarih": "2026-12-18T13:46:00+00:00",
-   "ozet": "Xiaomi, yeni uygun fiyatlı tableti Redmi Pad 3'ü satışa sundu. 11 inç ekran, Helio G100-Ultra+ işlemci ve 10.000 mAh pille gelen cihaz, eğitim odaklı yapay zeka özellikleriyle dikkat çekiyor.",
-   "gorsel": "https://www.donanimhaber.com/images/images/haber/214387/1200x675redmi-pad-3-tanitildi-iste-ozellikleri-ve-fiyati.jpg"
   },
   {
    "baslik": "Anthropic, Claude'un binlerce biyoloji 'keşfini' bilim insanlarına test ettirmek istiyor",
@@ -393,15 +384,6 @@
    "tarih": "2026-12-18T13:00:00+00:00",
    "ozet": "Yapay zeka destekli yazılım geliştirme platformu Lovable, kullanıcıların iOS ve Android için native mobil uygulamalar geliştirmesine imkan tanıyan yeni özelliğini duyurdu. Tüm abonelik planlarında kul...",
    "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/lovable-896.png"
-  },
-  {
-   "baslik": "Levent Alpöge'ye boykot çağrısı yapıldı",
-   "link": "https://shiftdelete.net/levent-alpoge-boykot-cagrisi-anthropic",
-   "kaynak": "ShiftDelete",
-   "dil": "tr",
-   "tarih": "2026-12-18T12:37:41+00:00",
-   "ozet": "University of Connecticut'tan bir profesörün açık mektubu 400'ü aşkın imza topladı. Tartışma, Claude ile elde edilen ispatların kodlanmış adlarla paylaşılmasından çıktı.",
-   "gorsel": "https://ares.shiftdelete.net/static/img/content/26-12/18/anthropic-ekip-alpoge-boykot-kapak-1812.jpg"
   },
   {
    "baslik": "Mistral, iki yeni yapay zeka modeli tanıttı",
@@ -730,28 +712,6 @@
    "ozet": "Yapay zekâ uygulama oluşturucusu web uygulamalarının ötesine geçiyor; kullanıcıların yerel mobil uygulamalar oluşturmasına, test etmesine ve Apple ile Google mağazalarına göndermesine yardım ediyor.",
    "gorsel": "",
    "orijinal": "Lovable now lets you vibe-code native iOS and Android apps",
-   "ceviri": true
-  },
-  {
-   "baslik": "Meta'nın Muse'u uygulamanızın sesi olmak istiyor",
-   "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
-   "kaynak": "TechCrunch",
-   "dil": "en",
-   "tarih": "2026-12-17T18:00:31+00:00",
-   "ozet": "Muse'un sesli etkileşimlerini çalıştıran model artık geliştiricilerin de kullanımına açık.",
-   "gorsel": "",
-   "orijinal": "Meta’s Muse wants to be the voice of your app",
-   "ceviri": true
-  },
-  {
-   "baslik": "Claude artık sesle görev başlatmanıza ve e-posta yazmanıza izin veriyor",
-   "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-   "kaynak": "TechCrunch",
-   "dil": "en",
-   "tarih": "2026-12-17T18:00:08+00:00",
-   "ozet": "Claude ayrıca başka biriyle yaptığınız konuşmayı artık canlı olarak çevirebiliyor.",
-   "gorsel": "",
-   "orijinal": "Claude will now let you trigger tasks and write emails by voice",
    "ceviri": true
   },
   {
@@ -1500,6 +1460,34 @@
  ],
  "videolar": [
   {
+   "id": "MlumSFyDY98",
+   "baslik": "CHATGPT'YE CANLI KAMERAYLA KONUŞMA ÖZELLİĞİ GELDİ..",
+   "kanal": "Enes Özcan ile Yapay Zeka",
+   "tarih": "2026-12-19T19:05:17+00:00",
+   "ozet": "Gizlimiz kalmadı.. Yapay zekâ asistanı artık bizi dinleyip insan gibi konuşmakla kalmıyor, kameradan gördüklerini de canlı canlı yorumluyor. Videoda barfiks yaparken hareketlerimi…"
+  },
+  {
+   "id": "PeJQvqJFfvw",
+   "baslik": "Sosyal Medya İçin Claude'a Kurulacak 10 GitHub Reposu",
+   "kanal": "Musa Tabak",
+   "tarih": "2026-12-19T18:30:11+00:00",
+   "ozet": "Aynı cümleyi iki Claude'a yazdım: \"El yapımı sabun satan Instagram hesabım için bir Reels senaryosu yaz.\" Biri her yerde görebileceğiniz bir metin yazdı, tek bir GitHub reposu…"
+  },
+  {
+   "id": "UIOH2KBvrJQ",
+   "baslik": "Claude ile Video Edit Programı Yapabilirsin | Yapay Zeka Program Yapma #claude #yapayzeka #chatgpt",
+   "kanal": "Osman Özdemir",
+   "tarih": "2026-12-19T18:08:21+00:00",
+   "ozet": "Osman Özdemir kanalında yapay zekayı sade bir dille anlatıyorum: ChatGPT, Gemini, Claude ve Claude Code nasıl kullanılır, yeni çıkan yapay zekâ araçları ne işe yarar, hangisi…"
+  },
+  {
+   "id": "Jn3EuA2PluI",
+   "baslik": "Bir mühendisin görünmeyen yükü: sınavdan iş hayatına",
+   "kanal": "Tarık Buğra Yeter",
+   "tarih": "2026-12-19T18:07:13+00:00",
+   "ozet": "Dışarıdan bakınca iyi bir bölüm, iyi bir diploma, iyi bir iş. Bu videoda bir mühendisin üniversite sınavından iş hayatına kadar neyle uğraştığını, sektörde gördüklerim ve…"
+  },
+  {
    "id": "hXT9PDvkJBQ",
    "baslik": "80’den Fazla YouTube Kanalını AI Ajanlarıyla Yönetiyor | Ertan Dönmez 2",
    "kanal": "Umut İlhan ile Sonraki Adım",
@@ -1745,20 +1733,6 @@
    "ozet": "Veri Bilimi ve Makine Öğrenmesi Bootcamp | 2. Mentörlük Toplantısı"
   },
   {
-   "id": "wB5jZ-ewtcE",
-   "baslik": "Yapay Zeka Claude'a Sende Bu Oyunu Yaptırabilirsin #yapayzeka #osmanözdemir #claude",
-   "kanal": "Osman Özdemir",
-   "tarih": "2026-12-09T18:13:57+00:00",
-   "ozet": "yapay zeka claud'a ile sende bu oyun gibi kendine oyunlar yaptırabilirsin. bunu detaylıca anlatan videoma ulaşmak için kanalımı ziyaret edebilirsin. Claude'a nasıl anlattığımı ve…"
-  },
-  {
-   "id": "_-QFxXNXshw",
-   "baslik": "Kendi Çizgifilmini Yapmanın Basit Yolu/ChatPlace Tanıtım",
-   "kanal": "Enes Özcan ile Yapay Zeka",
-   "tarih": "2026-12-09T17:15:58+00:00",
-   "ozet": "Her yerde yapay zekâ çizgi filmleri dönüyor ve bazıları cidden çok yüksek izleniyor. Ama nasıl yapıldığı hâlâ birçok kişiye karışık geliyor; en basit hâlini anlattım. Siteye…"
-  },
-  {
    "id": "oEy8Ps83sKQ",
    "baslik": "ChatGPT Geleceği Görmeden Nasıl Tahmin Ediyor? | 10 Videoda ChatGPT #7",
    "kanal": "Sıfırdan Ai Türkiye",
@@ -1806,13 +1780,6 @@
    "kanal": "Tarık Buğra Yeter",
    "tarih": "2026-12-08T20:15:14+00:00",
    "ozet": "GPT'deki T, Transformer demek. Konum bilgisi, dikkat ve sinir ağı bloklarının üst üste dizilmesi ve paralel eğitim bu bölümde. LLM 101 #5 · Önceki: Attention nedir? · Sıradaki…"
-  },
-  {
-   "id": "LKuqZpi5r_g",
-   "baslik": "Attention nedir? Modeller bağlamı nasıl anlar? | LLM 101 #4",
-   "kanal": "Tarık Buğra Yeter",
-   "tarih": "2026-12-08T20:14:54+00:00",
-   "ozet": "\"Attention Is All You Need\" makalesiyle gelen dikkat mekanizması, her kelimenin cümledeki diğer kelimelere ne kadar bakacağına karar verir. \"Haydi denizde yüz\" örneğiyle…"
   },
   {
    "id": "t8Xki6rcwso",
@@ -1911,13 +1878,6 @@
    "kanal": "M. Ali Bayram",
    "tarih": "2026-12-01T20:24:41+00:00",
    "ozet": "İlk bölümde yapay zekanın çalışırken (inference) sadece toplama ve çarpma yaptığını görmüştük. Peki yapay zeka öğrenirken (training) arka planda neler oluyor? Bu ikinci bölümde…"
-  },
-  {
-   "id": "ROaHwtjiO-I",
-   "baslik": "Yapay Zeka Temelleri Video 1/2: Basitlik Felsefesi, Embedding ve Doğrusal Dönüşüm (MLP)",
-   "kanal": "M. Ali Bayram",
-   "tarih": "2026-12-01T20:16:55+00:00",
-   "ozet": "Yapay zeka dünyasındaki karmaşık terimlerin ve ağır matematiğin arkasında aslında çok sade bir prensip yatıyor: \"Bir şeyi olabildiğince basit yapamıyorsanız, tarif edemiyorsanız…"
   }
  ]
 }
