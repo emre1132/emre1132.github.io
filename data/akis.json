@@ -1,6 +1,15 @@
 {
- "guncellendi": "2026-12-19T11:59:46+00:00",
+ "guncellendi": "2026-12-19T12:01:44+00:00",
  "haberler": [
+  {
+   "baslik": "GPT-Live-1.2 tanıtıldı: ChatGPT artık aynı anda dinleyebiliyor, konuşabiliyor ve görebiliyor",
+   "link": "https://www.donanimhaber.com/gpt-live-1-2-ile-chatgpt-artik-gordukleri-hakkinda-konusabiliyor--214408",
+   "kaynak": "DonanımHaber",
+   "dil": "tr",
+   "tarih": "2026-12-19T12:00:00+00:00",
+   "ozet": "OpenAI'ın yeni modeli GPT-Live-1.2, kullanıcıları dinlerken konuşabiliyor, telefon kamerasından gelen görüntüleri analiz edebiliyor ve ekran paylaşımı üzerinden adım adım rehberlik sunabiliyor.",
+   "gorsel": "https://www.donanimhaber.com/images/images/haber/214408/1200x675gpt-live-1-2-ile-chatgpt-artik-gordukleri-hakkinda-konusabiliyor.jpg"
+  },
   {
    "baslik": "Raycast’in yeni Mac uygulaması Claude Code’da başlayan işi Codex’te sürdürüyor",
    "link": "https://www.teknoblog.com/raycast-agents-claude-ve-codex-i-bulusturuyor/",
