@@ -119,38 +119,6 @@
   "baslik": "Search Live, sesli konuşmalarınız için yeni görsel yanıtlar ekledi",
   "ozet": "Google Search Live artık sesli konuşmaları desteklemek için görsel yanıtlar sunuyor. Ayrıntılar haberde."
  },
- "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/": {
-  "baslik": "NVIDIA ve AWS, Vera Rubin'i Amazon EC2'de genel kullanıma açtı",
-  "ozet": "NVIDIA Vera Rubin platformuyla çalışan Vera Rubin NVL72 sistemleri dahil Amazon EC2 P7 UltraServer'lar ve sunucuları artık genel kullanımda; bu, AWS müşterilerinin hızlandırılmış hesaplamaya erişimini genişletiyor…"
- },
- "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/": {
-  "baslik": "Omniverse'e giriş: Geliştiriciler öncü yapay zekâ ajanlarıyla fikirleri simülasyona nasıl dönüştürüyor",
-  "ozet": "Bir simülasyon fikrini çalışan bir uygulamaya dönüştürmek; varlıkları bir araya getirmeyi, fizik ve görüntülemeyi bağlamayı ve sahnenin beklendiği gibi davrandığını denetlemeyi gerektirir. Geliştiriciler öncü yapay zekâ modellerini NVIDIA…"
- },
- "https://blogs.nvidia.com/blog/geonemo-open-toolkit/": {
-  "baslik": "NVIDIA GeoNeMo, geliştiricilerin yerden yörüngeye coğrafi istihbaratı hızlandıran ajanlar kurmasına yardım ediyor",
-  "ozet": "Uydu verileri toplulukların orman yangınlarını tespit etmesine, ekinleri izlemesine ve afetlere yanıt vermesine yardım eder; ancak gözlemleri eyleme dönüşebilir içgörülere çevirmek saatler ya da günler alabilir…"
- },
- "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/": {
-  "baslik": "NVIDIA'dan Rory Kelleher: Sağlıkta yapay zekâ ajanları hasta başına ve laboratuvara gidiyor",
-  "ozet": "NVIDIA'dan Rory Kelleher'e göre dünyanın 2030'a kadar 11 milyon sağlık çalışanı açığıyla karşılaşması beklenirken süper zekâ, her hasta için daha fazla bakım ve daha fazla atılım sağlamaya yardım edebilir…"
- },
- "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/": {
-  "baslik": "NVIDIA'dan Justin Boitano: Güvenli ajanlar için teknolojik temeli kurmak",
-  "ozet": "Ajanları işe koşmak güvenli ve güvenilir bir altyapı gerektiriyor; şirketin başkan yardımcısı Justin Boitano, NVIDIA ve ortaklarının bu sistemleri her sektör için birlikte kurduğunu anlattı…"
- },
- "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/": {
-  "baslik": "Yapay zekâ modelleri sürekli gelişirken şirketler neye yatırım yapmalı?",
-  "ozet": "Editörün notu: Bu yazı, en yeni açık modellerin, veri setlerinin ve eğitim tekniklerinin işletmelerin NVIDIA üzerinde uzmanlaşmış yapay zekâ sistemleri ve uygulamaları kurmasına nasıl yardım ettiğini inceleyen Nemotron Labs blog serisinin parçasıdır…"
- },
- "https://blogs.nvidia.com/blog/neurips-open-models-research/": {
-  "baslik": "NVIDIA'nın açık modelleri araştırmacıları her alanda yeni çığırlar açmaya davet ediyor",
-  "ozet": "Alanlarını uzun süredir zorlayan sorunları çözmeye en donanımlı kişiler araştırmacılardır. Dünyanın önde gelen makine öğrenmesi konferanslarından NeurIPS'te NVIDIA, araştırmacılara sahip olabilecekleri açık modeller sunuyor…"
- },
- "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/": {
-  "baslik": "NVIDIA, kablosuz ağları fiziksel yapay zekâ için platforma dönüştürüyor",
-  "ozet": "Kablosuz ağlar cihazları bağlamak için kurulur, ancak aynı sinyaller onların fiziksel dünyayı anlamasına da yardım edebilir. Bugün duyurulan yeni açık kaynaklı NVIDIA Aerial Sense portföyü, 5G sinyallerinden bilgi çıkarıyor…"
- },
  "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm": {
   "baslik": "Ash, simülasyonda öğrendiği becerilerle 8 GB'lık bir Jetson'dan gerçek bir robot kolu yönetiyor",
   "ozet": ""
@@ -362,10 +330,6 @@
  "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/": {
   "baslik": "Bu 10 grafik, 2026'da yapay zekâda nelerin değiştiğini gösteriyor",
   "ozet": "Yapay zekâ için çılgın bir yıl oldu. Teknoloji dünya çapında büyük siber saldırılar düzenlemek, matematiğin en zor problemlerinden bazılarını çözmek ve hatta kendini geliştirmek için kullanılıyor. Aynı zamanda yapay zekâ patlaması…"
- },
- "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation": {
-  "baslik": "Claude artık diğer uygulama ve web sitelerinde dikte ile yazı yazabiliyor",
-  "ozet": "Claude masaüstü uygulamasındaki yeni 'quick write' beta özelliği, Windows, Mac ve Linux'ta konuştukça metni doğrudan diğer uygulamalara yazdırmanızı sağlıyor; dikteyi Claude uygulamasından kopyalamanız gerekmiyor…"
  },
  "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine": {
   "baslik": "GPT-6.3 Astra'yı bir gözetleme aracına dönüştüren paylaşımlar viral oluyor",

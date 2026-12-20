@@ -1,14 +1,113 @@
 {
- "guncellendi": "2026-12-20T05:05:10+00:00",
+ "guncellendi": "2026-12-20T12:22:26+00:00",
  "haberler": [
   {
-   "baslik": "Grok Bot, CarPlay’de yapay zekâ ajanını sesle aramaya izin veriyor",
-   "link": "https://www.teknoblog.com/grok-bot-apple-carplay-destegi-ve-1-32-0-surumu-ozellikleri/",
-   "kaynak": "Teknoblog",
+   "baslik": "Lovable nedir, telefona uygulama nasıl yapılır?",
+   "link": "https://shiftdelete.net/lovable-nedir-telefona-uygulama-nasil-yapilir",
+   "kaynak": "ShiftDelete",
    "dil": "tr",
-   "tarih": "2026-12-19T20:32:00+00:00",
-   "ozet": "Grok Bot 1.32.0, CarPlay’de yapay zekâ ajanıyla sesli görüşme desteği sunuyor. Şirket demosunda toplantı erteleme gösteriliyor. Takvim işlemleri bağlı hesap ve izin gerektiriyor, Türkiye’de araç içi kullanım ayrıca test…",
-   "gorsel": ""
+   "tarih": "2026-12-20T11:53:03+00:00",
+   "ozet": "Yapay zeka platformu tek bir istemle iki platforma uygulama yazıyor, Mac gerektirmeden iPhone sürümünü de derliyor. Ücretsiz planla günde 5 kredi kullanılabiliyor.",
+   "gorsel": "https://ares.shiftdelete.net/static/img/content/26-12/20/lovable-ekip-stockholm-kapak-2012.jpg"
+  },
+  {
+   "baslik": "Robotikte dengeleri sarsan hamle: Çinli insansı robot olduğu yerde üç takla attı",
+   "link": "https://www.donanimhaber.com/cinli-insansi-robottan-dunyada-bir-ilk-oldugu-yerde-uc-takla-att--214441",
+   "kaynak": "DonanımHaber",
+   "dil": "tr",
+   "tarih": "2026-12-20T11:00:00+00:00",
+   "ozet": "EngineAI firmasının insansı robotu T800, 1.080 derece dönerek yerinde üçlü takla attı ve iki ayağı üzerine kusursuz indi. 1,73 metrelik T800'ün bu şovu robotikte dengeleri sarsacak nitelikte.",
+   "gorsel": "https://www.donanimhaber.com/images/images/haber/214441/1200x675cinli-insansi-robottan-dunyada-bir-ilk-oldugu-yerde-uc-takla-att.jpg"
+  },
+  {
+   "baslik": "Anthropic, Rattle programlama dilini tanıttı",
+   "link": "https://shiftdelete.net/anthropic-rattle-programlama-dili",
+   "kaynak": "ShiftDelete",
+   "dil": "tr",
+   "tarih": "2026-12-20T10:47:07+00:00",
+   "ozet": "Rust'a benzeyen açık kaynak dil, yapay zekanın yazdığı kodun doğruluğunu matematiksel olarak kanıtlamayı hedefliyor. Şimdilik yalnızca x86-64 Linux'ta çalışan bir araştırma önizlemesi.",
+   "gorsel": "https://ares.shiftdelete.net/2026/10/anthropic-claude-fable-5-5-icin-geri-sayim-basladi.webp"
+  },
+  {
+   "baslik": "Newsweek, OpenAI'a telif davası açtı",
+   "link": "https://shiftdelete.net/newsweek-openai-davasi-telif-toplu-dava",
+   "kaynak": "ShiftDelete",
+   "dil": "tr",
+   "tarih": "2026-12-20T10:18:17+00:00",
+   "ozet": "ABD'li haber dergisi, OpenAI'ın on binlerce makaleyi izinsiz kopyaladığını öne sürüyor. Toplu dava, lisans anlaşması yapmayan yüzlerce yayıncıyı kapsayabilir.",
+   "gorsel": "https://ares.shiftdelete.net/static/sdnweb-haberbotu/hb/4a5aa573054c2c4e27f6ab1fcb2ff962629be07c.webp"
+  },
+  {
+   "baslik": "Anthropic, Claude'un yapay zekâ geliştirmesini engelleyecek",
+   "link": "https://www.donanimhaber.com/anthropic-claude-un-yapay-zek-gelistirmesini-engelleyecek--214437",
+   "kaynak": "DonanımHaber",
+   "dil": "tr",
+   "tarih": "2026-12-20T10:00:00+00:00",
+   "ozet": "Anthropic, Claude'un yeni yapay zekâ modellerinin geliştirilmesine yönelik desteğini kısıtlayacak. Şirket, özellikle model eğitimi ve mimari tasarımı gibi alanlarda güvenlik önlemleri uygulayacak.",
+   "gorsel": "https://www.donanimhaber.com/images/images/haber/214437/1200x675anthropic-claude-un-yapay-zek-gelistirmesini-engelleyecek.jpg"
+  },
+  {
+   "baslik": "Grok Build ile artık Mac sahibi olmadan iPhone uygulaması geliştirilebiliyor",
+   "link": "https://www.log.com.tr/grok-build-ile-artik-mac-sahibi-olmadan-iphone-uygulamasi-gelistirilebiliyor/",
+   "kaynak": "LOG",
+   "dil": "tr",
+   "tarih": "2026-12-20T09:56:18+00:00",
+   "ozet": "SpaceXSI (eski adları SpaceXAI – xAI) tarafından geliştirilen Grok Build’in bulut ajanları (Cloud Agents) artık Xcode ve iOS Simülatörüne sahip sanal macOS makinelerde hem iPhone hem de Mac uygulamaları…",
+   "gorsel": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-20_12-53-09_E2Ptt-660x371.jpg"
+  },
+  {
+   "baslik": "Anthropic, Claude’un model ön eğitimi araştırmalarına yardım etmesini engelleyecek",
+   "link": "https://www.log.com.tr/anthropic-claudeun-model-on-egitimi-arastirmalarina-yardim-etmesini-engelleyecek/",
+   "kaynak": "LOG",
+   "dil": "tr",
+   "tarih": "2026-12-20T09:35:04+00:00",
+   "ozet": "Anthropic, bir sonraki Opus modelinden başlayarak büyük dil modellerinin (LLM) ön eğitimine yönelik araştırmaları engellemeye başlayacak. Aktarıldığı kadarıyla şirket, Claude’un yeni ve daha güçlü yapay zeka modelleri…",
+   "gorsel": "https://www.log.com.tr/wp-content/uploads/2026/09/anthropic-cinli-yapay-zeka-sirketleri-icin-sasirtici-bilgiler-paylasti-660x371.jpg"
+  },
+  {
+   "baslik": "Google AI Studio nedir, nasıl kullanılır?",
+   "link": "https://shiftdelete.net/google-ai-studio-nedir-nasil-kullanilir",
+   "kaynak": "ShiftDelete",
+   "dil": "tr",
+   "tarih": "2026-12-20T08:34:51+00:00",
+   "ozet": "Gemini Helium ve Hydrogen ücretsiz katmanda açık, Türkiye'den de erişim var. Platformda API anahtarı alabilir, yazarak web ve Android uygulaması oluşturabilirsiniz.",
+   "gorsel": "https://ares.shiftdelete.net/static/img/content/26-12/20/google-ai-studio-kapak-2012.jpg"
+  },
+  {
+   "baslik": "Sony, Playstation 6 teknolojisini patentledi: Nvidia'ya yaklaşıyor",
+   "link": "https://www.donanimhaber.com/sony-playstation-6-teknolojisini-patentledi-iste-detaylar--214434",
+   "kaynak": "DonanımHaber",
+   "dil": "tr",
+   "tarih": "2026-12-20T08:30:00+00:00",
+   "ozet": "Sony'nin yeni patenti, PS6'da DLSS Ray Reconstruction benzeri yapay zeka destekli bir gürültü azaltma teknolojisinin kullanılabileceğini gösteriyor. İşte detaylar...",
+   "gorsel": "https://www.donanimhaber.com/images/images/haber/214434/1200x675sony-playstation-6-teknolojisini-patentledi-iste-detaylar.jpg"
+  },
+  {
+   "baslik": "Gemini Decision 2 duyuruldu: Saniyeler içinde yüzlerce yanıt veriyor!",
+   "link": "https://www.donanimhaber.com/gemini-decision-2-duyuruldu-saniyeler-icinde-yuzlerce-yanit--214433",
+   "kaynak": "DonanımHaber",
+   "dil": "tr",
+   "tarih": "2026-12-20T06:30:00+00:00",
+   "ozet": "Google, daha hızlı ve doğru sonuçlar sunan Gemini Decision 2 modelini yayınladı. Yeni model, büyük veri kümelerini analiz ederek yüzlerce soruya tek adımda yanıt verebiliyor.",
+   "gorsel": "https://www.donanimhaber.com/images/images/haber/214433/1200x675gemini-decision-2-duyuruldu-saniyeler-icinde-yuzlerce-yanit.jpg"
+  },
+  {
+   "baslik": "Grok Bot artık CarPlay'de kullanılabiliyor",
+   "link": "https://shiftdelete.net/grok-bot-carplay-destegi",
+   "kaynak": "ShiftDelete",
+   "dil": "tr",
+   "tarih": "2026-12-20T05:27:24+00:00",
+   "ozet": "Ajanınızı telefon eder gibi arayıp toplantı saatini değiştirmek gibi işler verebiliyorsunuz. Böylece CarPlay ekranında artık Grok ve Grok Bot olmak üzere iki ayrı uygulama yer alıyor.",
+   "gorsel": "https://ares.shiftdelete.net/static/img/content/26-12/20/grok-bot-carplay-kapak-2012.jpg"
+  },
+  {
+   "baslik": "GitHub'da sahte çözüm yorumu virüs bulaştırıyor",
+   "link": "https://shiftdelete.net/github-sahte-cozum-yorumu-zararli-yazilim-codex-claude-code",
+   "kaynak": "ShiftDelete",
+   "dil": "tr",
+   "tarih": "2026-12-20T05:11:31+00:00",
+   "ozet": "OpenAI Codex ve Claude Code depolarındaki hata bildirimlerine yazılan yorumlar, tek satırlık PowerShell komutuyla bilgisayara zararlı yükleyici indiriyor. Bir yazılımcı komutu çalıştırdı bile.",
+   "gorsel": "https://ares.shiftdelete.net/static/img/content/26-12/20/github-sahte-cozum-yorumu-zararli-yazilim-kapak-2012.jpg"
   },
   {
    "baslik": "Google yeni yapay zekâsı Gemini Helium'u tanıttı: Hem daha hızlı, hem daha ucuz",
@@ -153,15 +252,6 @@
    "tarih": "2026-12-19T08:18:39+00:00",
    "ozet": "Mira Murati'nin şirketinin yeni modeli sizi dinlerken konuşabiliyor, ekranınızı izleyebiliyor ve arka planda iş yapabiliyor. Ses testlerinde Gemini 4 Live'ın da önüne geçiyor.",
    "gorsel": "https://ares.shiftdelete.net/static/img/content/26-12/19/thinking-machines-inkling-interaction-kapak-1912.jpg"
-  },
-  {
-   "baslik": "Google’dan ayrılan güvenlik araştırmacısı “yapay zeka Çernobili” uyarısında bulundu",
-   "link": "https://www.log.com.tr/googledan-ayrilan-guvenlik-arastirmacisi-yapay-zeka-cernobili-uyarisinda-bulundu/",
-   "kaynak": "LOG",
-   "dil": "tr",
-   "tarih": "2026-12-19T08:15:13+00:00",
-   "ozet": "Google DeepMind’ın yapay zeka modellerinin içini inceleyip nasıl çalıştıklarını anlamaya çalışan yorumlanabilirlik ekibinin üç yıldır başında bulunan Neel Nanda, güvenlik endişeleri nedeniyle bu önemli görevinden istifa…",
-   "gorsel": "https://www.log.com.tr/wp-content/uploads/2026/06/Google-ust-duzey-yapay-zeka-arastirmacilarini-elinden-kaciriyor-660x371.jpg"
   },
   {
    "baslik": "Redmi Pad 3 özellikleri ve fiyatı belli oldu",
@@ -317,15 +407,6 @@
    "ceviri": true
   },
   {
-   "baslik": "DeepSeek, V4.1-Flash-1214 ile yeniden zirvede: Bilgisayarı kendi başına kontrol edebiliyor",
-   "link": "https://www.donanimhaber.com/deepseek-bilgisayar-kullanabilen-yeni-yapay-zekasini-yayinladi--214391",
-   "kaynak": "DonanımHaber",
-   "dil": "tr",
-   "tarih": "2026-12-18T16:15:00+00:00",
-   "ozet": "DeepSeek yeni modeliyle bir kez daha zirvede. DeepSeek-V4.1-Flash-1214, paralel araç kullanımı ve bilgisayar kontrolü yetenekleriyle önceki sürüme kıyasla önemli iyileştirmeler sunuyor.",
-   "gorsel": "https://www.donanimhaber.com/images/images/haber/214391/1200x675deepseek-bilgisayar-kullanabilen-yeni-yapay-zekasini-yayinladi.jpg"
-  },
-  {
    "baslik": "OpenAI, ChatGPT'ye canlı görüntülü sohbet ekledi",
    "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
    "kaynak": "TechCrunch",
@@ -346,15 +427,6 @@
    "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp",
    "orijinal": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
    "ceviri": true
-  },
-  {
-   "baslik": "Gemini Helium yayınlandı",
-   "link": "https://shiftdelete.net/gemini-helium-yayinlandi",
-   "kaynak": "ShiftDelete",
-   "dil": "tr",
-   "tarih": "2026-12-18T15:52:54+00:00",
-   "ozet": "Hydrogen'ın yerini alan yeni model, aynı fiyatla daha hızlı ve verimli çalışıyor. Helium ayrıca beş düşünme seviyesi ve 1 milyon token'lık bağlam penceresi sunuyor.",
-   "gorsel": "https://ares.shiftdelete.net/static/img/content/26-12/18/gemini-helium-kapak-1812.jpg"
   },
   {
    "baslik": "Yapay zeka destekli fintech girişimi Crux, 100 milyon dolar yatırım aldı",
@@ -693,17 +765,6 @@
    "ceviri": true
   },
   {
-   "baslik": "Claude artık diğer uygulama ve web sitelerinde dikte ile yazı yazabiliyor",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-   "kaynak": "The Verge",
-   "dil": "en",
-   "tarih": "2026-12-17T18:12:25+00:00",
-   "ozet": "Claude masaüstü uygulamasındaki yeni 'quick write' beta özelliği, Windows, Mac ve Linux'ta konuştukça metni doğrudan diğer uygulamalara yazdırmanızı sağlıyor; dikteyi Claude uygulamasından kopyalamanız gerekmiyor…",
-   "gorsel": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/claude-quick-write-beta.jpg?quality=90&strip=all&crop=0,0,100,100",
-   "orijinal": "You can use Claude to dictate text in other apps and websites now",
-   "ceviri": true
-  },
-  {
    "baslik": "Lovable artık yerel iOS ve Android uygulamalarını 'vibe coding' ile yapmanıza izin veriyor",
    "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
    "kaynak": "TechCrunch",
@@ -723,17 +784,6 @@
    "ozet": "",
    "gorsel": "",
    "orijinal": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-   "ceviri": true
-  },
-  {
-   "baslik": "Omniverse'e giriş: Geliştiriciler öncü yapay zekâ ajanlarıyla fikirleri simülasyona nasıl dönüştürüyor",
-   "link": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-   "kaynak": "NVIDIA Blog",
-   "dil": "en",
-   "tarih": "2026-12-17T17:00:35+00:00",
-   "ozet": "Bir simülasyon fikrini çalışan bir uygulamaya dönüştürmek; varlıkları bir araya getirmeyi, fizik ve görüntülemeyi bağlamayı ve sahnenin beklendiği gibi davrandığını denetlemeyi gerektirir. Geliştiriciler öncü yapay zekâ modellerini NVIDIA…",
-   "gorsel": "https://blogs.nvidia.com/wp-content/uploads/2026/10/Copy-of-nvidia-ov-x-astra-4up-KV-r1-press-4k-r2-scaled.png",
-   "orijinal": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
    "ceviri": true
   },
   {
@@ -808,15 +858,6 @@
    "gorsel": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/open-models-year-2026-1152x648.jpg",
    "orijinal": "Open models had a moment this year: Here's what you need to know about them.",
    "ceviri": true
-  },
-  {
-   "baslik": "Eski Çalışanların İddiaları Ortalığı Karıştırdı: OpenAI ve Anthropic Hakkında Ağır Suçlamalar",
-   "link": "https://www.webtekno.com/openai-ve-anthropic-hakkinda-agir-suclamalar-h230812.html",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-17T11:09:54+00:00",
-   "ozet": "Eski araştırmacılar, OpenAI ve Anthropic'in rekabette geri kalmamak için yapay zekâ güvenlik standartlarını esnettiğini iddia etti.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/703465/703465-640xauto.jpg"
   },
   {
    "baslik": "Meta, yeni görsel ve video üretim modelleri Muse Image 2 ve Muse Video 2'yi tanıttı",
@@ -1205,17 +1246,6 @@
    "ceviri": true
   },
   {
-   "baslik": "Yapay zekâ modelleri sürekli gelişirken şirketler neye yatırım yapmalı?",
-   "link": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
-   "kaynak": "NVIDIA Blog",
-   "dil": "en",
-   "tarih": "2026-12-14T17:00:57+00:00",
-   "ozet": "Editörün notu: Bu yazı, en yeni açık modellerin, veri setlerinin ve eğitim tekniklerinin işletmelerin NVIDIA üzerinde uzmanlaşmış yapay zekâ sistemleri ve uygulamaları kurmasına nasıl yardım ettiğini inceleyen Nemotron Labs blog serisinin parçasıdır…",
-   "gorsel": "",
-   "orijinal": "What Should Companies Invest in When AI Models Keep Getting Better?",
-   "ceviri": true
-  },
-  {
    "baslik": "Ücretsiz Gemini Agent bugünden itibaren Gemini uygulamasında kullanıma sunuluyor",
    "link": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
    "kaynak": "Ars Technica",
@@ -1390,75 +1420,37 @@
    "gorsel": "https://wp.technologyreview.com/wp-content/uploads/2026/11/MIT_Plaid_V10_111826_COVER.png?w=840",
    "orijinal": "Fraud prevention as a catalyst for growth",
    "ceviri": true
-  },
-  {
-   "baslik": "NVIDIA'nın açık modelleri araştırmacıları her alanda yeni çığırlar açmaya davet ediyor",
-   "link": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
-   "kaynak": "NVIDIA Blog",
-   "dil": "en",
-   "tarih": "2026-12-07T22:09:17+00:00",
-   "ozet": "Alanlarını uzun süredir zorlayan sorunları çözmeye en donanımlı kişiler araştırmacılardır. Dünyanın önde gelen makine öğrenmesi konferanslarından NeurIPS'te NVIDIA, araştırmacılara sahip olabilecekleri açık modeller sunuyor…",
-   "gorsel": "https://blogs.nvidia.com/wp-content/uploads/2026/12/agentic-ai-social-neurips-corp-blog-1920x1080-6014689-1.jpg",
-   "orijinal": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
-   "ceviri": true
-  },
-  {
-   "baslik": "NVIDIA'dan Rory Kelleher: Sağlıkta yapay zekâ ajanları hasta başına ve laboratuvara gidiyor",
-   "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
-   "kaynak": "NVIDIA Blog",
-   "dil": "en",
-   "tarih": "2026-12-03T16:00:33+00:00",
-   "ozet": "NVIDIA'dan Rory Kelleher'e göre dünyanın 2030'a kadar 11 milyon sağlık çalışanı açığıyla karşılaşması beklenirken süper zekâ, her hasta için daha fazla bakım ve daha fazla atılım sağlamaya yardım edebilir…",
-   "gorsel": "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61089-rrb-super-intelligence-si-for_SSA03413-scaled.jpg",
-   "orijinal": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
-   "ceviri": true
-  },
-  {
-   "baslik": "NVIDIA'dan Justin Boitano: Güvenli ajanlar için teknolojik temeli kurmak",
-   "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
-   "kaynak": "NVIDIA Blog",
-   "dil": "en",
-   "tarih": "2026-12-01T22:23:50+00:00",
-   "ozet": "Ajanları işe koşmak güvenli ve güvenilir bir altyapı gerektiriyor; şirketin başkan yardımcısı Justin Boitano, NVIDIA ve ortaklarının bu sistemleri her sektör için birlikte kurduğunu anlattı…",
-   "gorsel": "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61123-rrb-Building-Trust-in-the-Age-of-Agents-DEB36404-scaled.jpg",
-   "orijinal": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
-   "ceviri": true
-  },
-  {
-   "baslik": "NVIDIA ve AWS, Vera Rubin'i Amazon EC2'de genel kullanıma açtı",
-   "link": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
-   "kaynak": "NVIDIA Blog",
-   "dil": "en",
-   "tarih": "2026-12-01T18:00:22+00:00",
-   "ozet": "NVIDIA Vera Rubin platformuyla çalışan Vera Rubin NVL72 sistemleri dahil Amazon EC2 P7 UltraServer'lar ve sunucuları artık genel kullanımda; bu, AWS müşterilerinin hızlandırılmış hesaplamaya erişimini genişletiyor…",
-   "gorsel": "https://blogs.nvidia.com/wp-content/uploads/2026/11/logo-lockup-press-aws-1920x1080-1.jpg",
-   "orijinal": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
-   "ceviri": true
-  },
-  {
-   "baslik": "NVIDIA, kablosuz ağları fiziksel yapay zekâ için platforma dönüştürüyor",
-   "link": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
-   "kaynak": "NVIDIA Blog",
-   "dil": "en",
-   "tarih": "2026-12-01T10:00:52+00:00",
-   "ozet": "Kablosuz ağlar cihazları bağlamak için kurulur, ancak aynı sinyaller onların fiziksel dünyayı anlamasına da yardım edebilir. Bugün duyurulan yeni açık kaynaklı NVIDIA Aerial Sense portföyü, 5G sinyallerinden bilgi çıkarıyor…",
-   "gorsel": "https://blogs.nvidia.com/wp-content/uploads/2026/12/NVIDIA-Wireless-Networks-Physical-AI.jpg",
-   "orijinal": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
-   "ceviri": true
-  },
-  {
-   "baslik": "NVIDIA GeoNeMo, geliştiricilerin yerden yörüngeye coğrafi istihbaratı hızlandıran ajanlar kurmasına yardım ediyor",
-   "link": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
-   "kaynak": "NVIDIA Blog",
-   "dil": "en",
-   "tarih": "2026-12-01T10:00:47+00:00",
-   "ozet": "Uydu verileri toplulukların orman yangınlarını tespit etmesine, ekinleri izlemesine ve afetlere yanıt vermesine yardım eder; ancak gözlemleri eyleme dönüşebilir içgörülere çevirmek saatler ya da günler alabilir…",
-   "gorsel": "https://blogs.nvidia.com/wp-content/uploads/2026/11/gtc-dc-geonemo.jpeg",
-   "orijinal": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
-   "ceviri": true
   }
  ],
  "videolar": [
+  {
+   "id": "Z-Z29H_CPCk",
+   "baslik": "ChatGPT 6.3 Astra ile Oyun Geliştirme | Yapay Zeka ile #yapayzeka #osmanözdemir #chatgpt",
+   "kanal": "Osman Özdemir",
+   "tarih": "2026-12-20T10:16:12+00:00",
+   "ozet": "Chatgpt astra ile oyun geliştirme artık kolaylaşıyor.Osman Özdemir kanalında yapay zekayı sade bir dille anlatıyorum: ChatGPT, Gemini, Claude ve Claude Code nasıl kullanılır, yeni…"
+  },
+  {
+   "id": "I-pphV2h1qw",
+   "baslik": "CLAUDE'UN RAKİPLERİMİ ARAŞTIRMASINA VE REKLAMLARI YAPMASINA İZİN VERDİM (Muse Video 2)",
+   "kanal": "Enes Özcan ile Yapay Zeka",
+   "tarih": "2026-12-20T09:00:13+00:00",
+   "ozet": "🔥 HIGGSGIFT_75 koduyla Higgsfield’da %75’e varan indirimden yararlanın 👉 https://higgsfield.ai/ab/scoxze Kendi yapay zekâ pazarlama ekibimi kurdum! 🚀 Rakiplerinizi araştıran…"
+  },
+  {
+   "id": "2DhDP1Sfqdc",
+   "baslik": "Canlı: Yapay Zeka'lara Bulaşan Virüs, İmha Edilen Kitaplar ve Okunmayan Şifre Makalesi",
+   "kanal": "Bilgisayar Kavramları",
+   "tarih": "2026-12-20T06:18:27+00:00",
+   "ozet": "YAYINDA KONUŞACAKLARIMIZ Ajan yapılandırma dosyaları neden yeni bir saldırı yüzeyi oldu, ve kendinizi korumak için atmanız gereken beş adım Yapay zekanın yazdığı şifreleme…"
+  },
+  {
+   "id": "GZwXfoh6UU4",
+   "baslik": "Yapay Zeka Uzayı Nasıl Mahvedecek?",
+   "kanal": "Evrim Ağacı",
+   "tarih": "2026-12-20T06:00:01+00:00",
+   "ozet": "❤️ Bu videolar tamamen izleyicilerimizin desteğiyle çekiliyor. Destekçimiz olun: https://dar.vin/UpdCZ4R6 📱 Uygulama: https://dar.vin/j2gZ6Xy5 (iOS) | https://dar.vin/FL3Xt…"
+  },
   {
    "id": "MlumSFyDY98",
    "baslik": "CHATGPT'YE CANLI KAMERAYLA KONUŞMA ÖZELLİĞİ GELDİ..",
@@ -1467,11 +1459,25 @@
    "ozet": "Gizlimiz kalmadı.. Yapay zekâ asistanı artık bizi dinleyip insan gibi konuşmakla kalmıyor, kameradan gördüklerini de canlı canlı yorumluyor. Videoda barfiks yaparken hareketlerimi…"
   },
   {
+   "id": "PeJQvqJFfvw",
+   "baslik": "Sosyal Medya İçin Claude'a Kurulacak 10 GitHub Reposu",
+   "kanal": "Musa Tabak",
+   "tarih": "2026-12-19T18:30:11+00:00",
+   "ozet": "Aynı cümleyi iki Claude'a yazdım: \"El yapımı sabun satan Instagram hesabım için bir Reels senaryosu yaz.\" Biri her yerde görebileceğiniz bir metin yazdı, tek bir GitHub reposu…"
+  },
+  {
    "id": "UIOH2KBvrJQ",
    "baslik": "Claude ile Video Edit Programı Yapabilirsin | Yapay Zeka Program Yapma #claude #yapayzeka #chatgpt",
    "kanal": "Osman Özdemir",
    "tarih": "2026-12-19T18:08:21+00:00",
    "ozet": "Osman Özdemir kanalında yapay zekayı sade bir dille anlatıyorum: ChatGPT, Gemini, Claude ve Claude Code nasıl kullanılır, yeni çıkan yapay zekâ araçları ne işe yarar, hangisi…"
+  },
+  {
+   "id": "Jn3EuA2PluI",
+   "baslik": "Bir mühendisin görünmeyen yükü: sınavdan iş hayatına",
+   "kanal": "Tarık Buğra Yeter",
+   "tarih": "2026-12-19T18:07:13+00:00",
+   "ozet": "Dışarıdan bakınca iyi bir bölüm, iyi bir diploma, iyi bir iş. Bu videoda bir mühendisin üniversite sınavından iş hayatına kadar neyle uğraştığını, sektörde gördüklerim ve…"
   },
   {
    "id": "hXT9PDvkJBQ",
@@ -1488,13 +1494,6 @@
    "ozet": "Bu konularda yapay zeka kavramlarına giriş yaptığımız ve enine boyuna farklı örneklerle anlattığımız AI 4 All kitabı için …"
   },
   {
-   "id": "2DhDP1Sfqdc",
-   "baslik": "Canlı: Yapay Zeka'lara Bulaşan Virüs, İmha Edilen Kitaplar ve Okunmayan Şifre Makalesi",
-   "kanal": "Bilgisayar Kavramları",
-   "tarih": "2026-12-19T05:15:18+00:00",
-   "ozet": "Bu hafta üç haber çıktı ve üçü de aynı cümlenin farklı hâli: makinenin okuduğu, insanın okumadığı bir dosya. AI-Hulud adında kendini kopyalayan bir solucan, yapay zeka kodlama…"
-  },
-  {
    "id": "XOMYTEwY3sY",
    "baslik": "Claude Code ile Video Edit Programı Yapabilirsin ! Yapay Zeka ile Video Düzenle !",
    "kanal": "Osman Özdemir",
@@ -1507,6 +1506,13 @@
    "kanal": "Türkiye Yapay Zeka Akademisi",
    "tarih": "2026-12-18T19:37:18+00:00",
    "ozet": "Sektörde Yapay Zeka’nın beşinci bölümünde, Dr. Umut Demirezen ile Yapay Zeka ve Kuantum Teknolojileri dünyasını konuşuyoruz. Kuantum hesaplama yapay zekâyı nasıl dönüştürebilir?…"
+  },
+  {
+   "id": "1741FAZeK4A",
+   "baslik": "80 bin TL'ye hangi telefonu almalıyım? 4 yapay zekaya sorduk!",
+   "kanal": "ShiftDelete.Net",
+   "tarih": "2026-12-18T13:03:14+00:00",
+   "ozet": "4 farklı yapay zekâ modeline 80 bin TL bütçe verdik ve alınabilecek en iyi fiyat/performans akıllı telefonu seçmelerini istedik! ChatGPT: İlk tercihi iPhone 17 Pro olsa da bütçe…"
   },
   {
    "id": "qr3rGqNfrNI",
@@ -1523,6 +1529,13 @@
    "ozet": "Kendi Türkçe GPT modelimizin bütün mimarisini — sıfırdan, satır satır, hiçbir hazır model kütüphanesi kullanmadan — tek videoda kuruyoruz. Metni sayılara çeviren ilk tokenizer'dan…"
   },
   {
+   "id": "ntM_kZGhjDY",
+   "baslik": "Claude ile Web Sitesi Kurulacak 10 GitHub Reposu",
+   "kanal": "Musa Tabak",
+   "tarih": "2026-12-17T19:15:28+00:00",
+   "ozet": "Aynı cümleyi iki Claude'a yazdım: biri tanıdık bir \"yapay zekâ sitesi\" yaptı, tek bir GitHub reposu kurduğum diğeri bambaşka bir sayfa. Bu videoda Claude'a web sitesi ve uygulama…"
+  },
+  {
    "id": "fHMHWAA9p2k",
    "baslik": "ChatGPT Skydive: Bilgisayar Kullanımında Yeni Bir Çağ! Yapay Zekanın En İyi Hali",
    "kanal": "Osman Özdemir",
@@ -1537,6 +1550,34 @@
    "ozet": "OpenAI'ın bilgisayarınızı, farenizi ve klavyenizi sesli komutla doğrudan kontrol edebilen yeni özelliği ChatGPT Skydive'ı (Computer Use) canlı yayında gerçek görevlerle test…"
   },
   {
+   "id": "6D5QQlbAt_M",
+   "baslik": "Siri AI artık Türkçe! iOS 27.3 ile gelen tüm özellikler",
+   "kanal": "ShiftDelete.Net",
+   "tarih": "2026-12-16T17:17:47+00:00",
+   "ozet": "iOS 27.3 Türkçe Siri AI desteğiyle herkese açıldı. Beta sürümünden beri kullandığımız asistan artık gerçekten düşünerek cevap veriyor. Ancak kullanım sınırı gibi can sıkıcı bir…"
+  },
+  {
+   "id": "ZZ9zj4xLh54",
+   "baslik": "RAGStation: Daha Güçlü Retrieval, Daha Akıllı RAG! Hibrit Arama ve Komşu Pasajlar",
+   "kanal": "Murat Karakaya Akademi",
+   "tarih": "2026-12-16T09:06:04+00:00",
+   "ozet": "Kanalımıza destek olmak ve tüm ayrıcalıklardan yararlanmak için Kanala Katılınız / Üye Olunuz: https://www.youtube.com/channel/UCrCxCxTFL2ytaDrDYrN4_eA/join Colab Notebook linki…"
+  },
+  {
+   "id": "e99XSLCsAmw",
+   "baslik": "Claude ile Ücretsiz Animasyon 10 GitHub Reposu",
+   "kanal": "Musa Tabak",
+   "tarih": "2026-12-15T19:45:31+00:00",
+   "ozet": "Bu videodaki animasyonların hiçbiri kamerayla çekilmedi, hepsi kodla yapıldı. Claude'a doğru GitHub reposunu kurunca o kodu Claude yazıyor: formül animasyonu, suluboya çizgi film…"
+  },
+  {
+   "id": "YIh6X0t_yv8",
+   "baslik": "Yerli yapay zekâ Bilge, Astra 6.3 ve Nano Banana 3! Haftanın yapay zekâ gündemi",
+   "kanal": "ShiftDelete.Net",
+   "tarih": "2026-12-15T17:42:47+00:00",
+   "ozet": "Yapay zeka artık telefon, donanım ve oyun konsolu gibi kendi başına bir kategori. ShiftDelete.Net olarak Enes'le birlikte geçen haftanın en önemli yapay zeka gelişmelerini…"
+  },
+  {
    "id": "GEwHR8gdOic",
    "baslik": "Claude ile Video Edit | Yapay Zeka ile Video Editleme #yapayzeka #osmanözdemir #claude",
    "kanal": "Osman Özdemir",
@@ -1549,6 +1590,13 @@
    "kanal": "Enes Özcan ile Yapay Zeka",
    "tarih": "2026-12-15T16:17:06+00:00",
    "ozet": "Bu sayfa birkaç içerikle 100 binden fazla takipçiye ulaştı: kendi karakterleri etrafında yapay zekâyla bir mini dizi çekiyor ve videoları milyonlarca izleniyor. Aynısını otomatik…"
+  },
+  {
+   "id": "SuyF11RD8dA",
+   "baslik": "Türkçe Siri AI geldi! iOS 27.3 tüm kullanıcılar için yayınlandı!",
+   "kanal": "ShiftDelete.Net",
+   "tarih": "2026-12-15T08:52:45+00:00",
+   "ozet": "Apple, iOS 27.3 güncellemesini tüm kullanıcılar için yayınladı! Siri artık galerinizde arama yapabiliyor; \"YouTube Music’ten şu şarkıyı aç\" veya \"Notlarıma alışveriş listesi…"
   },
   {
    "id": "flBGHIZl_rA",
@@ -1579,6 +1627,13 @@
    "ozet": "Moka United CEO'su ve Yönetim Kurulu Üyesi Gizem Moral, Moka United için 2026 yılının nasıl geçtiğini, yapay zekânın ödeme çözümleri ile müşteri ve iş ortağı deneyimini nasıl…"
   },
   {
+   "id": "7XIJ7V1XnuY",
+   "baslik": "YouTube İçin Claude'a Kurulacak 15 GitHub Reposu",
+   "kanal": "Musa Tabak",
+   "tarih": "2026-12-13T19:30:00+00:00",
+   "ozet": "Claude'a doğru GitHub reposunu kurunca aynı komut bambaşka bir sonuç veriyor. Bu videoda YouTube'un her aşaması için 15 ücretsiz Claude skill reposuna bakıyoruz: fikir bulma…"
+  },
+  {
    "id": "N5DgfUf8L48",
    "baslik": "Ultra Gerçekçi Video Ürettirdim /@syntxai Tanıtım",
    "kanal": "Enes Özcan ile Yapay Zeka",
@@ -1600,11 +1655,11 @@
    "ozet": "Kendi GPT'mizi sıfırdan, satır satır yazıyoruz. 9. bölümde sekiz bölümdür topladığımız parçaları birleştiriyoruz: dikkat, ileri besleme, LayerNorm ve kısa yollardan bir…"
   },
   {
-   "id": "jYo00G9WXaA",
-   "baslik": "Gemini Nano Banana 3 Nasıl Kullanılır ? | Yapay Zeka Fotoğraf Düzenleme",
-   "kanal": "Osman Özdemir",
-   "tarih": "2026-12-13T09:52:00+00:00",
-   "ozet": "Nano Banana 3 ile Gemini'de fotoğraf düzenleme tamamen değişti: görselde neye tıklarsan sadece o değişiyor, gerisi bozulmuyor. Bu videoda Google'ın yeni yapay zeka görsel…"
+   "id": "z1TnNgNAjYg",
+   "baslik": "Qwen Subagent for Claude: Açık Kaynak Hibrit Kodlama Altyapısı | Claude Planlıyor, Qwen Kodluyor!",
+   "kanal": "Murat Karakaya Akademi",
+   "tarih": "2026-12-13T08:10:02+00:00",
+   "ozet": "Kanalımıza destek olmak ve tüm ayrıcalıklardan yararlanmak için Kanala Katılınız / Üye Olunuz: https://www.youtube.com/channel/UCrCxCxTFL2ytaDrDYrN4_eA/join Colab Notebook linki…"
   },
   {
    "id": "LTL70C9IbLw",
@@ -1621,11 +1676,11 @@
    "ozet": "TÜBİTAK'ın yerli yapay zekâ modeli BİLGE'yi bağımsız olarak test ettim. 7 model, 8 test, yaklaşık 8.600 soru ve 50 bin ölçümün sonuçlarını, artılarıyla eksileriyle anlattım…"
   },
   {
-   "id": "4rbuW6OgoIA",
-   "baslik": "Yeni Çıkan GPT 6.3 Astra’yı denedim. Abi ne yapmışsınız 😄",
-   "kanal": "Enes Özcan ile Yapay Zeka",
-   "tarih": "2026-12-12T14:39:54+00:00",
-   "ozet": "Yeni çıkan yapay zekâ modeline tek bir promptla yarış oyunu yaptırdım. Önce ne istediğimi yazdırdım, sonra \"Bu projeyi yap ve bana teslim et, bir şey de sorma\" dedim. Hiç asset…"
+   "id": "r44h9hOGB5k",
+   "baslik": "TÜBİTAK BİLGEM AI: Bilimsel ve Teknik Analiz | 27B Modeli Canlı Test Ediyoruz!",
+   "kanal": "Murat Karakaya Akademi",
+   "tarih": "2026-12-11T21:31:42+00:00",
+   "ozet": "Kanalımıza destek olmak ve tüm ayrıcalıklardan yararlanmak için Kanala Katılınız / Üye Olunuz: https://www.youtube.com/channel/UCrCxCxTFL2ytaDrDYrN4_eA/join Colab Notebook linki…"
   },
   {
    "id": "ivgZ0QwB0VU",
@@ -1633,6 +1688,13 @@
    "kanal": "Sıfırdan Ai Türkiye",
    "tarih": "2026-12-11T19:43:00+00:00",
    "ozet": "Kendi GPT'mizi sıfırdan, satır satır yazıyoruz. Dikkati geçen bölümlerde bitirdik; 8. bölümde bir GPT bloğunun öteki parçalarını yazıyoruz. Önce modelin bütün iskeletini kuruyoruz…"
+  },
+  {
+   "id": "lbZq4J5Gnjk",
+   "baslik": "QWEN4-35B: Opus’un Gözünde Ne Kadar Başarılı?",
+   "kanal": "Murat Karakaya Akademi",
+   "tarih": "2026-12-10T21:22:22+00:00",
+   "ozet": "Kanalımıza destek olmak ve tüm ayrıcalıklardan yararlanmak için Kanala Katılınız / Üye Olunuz: https://www.youtube.com/channel/UCrCxCxTFL2ytaDrDYrN4_eA/join Colab Notebook linki…"
   },
   {
    "id": "OVPBMc0P9Hw",
@@ -1654,6 +1716,41 @@
    "kanal": "Umut İlhan ile Sonraki Adım",
    "tarih": "2026-12-09T14:48:39+00:00",
    "ozet": "Sürekli yeni bir modelin çıktığı bu dönemde gerçekten her yapay zeka aracını takip etmek zorunda mısın? Claude, ChatGPT, Google Gemini ve Grok Bot arasında senin işini hangisi…"
+  },
+  {
+   "id": "vT7YA3Si41s",
+   "baslik": "Yapay zekânın asıl getirisi: Otomasyon | AI Gündem #2",
+   "kanal": "Tarık Buğra Yeter",
+   "tarih": "2026-12-08T20:17:15+00:00",
+   "ozet": "Claude'la web sitesi yapmak, içerik üretmek artık bilinen işler. Yeni trend otomasyon: Görüntü işleme ile bir mağazada ziyaretçi davranışını analiz etmekten fatura okumaya kadar…"
+  },
+  {
+   "id": "rYNKg3nZ8IA",
+   "baslik": "Biz neden kendi dil modelimizi üretemiyoruz? | AI Gündem #1",
+   "kanal": "Tarık Buğra Yeter",
+   "tarih": "2026-12-08T20:16:49+00:00",
+   "ozet": "Türkiye'de dil modelleri geliştiriliyor; peki neden ChatGPT ya da Claude seviyesinde bir model çıkaramıyoruz? Maliyet, işlem gücü, yetenek ve veri. Rakamlar tahminidir. AI Gündem…"
+  },
+  {
+   "id": "LoHG781ac1o",
+   "baslik": "Bağlam penceresi nedir? Model ne kadar metni görebilir? | LLM 101 #8",
+   "kanal": "Tarık Buğra Yeter",
+   "tarih": "2026-12-08T20:16:30+00:00",
+   "ozet": "Bağlam penceresi, modelin tek seferde görebildiği metnin sınırıdır. Pencere dolunca ne olur, büyük pencere neden her sorunu çözmez ve pratikte ne yapmalı? LLM 101 #8 · Önceki…"
+  },
+  {
+   "id": "fkzTyRU1pfA",
+   "baslik": "Halüsinasyon: Yapay zekâ neden bilgi uydurur? | LLM 101 #7",
+   "kanal": "Tarık Buğra Yeter",
+   "tarih": "2026-12-08T20:16:03+00:00",
+   "ozet": "Yapay zekâ bazen var olmayan bir kaynağı kendinden emin şekilde uydurur. Neden olur ve bugün nasıl azaltılıyor? LLM 101 #7 · Önceki: Dil modelleri nasıl eğitilir? · Sıradaki…"
+  },
+  {
+   "id": "JBVhs1gOozI",
+   "baslik": "Transformer nedir? GPT'deki T'nin anlamı | LLM 101 #5",
+   "kanal": "Tarık Buğra Yeter",
+   "tarih": "2026-12-08T20:15:14+00:00",
+   "ozet": "GPT'deki T, Transformer demek. Konum bilgisi, dikkat ve sinir ağı bloklarının üst üste dizilmesi ve paralel eğitim bu bölümde. LLM 101 #5 · Önceki: Attention nedir? · Sıradaki…"
   },
   {
    "id": "t8Xki6rcwso",
@@ -1705,6 +1802,20 @@
    "ozet": "Bir Büyük Dil Modelinin (LLM) \"kara kutusunu\" açıp PyTorch üzerinden katman katman inceliyoruz. Türev ve karmaşık matematiksel formüller kullanmadan, sadece dört işlemle…"
   },
   {
+   "id": "mxx3AGcE-AA",
+   "baslik": "RAGStation Koleksiyon olluşturma",
+   "kanal": "Murat Karakaya Akademi",
+   "tarih": "2026-12-05T17:50:13+00:00",
+   "ozet": "Kanalımıza destek olmak ve tüm ayrıcalıklardan yararlanmak için Kanala Katılınız / Üye Olunuz: https://www.youtube.com/channel/UCrCxCxTFL2ytaDrDYrN4_eA/join Colab Notebook linki…"
+  },
+  {
+   "id": "rQnv2htQGA8",
+   "baslik": "QWEN4-35B: Ne kadar iyi, hızlı ve başarılı?",
+   "kanal": "Murat Karakaya Akademi",
+   "tarih": "2026-12-04T21:24:09+00:00",
+   "ozet": "Kanalımıza destek olmak ve tüm ayrıcalıklardan yararlanmak için Kanala Katılınız / Üye Olunuz: https://www.youtube.com/channel/UCrCxCxTFL2ytaDrDYrN4_eA/join Colab Notebook linki…"
+  },
+  {
    "id": "oMA6K4ObShE",
    "baslik": "Yapay Zeka Gündemi #71",
    "kanal": "Webrazzi",
@@ -1731,76 +1842,6 @@
    "kanal": "Umut İlhan ile Sonraki Adım",
    "tarih": "2026-12-03T06:55:42+00:00",
    "ozet": "Amazon, 1,1 trilyon parametreli yeni yapay zekâ modeli Ergo'yu ücretsiz ve açık ağırlıklı olarak yayımladı. Aynı hafta OpenAI ve Anthropic, aynı gün \"yavaşlayalım\" dedi: Anthropic…"
-  },
-  {
-   "id": "gYGoBzcFXkI",
-   "baslik": "Yapay Zeka Temelleri Video 2/2: Loss, Backpropagation, Learning Rate ve Adam Optimizer",
-   "kanal": "M. Ali Bayram",
-   "tarih": "2026-12-01T20:24:41+00:00",
-   "ozet": "İlk bölümde yapay zekanın çalışırken (inference) sadece toplama ve çarpma yaptığını görmüştük. Peki yapay zeka öğrenirken (training) arka planda neler oluyor? Bu ikinci bölümde…"
-  },
-  {
-   "id": "ROaHwtjiO-I",
-   "baslik": "Yapay Zeka Temelleri Video 1/2: Basitlik Felsefesi, Embedding ve Doğrusal Dönüşüm (MLP)",
-   "kanal": "M. Ali Bayram",
-   "tarih": "2026-12-01T20:16:55+00:00",
-   "ozet": "Yapay zeka dünyasındaki karmaşık terimlerin ve ağır matematiğin arkasında aslında çok sade bir prensip yatıyor: \"Bir şeyi olabildiğince basit yapamıyorsanız, tarif edemiyorsanız…"
-  },
-  {
-   "id": "u4YTJEwg79Q",
-   "baslik": "Yasin Oral ile Paribu'nun Yapay Zeka Çalışmalarını Konuştuk | Webrazzi Sessions: AI",
-   "kanal": "Webrazzi",
-   "tarih": "2026-11-30T08:30:31+00:00",
-   "ozet": ""
-  },
-  {
-   "id": "448dJq3kjJo",
-   "baslik": "Yapay Zeka 11 Dakikada Açık Buldu — Doğrulamak Neden Aylar Sürüyor?",
-   "kanal": "Bilgisayar Kavramları",
-   "tarih": "2026-11-29T06:29:56+00:00",
-   "ozet": "Bu hafta tek soru: üretmek bedava hâle geldiyse, doğrulamayı kim yapacak? Anthropic'in mühendisleri bir yıl süren Python'dan Rust'a geçişin ardından darboğazın kod üretmek değil…"
-  },
-  {
-   "id": "5GnP3pinwrQ",
-   "baslik": "ChatGPT'nin Gizli Beyni: Kelimeler Birbirini Nasıl Anlar? | 10 Videoda ChatGPT #5",
-   "kanal": "Sıfırdan Ai Türkiye",
-   "tarih": "2026-11-27T15:40:23+00:00",
-   "ozet": "Kendi GPT'mizi sıfırdan, satır satır yazıyoruz. 5. bölümde transformer'ın kalbine, dikkat (attention) mekanizmasına giriyoruz: en sade hâliyle, öğrenilen ağırlıklar olmadan…"
-  },
-  {
-   "id": "TBkSxnwbbTQ",
-   "baslik": "Yapay Zeka Gündemi #70",
-   "kanal": "Webrazzi",
-   "tarih": "2026-11-27T14:15:59+00:00",
-   "ozet": ""
-  },
-  {
-   "id": "OKxr23x4kVw",
-   "baslik": "Asal Sayıların Gizli Düzeni",
-   "kanal": "Barış Özcan",
-   "tarih": "2026-11-27T14:01:32+00:00",
-   "ozet": "Asal sayılar rastgele görünür ama gizli bir düzene uyar. Riemann bu düzeni 1859'da sezdi ve bir hipotez haline getirdi. 167 yıl sonra yapay zekânın yardımıyla bu hipotezin ispatı…"
-  },
-  {
-   "id": "SvrbLHFrWQ4",
-   "baslik": "Riemann Hipotezi'nin İspatlanması Ne Anlama Geliyor?",
-   "kanal": "Evrim Ağacı",
-   "tarih": "2026-11-26T15:30:20+00:00",
-   "ozet": "❤️ Bu videolar tamamen izleyicilerimizin desteğiyle çekiliyor. Destekçimiz olun: https://evrimagaci.org/destekol?src=youtube Geçen Cuma günü Anthropic'te çalışan Türk matematikçi…"
-  },
-  {
-   "id": "3ICnOhdtuUs",
-   "baslik": "Yapay Zekâ Bizi Aptallaştırmıyor, Daha Kötüsünü Yapıyor",
-   "kanal": "Barış Özcan",
-   "tarih": "2026-11-13T12:00:04+00:00",
-   "ozet": "Evde, arşivimden bir filmi rastgele seçip tesadüfi bir yerinden açan küçük bir kanal kurmuştum. Aynısını bu kanalın bütün videoları için de yaptım: https://barisozcan.com/zap…"
-  },
-  {
-   "id": "nyP2Fbd80K4",
-   "baslik": "Yapay Zeka 90 Yıllık Problemi 88 Saatte Çözdü mü?",
-   "kanal": "Barış Özcan",
-   "tarih": "2026-09-27T11:42:38+00:00",
-   "ozet": "Yapay zekayla Shopify mağazanızı ücretsiz kurun, Shopify'da ilk 3 ay ayda 1 dolar: https://www.buildyourstore.ai/pe2b (Tanıtım: BuildYourStore) AutoDS'yi 3 gün boyunca 1 dolara…"
   }
  ]
 }
