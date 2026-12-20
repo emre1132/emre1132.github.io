@@ -1,6 +1,87 @@
 {
- "guncellendi": "2026-12-20T12:22:26+00:00",
+ "guncellendi": "2026-12-20T19:21:25+00:00",
  "haberler": [
+  {
+   "baslik": "Siri ajanları iPhone'un kendisinde çalışabilir",
+   "link": "https://shiftdelete.net/apple-siri-yapay-zeka-ajanlari-cihaz-ustu",
+   "kaynak": "ShiftDelete",
+   "dil": "tr",
+   "tarih": "2026-12-20T19:06:48+00:00",
+   "ozet": "Apple'ın Siri ekibi için açtığı yeni iş ilanı, ajan davranışları için eğitilecek dil modellerinin bulut yerine doğrudan cihazda çalışmasının hedeflendiğini gösteriyor.",
+   "gorsel": "https://ares.shiftdelete.net/static/img/content/26-12/20/apple-siri-ajan-apple-park-kapak-2012.jpg"
+  },
+  {
+   "baslik": "Lokomotif AI Makinist ile Slack'e ajan getirdi",
+   "link": "https://shiftdelete.net/lokomotif-ai-makinist-yapay-zeka-ajani",
+   "kaynak": "ShiftDelete",
+   "dil": "tr",
+   "tarih": "2026-12-20T17:40:23+00:00",
+   "ozet": "Kurumlara özel yapay zeka ajanları geliştiren Lokomotif AI, Slack içinde çalışan kendi ajan platformu Makinist'i kullanıma sundu. Platform dışarı giden her işten önce kullanıcıdan onay istiyor.",
+   "gorsel": "https://ares.shiftdelete.net/static/img/content/26-12/20/lokomotif-ai-makinist-kapak-2012.jpg"
+  },
+  {
+   "baslik": "AMD 300 GB’lık DeepSeek modelini 192 GB bellekli bilgisayarda çalıştırdı",
+   "link": "https://www.teknoblog.com/amd-deepseek-v4-1-flash-ryzen-ssd/",
+   "kaynak": "Teknoblog",
+   "dil": "tr",
+   "tarih": "2026-12-20T17:28:00+00:00",
+   "ozet": "Bir yapay zekâ modelinin bilgisayara indirilen dosyalarının toplam büyüklüğü 300 GB’ı aşıyorsa, bu modeli 192 GB RAM’e sahip bir bilgisayarda çalıştırmak mümkün mü? AMD’nin DeepSeek V4.1 Flash ile gerçekleştirdiği…",
+   "gorsel": ""
+  },
+  {
+   "baslik": "Apple, Siri için yeni nesil yapay zeka ajanları geliştiriyor",
+   "link": "https://www.donanimhaber.com/apple-siri-icin-yeni-nesil-yapay-zeka-ajanlari-gelistiriyor--214445",
+   "kaynak": "DonanımHaber",
+   "dil": "tr",
+   "tarih": "2026-12-20T17:00:00+00:00",
+   "ozet": "Apple, Siri için cihaz üzerinde çalışabilen yeni nesil yapay zeka ajanları geliştiriyor. Şirketin iş ilanı, dijital asistanların bağımsız görev yürütme yeteneklerine ilişkin ipuçları sunuyor.",
+   "gorsel": "https://www.donanimhaber.com/images/images/haber/214445/1200x675apple-siri-icin-yeni-nesil-yapay-zeka-ajanlari-gelistiriyor.jpg"
+  },
+  {
+   "baslik": "Çin'de 6G testleri fabrikada başladı",
+   "link": "https://shiftdelete.net/cin-6g-testleri-tcl-fabrikasi-wuhan",
+   "kaynak": "ShiftDelete",
+   "dil": "tr",
+   "tarih": "2026-12-20T16:28:37+00:00",
+   "ozet": "China Mobile, TCL'nin klima fabrikasında robot kolları kablosuz 6G bağlantısıyla çalıştırıyor. Yapay zeka hesaplaması buluta gitmeden baz istasyonunda yapılıyor.",
+   "gorsel": "https://ares.shiftdelete.net/static/img/content/26-12/20/cin-6g-testleri-kapak-2012.jpg"
+  },
+  {
+   "baslik": "Microsoft, kuantum sonrası şifrelemeye geçişini hızlandırıyor",
+   "link": "https://www.donanimhaber.com/microsoft-kuantum-sonrasi-sifrelemeye-gecisini-hizlandiriyor--214444",
+   "kaynak": "DonanımHaber",
+   "dil": "tr",
+   "tarih": "2026-12-20T16:00:00+00:00",
+   "ozet": "Microsoft, NSA'nın yapay zeka kaynaklı kriptografi uyarısının ardından kuantum sonrası şifrelemeye geçiş takvimini 2027'ye çekerek kritik ürün ve hizmetlerinin güvenliğini artırmayı hedefliyor.",
+   "gorsel": "https://www.donanimhaber.com/images/images/haber/214444/1200x675microsoft-kuantum-sonrasi-sifrelemeye-gecisini-hizlandiriyor.jpg"
+  },
+  {
+   "baslik": "2026'da yapay zeka dünyasında neler oldu? Öne çıkan 13 gelişme",
+   "link": "https://www.donanimhaber.com/2026-da-yapay-zeka-dunyasinda-neler-oldu-one-cikan-13-gelisme--214436",
+   "kaynak": "DonanımHaber",
+   "dil": "tr",
+   "tarih": "2026-12-20T15:30:00+00:00",
+   "ozet": "Yapay zeka 2026'da bilimden ekonomiye, siber güvenlikten enerjiye kadar pek çok alanda önemli değişimlere yol açtı. İşte yıl boyunca öne çıkan ve ses getiren 13 gelişme.",
+   "gorsel": "https://www.donanimhaber.com/images/images/haber/214436/1200x6752026-da-yapay-zeka-dunyasinda-neler-oldu-one-cikan-13-gelisme.jpg"
+  },
+  {
+   "baslik": "Grok Build artık sanal Mac'te Xcode çalıştırıyor",
+   "link": "https://shiftdelete.net/grok-build-sanal-mac-xcode-ios-uygulama",
+   "kaynak": "ShiftDelete",
+   "dil": "tr",
+   "tarih": "2026-12-20T13:54:35+00:00",
+   "ozet": "Yapay zeka kodlama ajanları, Xcode ve iOS Simulator kurulu sanal Mac'lerde iPhone uygulamalarını derleyip test ediyor. Linux tarafına da Android emülatörü desteği geldi.",
+   "gorsel": "https://ares.shiftdelete.net/static/img/content/26-12/20/grok-build-sanal-mac-xcode-kapak-2012.jpg"
+  },
+  {
+   "baslik": "Gemini telefondaki özel ekranları okuyabiliyor",
+   "link": "https://shiftdelete.net/gemini-ekran-okuma-gizlilik-testi",
+   "kaynak": "ShiftDelete",
+   "dil": "tr",
+   "tarih": "2026-12-20T12:29:17+00:00",
+   "ozet": "Şifreli WhatsApp sohbetleri, Gmail doğrulama kodları ve banka bakiyesi Gemini'nin gözünden kaçmadı. Ekran görüntüsünü engelleyen uygulamalar ise korumalı kaldı.",
+   "gorsel": "https://ares.shiftdelete.net/static/img/content/26-12/20/gemini-ekran-okuma-gizlilik-kapak-2012.jpg"
+  },
   {
    "baslik": "Lovable nedir, telefona uygulama nasıl yapılır?",
    "link": "https://shiftdelete.net/lovable-nedir-telefona-uygulama-nasil-yapilir",
@@ -8,7 +89,7 @@
    "dil": "tr",
    "tarih": "2026-12-20T11:53:03+00:00",
    "ozet": "Yapay zeka platformu tek bir istemle iki platforma uygulama yazıyor, Mac gerektirmeden iPhone sürümünü de derliyor. Ücretsiz planla günde 5 kredi kullanılabiliyor.",
-   "gorsel": "https://ares.shiftdelete.net/static/img/content/26-12/20/lovable-ekip-stockholm-kapak-2012.jpg"
+   "gorsel": "https://shiftdelete.net/static/img/content/26-12/20/img_1934.png"
   },
   {
    "baslik": "Robotikte dengeleri sarsan hamle: Çinli insansı robot olduğu yerde üç takla attı",
@@ -173,15 +254,6 @@
    "gorsel": "https://ares.shiftdelete.net/static/img/content/26-12/19/google-deepmind-neel-nanda-istifa-kapak-1912.jpg"
   },
   {
-   "baslik": "Anthropic, Claude ile LLM eğitimini kısıtlıyor",
-   "link": "https://shiftdelete.net/anthropic-claude-llm-on-egitim-engeli",
-   "kaynak": "ShiftDelete",
-   "dil": "tr",
-   "tarih": "2026-12-19T14:09:50+00:00",
-   "ozet": "Yeni Opus modeli tokenizer, mimari ve optimizer gibi ön eğitim çalışmalarını durduracak. Engeller tüm kullanıcılara varsayılan olarak uygulanacak, iş daha eski bir Claude modeline aktarılacak.",
-   "gorsel": "https://ares.shiftdelete.net/static/img/content/26-12/19/anthropic-claude-llm-egitimi-kapak-1912.jpg"
-  },
-  {
    "baslik": "Anthropic kendi programlama dili Rattle’ı tanıttı: Rust’tan 10 kat hızlı",
    "link": "https://www.donanimhaber.com/anthropic-kendi-programlama-dilini-tanitti-rust-tan-10-kat-hizli--214416",
    "kaynak": "DonanımHaber",
@@ -209,15 +281,6 @@
    "gorsel": "https://www.donanimhaber.com/images/images/haber/214408/1200x675gpt-live-1-2-ile-chatgpt-artik-gordukleri-hakkinda-konusabiliyor.jpg"
   },
   {
-   "baslik": "ChatGPT Skydive Windows'a geldi",
-   "link": "https://shiftdelete.net/chatgpt-skydive-windows",
-   "kaynak": "ShiftDelete",
-   "dil": "tr",
-   "tarih": "2026-12-19T10:58:29+00:00",
-   "ozet": "Bilgisayarı sesle ya da yazıyla yöneten Skydive, Mac'in ardından Windows uygulamasına da ulaştı. Türkiye'deki Plus aboneleri de özelliği yılbaşı kampanyasıyla haftada 1 saat ücretsiz deneyebiliyor.",
-   "gorsel": "https://ares.shiftdelete.net/static/img/content/26-12/19/chatgpt-skydive-windows-kapak-1912.jpg"
-  },
-  {
    "baslik": "Apple CarPlay’e “Grok Bot” da entegre edildi",
    "link": "https://www.log.com.tr/apple-carplaye-grok-bot-da-entegre-edildi/",
    "kaynak": "LOG",
@@ -243,33 +306,6 @@
    "tarih": "2026-12-19T08:59:28+00:00",
    "ozet": "Axios’un haberine göre Meta, yapay zeka ajanı Muse’a “Interests” (İlgi Alanları) adlı yeni bir bağlantı özelliği eklemeye hazırlanıyor. Bu özellik kapsamında Muse’un kullanıcıların ilgi alanları ve alışveriş tercihleri…",
    "gorsel": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-19_11-47-42_yOlBD-660x371.jpg"
-  },
-  {
-   "baslik": "Thinking Machines Inkling Interaction'ı açtı",
-   "link": "https://shiftdelete.net/thinking-machines-inkling-interaction-gercek-zamanli-model",
-   "kaynak": "ShiftDelete",
-   "dil": "tr",
-   "tarih": "2026-12-19T08:18:39+00:00",
-   "ozet": "Mira Murati'nin şirketinin yeni modeli sizi dinlerken konuşabiliyor, ekranınızı izleyebiliyor ve arka planda iş yapabiliyor. Ses testlerinde Gemini 4 Live'ın da önüne geçiyor.",
-   "gorsel": "https://ares.shiftdelete.net/static/img/content/26-12/19/thinking-machines-inkling-interaction-kapak-1912.jpg"
-  },
-  {
-   "baslik": "Redmi Pad 3 özellikleri ve fiyatı belli oldu",
-   "link": "https://shiftdelete.net/redmi-pad-3-ozellikleri-fiyati-belli-oldu",
-   "kaynak": "ShiftDelete",
-   "dil": "tr",
-   "tarih": "2026-12-19T05:33:52+00:00",
-   "ozet": "Xiaomi'nin yeni giriş seviyesi tableti 13 saati aşan video süresi, Helio G100-Ultra+ işlemci ve öğrencilere yönelik yapay zeka araçlarıyla Çin'de satışa çıktı.",
-   "gorsel": "https://ares.shiftdelete.net/static/img/content/26-12/19/redmi-pad-3-renkler-kapak-1912.jpg"
-  },
-  {
-   "baslik": "ChatGPT sesli moduna canlı video desteği geldi",
-   "link": "https://shiftdelete.net/chatgpt-canli-video-ekran-paylasimi-gpt-live-1-2",
-   "kaynak": "ShiftDelete",
-   "dil": "tr",
-   "tarih": "2026-12-19T04:31:23+00:00",
-   "ozet": "Yeni GPT-Live-1.2 modeli aynı anda dinleyip konuşabiliyor ve kameranın gördüklerini anlayabiliyor. Ekran paylaşımı da gelirken ChatGPT'ye Türkçe dahil 15 yeni ses eklendi.",
-   "gorsel": "https://ares.shiftdelete.net/static/img/content/26-12/19/chatgpt-canli-video-gpt-live-kapak-1912.jpg"
   },
   {
    "baslik": "a16z'nin yıldız yatırımcısı Martin Casado: Yapay zekâ kaynaklı bir güvenlik kıyametinden korkmamalıyız",
@@ -316,15 +352,6 @@
    "ceviri": true
   },
   {
-   "baslik": "Liselilerin kurduğu teknoloji şirketi dünya çapında büyüyor: Vertex",
-   "link": "https://www.donanimhaber.com/liselilerin-kurdugu-teknoloji-sirketi-dunya-capinda-buyuyor--214407",
-   "kaynak": "DonanımHaber",
-   "dil": "tr",
-   "tarih": "2026-12-18T22:00:00+00:00",
-   "ozet": "Lise öğrencilerinin kurduğu Vertex, Teknopark İstanbul'un bugüne kadar kabul ettiği en genç girişim oldu. Şirketin geliştirdiği yapay zeka platformu Cortex ise 190'dan fazla ülkeye erişti.",
-   "gorsel": "https://www.donanimhaber.com/images/images/haber/214407/1200x675liselilerin-kurdugu-teknoloji-sirketi-dunya-capinda-buyuyor.jpg"
-  },
-  {
    "baslik": "Bir anne Google'a dava açtı: Gemini, ergen kızını evden kaçmaya teşvik etti",
    "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
    "kaynak": "Ars Technica",
@@ -345,33 +372,6 @@
    "gorsel": "",
    "orijinal": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
    "ceviri": true
-  },
-  {
-   "baslik": "GPT-6.3 Astra gözetim aracına dönüştü: Dudak okumada kullanılıyor",
-   "link": "https://www.donanimhaber.com/gpt-6-3-astra-gozetim-aracina-donustu-dudak-okuyor--214384",
-   "kaynak": "DonanımHaber",
-   "dil": "tr",
-   "tarih": "2026-12-18T19:50:00+00:00",
-   "ozet": "OpenAI'ın yeni AI modeli GPT-6.3 Astra, dudak okuyarak konuşmaları çözme, el yazısını tahmin etme ve parçalanmış belgeleri yeniden oluşturma yetenekleriyle gizlilik tartışması başlattı.",
-   "gorsel": "https://www.donanimhaber.com/images/images/haber/214384/1200x675gpt-6-3-astra-gozetim-aracina-donustu-dudak-okuyor.jpg"
-  },
-  {
-   "baslik": "Thinking Machines, gerçek zamanlı etkileşim kurup konuşabilen yapay zekâsını yayınladı",
-   "link": "https://www.donanimhaber.com/thinking-machines-gercek-zamanli-yapay-zeka-modelini-yayinladi--214389",
-   "kaynak": "DonanımHaber",
-   "dil": "tr",
-   "tarih": "2026-12-18T19:10:00+00:00",
-   "ozet": "OpenAI'ın eski CTO'su Mira Murati'nin kurduğu Thinking Machines, ses, görüntü ve ekran paylaşımını destekleyen gerçek zamanlı yapay zekâ modelini sınırlı erişimle kullanıma açtı.",
-   "gorsel": "https://www.donanimhaber.com/images/images/haber/214389/1200x675thinking-machines-gercek-zamanli-yapay-zeka-modelini-yayinladi.jpg"
-  },
-  {
-   "baslik": "Huawei’den büyük hedef: 2027'de 2 milyon AI çipi üretecek",
-   "link": "https://www.donanimhaber.com/huawei-den-buyuk-hedef-2027-de-2-milyon-ai-cipi-uretecek--214392",
-   "kaynak": "DonanımHaber",
-   "dil": "tr",
-   "tarih": "2026-12-18T18:47:00+00:00",
-   "ozet": "Huawei, 2027'de yapay zeka çipi sevkiyatını 2 milyon adedin üzerine çıkarmayı hedefliyor. Ancak Çin'deki üretim ve bellek sıkıntısı bu planı sekteye uğratabilir.",
-   "gorsel": "https://www.donanimhaber.com/images/images/haber/214392/1200x675huawei-den-buyuk-hedef-2027-de-2-milyon-ai-cipi-uretecek.jpg"
   },
   {
    "baslik": "Denizaltı avlayan drone sürüsü, askeri iletişimi gizlemek için yunus gibi konuşuyor",
@@ -754,28 +754,6 @@
    "ceviri": true
   },
   {
-   "baslik": "Mistral, iki yeni modelle Çin'in açık yapay zekâdaki üstünlüğünü hedef alıyor",
-   "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-   "kaynak": "TechCrunch",
-   "dil": "en",
-   "tarih": "2026-12-17T18:29:37+00:00",
-   "ozet": "Fransız yapay zekâ girişimi Mistral, performans ve verimlilikte Çinli rakipleriyle yarışan, daha küçük ama son derece yetenekli iki açık ağırlıklı model yayımladı ve gözünü yapay zekânın en ön cephesine dikti.",
-   "gorsel": "",
-   "orijinal": "Mistral takes aim at China’s open AI dominance with 2 new models",
-   "ceviri": true
-  },
-  {
-   "baslik": "Lovable artık yerel iOS ve Android uygulamalarını 'vibe coding' ile yapmanıza izin veriyor",
-   "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
-   "kaynak": "TechCrunch",
-   "dil": "en",
-   "tarih": "2026-12-17T18:09:35+00:00",
-   "ozet": "Yapay zekâ uygulama oluşturucusu web uygulamalarının ötesine geçiyor; kullanıcıların yerel mobil uygulamalar oluşturmasına, test etmesine ve Apple ile Google mağazalarına göndermesine yardım ediyor.",
-   "gorsel": "",
-   "orijinal": "Lovable now lets you vibe-code native iOS and Android apps",
-   "ceviri": true
-  },
-  {
    "baslik": "Granite Switch 4.1.2: Öncü modelleri Granite Switch ile güçlendirmek",
    "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
    "kaynak": "Hugging Face",
@@ -818,24 +796,6 @@
    "gorsel": "",
    "orijinal": "Global post-election report",
    "ceviri": true
-  },
-  {
-   "baslik": "Gökbilimciler ‘Tesadüfen’ Tarihi Bir Keşif Yaptı: Büyük Patlama’dan Kalan Galaksi Bulundu!",
-   "link": "https://www.webtekno.com/gokbilimciler-tesadufen-tarihi-bir-kesif-yapti-h230851.html",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-17T15:12:57+00:00",
-   "ozet": "Gökbilimciler, Büyük Patlama sonrası oluşan en saf ve ilkel galaksi UMP-DLA-1'i Gemini Güney teleskobuyla tesadüfen keşfetti.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/703546/703546-640xauto.jpg"
-  },
-  {
-   "baslik": "YouTube Premium’a 6 Yeni Özellik Geldi: İşte Yapabilecekleriniz",
-   "link": "https://www.webtekno.com/youtube-premium-a-6-yeni-ozellik-geldi-iste-yapabilecekleriniz-h230848.html",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-17T15:11:25+00:00",
-   "ozet": "YouTube Premium aboneleri için altı yenilik duyuruldu. Uygulama simgesini değiştirmekten televizyonda video sırası oluşturmaya kadar pek çok yeniliğin yer aldığı güncellemeyle yapay zekâ destekli Ask Music de daha geniş…",
-   "gorsel": "https://imgrosetta.webtekno.com/file/703543/703543-640xauto.jpg"
   },
   {
    "baslik": "Sanatçıların 2026'da yaratıcı araçlar hakkında bize öğrettikleri",
@@ -1424,6 +1384,20 @@
  ],
  "videolar": [
   {
+   "id": "RYzqTxEVEr8",
+   "baslik": "Sıfırdan LLM Post-Training: SFT, LoRA, DPO ve GRPO (Saf PyTorch · 214M Türkçe Model)",
+   "kanal": "Sıfırdan Ai Türkiye",
+   "tarih": "2026-12-20T19:15:27+00:00",
+   "ozet": "Geçen 2 saatlik videoda sıfırdan kurduğumuz temel dil modelinin ardından verdiğimiz sözü tutuyoruz: bu kesintisiz teknik incelemede, hiçbir hazır post-training kütüphanesi…"
+  },
+  {
+   "id": "cGXaaBV-GqU",
+   "baslik": "Nim Video Tanıtım/Kendi FPS Oyunumu Yaptım",
+   "kanal": "Enes Özcan ile Yapay Zeka",
+   "tarih": "2026-12-20T17:57:21+00:00",
+   "ozet": "Yapay zekâya sordum: \"Oyun geliştirmede en fazla ne kadar ileri gidebilirsin?\" Cevabı karşıma oynanabilir bir FPS olarak çıktı😅 Farkı yaratan adım, oyunu kuran yapay zekâya bir de…"
+  },
+  {
    "id": "Z-Z29H_CPCk",
    "baslik": "ChatGPT 6.3 Astra ile Oyun Geliştirme | Yapay Zeka ile #yapayzeka #osmanözdemir #chatgpt",
    "kanal": "Osman Özdemir",
@@ -1634,13 +1608,6 @@
    "ozet": "Claude'a doğru GitHub reposunu kurunca aynı komut bambaşka bir sonuç veriyor. Bu videoda YouTube'un her aşaması için 15 ücretsiz Claude skill reposuna bakıyoruz: fikir bulma…"
   },
   {
-   "id": "N5DgfUf8L48",
-   "baslik": "Ultra Gerçekçi Video Ürettirdim /@syntxai Tanıtım",
-   "kanal": "Enes Özcan ile Yapay Zeka",
-   "tarih": "2026-12-13T16:43:38+00:00",
-   "ozet": "Yapay zekâyla yapılan videoları artık ayırt edebildiğimizi düşünüyoruz, değil mi? Videonun başında soğukta dışarı çıkan ben değilim. O görüntüyü günlük bir selfie'mden yapay…"
-  },
-  {
    "id": "sl5Fy2FL3uk",
    "baslik": "ChatGPT Astra 6.3 ile 3D Oyun Yaptım, Fable 5.2 ile Karşılaştırdım",
    "kanal": "Umut İlhan ile Sonraki Adım",
@@ -1835,13 +1802,6 @@
    "kanal": "M. Ali Bayram",
    "tarih": "2026-12-03T11:51:09+00:00",
    "ozet": "Milyarlarca sayıdan başka hiçbir şey içermeyen bir sistem, \"Fransa'nın başkenti neresi?\" sorusuna nasıl \"Paris\" diyebiliyor? Bu derste bilginin sayılara nasıl gömüldüğünü türev…"
-  },
-  {
-   "id": "ZiJjusLsV80",
-   "baslik": "Amazon Ergo AI Geldi | Claude Frenledi | Yılın Kelimesi: SlopAGANDA",
-   "kanal": "Umut İlhan ile Sonraki Adım",
-   "tarih": "2026-12-03T06:55:42+00:00",
-   "ozet": "Amazon, 1,1 trilyon parametreli yeni yapay zekâ modeli Ergo'yu ücretsiz ve açık ağırlıklı olarak yayımladı. Aynı hafta OpenAI ve Anthropic, aynı gün \"yavaşlayalım\" dedi: Anthropic…"
   }
  ]
 }
