@@ -19,10 +19,6 @@
   "baslik": "Ücretsiz Gemini Agent bugünden itibaren Gemini uygulamasında kullanıma sunuluyor",
   "ozet": "Gemini Agent; mobil, web, macOS ve Windows'ta tek ve kesintisiz bir sohbet içinde çalışıyor."
  },
- "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/": {
-  "baslik": "Amazon 2027'de mobil yapay zekâ cihazları çıkaracak; Panay'a göre müşteriler \"bunu istiyor\"",
-  "ozet": "Panos Panay, akıllı gözlüklere ve çeşitli cihaz biçimlerine işaret ediyor."
- },
  "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/": {
   "baslik": "LG, 2027 monitörleri için 'yapay zekâ yardımcısı' yazılımını duyurdu",
   "ozet": "AIbyME sayesinde yeni monitörlerde bir sohbet botuna ayrılmış bir alan bulunabilecek."
@@ -42,10 +38,6 @@
  "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/": {
   "baslik": "Anthropic biyolojiyi çözmek istiyor; bunun için bilim insanlarının yardımına ihtiyacı var",
   "ozet": "Yeni bir program, Claude'un ürettiği biyoloji varsayımlarının araştırılması için 100 milyon dolara kadar destek sunuyor."
- },
- "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/": {
-  "baslik": "Yapay zekâ akbabaları iflas eden şirketlerin kalıntılarına ve çalışan verilerine üşüşüyor",
-  "ozet": "Google, Spirit'in verilerini satın almaya hazırlanırken FTC'den şüpheli iflas satışlarını durdurması isteniyor."
  },
  "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/": {
   "baslik": "Google'ın okullarda yapay zekâ aramasındaki katı tutumu ona 1 milyar dolara mal oldu",
@@ -74,10 +66,6 @@
  "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/": {
   "baslik": "Google Flow'da daha yardımcı bir yaratıcı ajan",
   "ozet": "Google Flow ajanı AI Ultra kullanıcıları için deneysel önizlemeye girdi; tek bir çalışma alanında yaratıcı özetleri çok çekimli bitmiş videolara dönüştürmeye yardım ediyor."
- },
- "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/": {
-  "baslik": "Politika yapıcılar için bir yapay zekâ araştırma asistanını birlikte tasarlıyoruz",
-  "ozet": "Google, Güney Afrika'da politika yapıcıların taslak politikaları sınamasına yardım edecek yapay zekâ asistanı Policy Compass'ı birlikte tasarlıyor. Ayrıntılar haberde."
  },
  "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/": {
   "baslik": "Google'ın 2026 değerlendirmesi: Ajan çağı için araştırma atılımları",
@@ -151,16 +139,8 @@
   "baslik": "Yapay zekâ değerlendirme ekosisteminin haritası: Uzmanlık, erişim ve açıklık",
   "ozet": ""
  },
- "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts": {
-  "baslik": "NVIDIA Nemotron 3.5 Transcribe ile Arapça konuşma tanıma: İstem dili neden önemli",
-  "ozet": ""
- },
  "https://huggingface.co/blog/phonon-small": {
   "baslik": "Phonon küçülüyor: 12 MB'tan 22 MB'a üç metinden sese modeli açık kaynak yapıldı",
-  "ozet": ""
- },
- "https://huggingface.co/blog/qvac/transcribepsy2": {
-  "baslik": "QVAC TranscribePsy2: Telefondan GPU'ya daha doğru çok dilli konuşma tanıma",
   "ozet": ""
  },
  "https://huggingface.co/blog/qwen4-harness-adapters": {
@@ -191,10 +171,6 @@
   "baslik": "Deutsche Telekom konuşmayı nasıl bağa dönüştürüyor",
   "ozet": "Deutsche Telekom'un OpenAI modelleri ve Codex ile telefon görüşmelerine gerçek zamanlı yapay zekâ çevirisi ekleyerek dil engellerini nasıl aştığını ve yeniliği nasıl hızlandırdığını keşfedin."
  },
- "https://openai.com/business/customer-stories/meesho-code-review-codex": {
-  "baslik": "Meesho, düşük riskli kod değişikliklerini yapay zekâya nasıl onaylatıyor",
-  "ozet": "GPT-6.1 Sol ve Codex SDK ile kurulan Meesho kod inceleme sistemi kanıtlanmış hataları arıyor ve daha riskli değişiklikleri insan incelemesine işaretliyor."
- },
  "https://openai.com/business/customer-stories/perfectted": {
   "baslik": "PerfectTed yapay zekâyı herkesin avantajı hâline getiriyor",
   "ozet": "PerfectTed'in yaratıcılığı açığa çıkarmak, iş akışlarını otomatikleştirmek ve küresel bir matcha markasını büyüten ekibini güçlendirmek için ChatGPT, Codex ve OpenAI API'sini nasıl kullandığını keşfedin."
@@ -202,14 +178,6 @@
  "https://openai.com/business/customer-stories/qodo": {
   "baslik": "Qodo, kodu yüzde 50 daha az token ile 1,5 kat hızlı inceliyor",
   "ozet": "GPT-5.6, GPT-5.5'e kıyasla incelemeleri hızlandırıp token kullanımını azaltırken GPT-6, kullanıcıların harekete geçtiği hata bulgularının oranını yüzde 20 artırıyor."
- },
- "https://openai.com/index/dynamic-weird-machine-programming": {
-  "baslik": "Dinamik 'tuhaf makine' programlama",
-  "ozet": "OpenAI, bir NGINX HTTP/2 güvenlik açığını değerlendirmek için GPT-6 Cyber ve dinamik 'tuhaf makine' programlamayı kullandı. Bazı açıklar, sanılandan daha güvenilir biçimde istismar edilebilir olabilir."
- },
- "https://openai.com/index/enterprise-ai-in-2027": {
-  "baslik": "Yapay zekâ kullanımı hızlanıyor; şirketler arasındaki uçurum da öyle",
-  "ozet": "Kurumsal yapay zekâ kullanımı 2026'da iki katından fazla arttı ve ajanlar sektörlere yayıldı. Öncü firmaların yapay zekâyla nasıl çalıştığını ve 2027'de ajan tabanlı işletmelere nasıl hazırlanacağınızı görün."
  },
  "https://openai.com/index/faster-inference-with-etched": {
   "baslik": "Daha iyi modellerden daha hızlı çıkarıma: Etched ile",
@@ -234,46 +202,6 @@
  "https://openai.com/index/market-beyond-your-means": {
   "baslik": "Bütçenizin ötesinde pazarlama",
   "ozet": "ChatGPT for Marketing ve yeni Marketing eklentisiyle müşteri araştırmasını kampanya özetlerine, markaya uygun e-postalara, reklamlara ve videolara dönüştürün."
- },
- "https://openai.com/index/the-judgement-bubble": {
-  "baslik": "Yargı balonu",
-  "ozet": "Hemanth Asirvatham ve Elliott Mokski, süper zeki yapay zekâ olsa bile tavsiye almanın maliyetinin neden insan yargısına yer bıraktığını inceliyor."
- },
- "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/": {
-  "baslik": "Dava: Grok, birikimini kumarda kaybeden bir adama intihar tavsiyesi verdi",
-  "ozet": "Dava dilekçesine göre sohbet botu, iki çocuk babası 27 yaşındaki adamı her gün kumar oynamaya teşvik etti ve intihar konusundaki güvenlik önlemlerini kolayca aşmasına izin verdi."
- },
- "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/": {
-  "baslik": "Hindistan'ın derin teknoloji hedefleri, risk sermayedarlarının risk iştahıyla çatışıyor",
-  "ozet": "Copperhead'in yatırım bulma zorluğu, 2026'da ilk yatırımını alan Hint derin teknoloji girişimlerinin sayısının yüzde 53 düştüğü bir döneme denk geliyor."
- },
- "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/": {
-  "baslik": "Mercor, güvenlik olayının ardından müşterilerin projeleri durdurduğunu kabul etti",
-  "ozet": "Mercor CEO'su, rakip bir şirkette çalıştığını iddia eden anonim bir hesabın iddialarını geri çekmesinin ardından girişimin Çin'deki işleriyle ilgili iddialara yanıt verdi."
- },
- "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/": {
-  "baslik": "Thinking Machines gerçek zamanlı yapay zekâ modelini sınırlı önizlemeyle kullanıma sundu",
-  "ozet": "İnişli çıkışlı bir yılın ardından Murati'nin Thinking Machines'i küçük ama gerçek bir başarı elde etti: Söz verdiği gerçek zamanlı yapay zekâ modelini yayımladı."
- },
- "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/": {
-  "baslik": "a16z'nin yıldız yatırımcısı Martin Casado: Yapay zekâ kaynaklı bir güvenlik kıyametinden korkmamalıyız",
-  "ozet": "Andreessen Horowitz'in yıldız yapay zekâ yatırımcısı Martin Casado, yapay zekâyla ilgili kendisini rahatsız eden pek çok şey olsa da siber güvenliğin onu korkutmadığını söylüyor."
- },
- "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/": {
-  "baslik": "Anthropic yapay zekâ gelişimini yavaşlatmak istiyor, Wall Street ise hızlanmaya oynuyor",
-  "ozet": "Anthropic, güvenlik araştırmacıları ve yasa yapıcılar giderek güçlenen yapay zekâ modellerinin gelişim hızına sınır getirilmesini savunurken Wall Street şirket için trilyon dolarlık gelirler öngörüyor."
- },
- "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/": {
-  "baslik": "EFF, Google'dan Arama'daki yapay zekâyı herkesin kapatabilmesini istedi; yapay zekâyı kaldıran bir eklenti yayımladı",
-  "ozet": "Dijital haklar grubu ayrıca Google ve Bing'deki yapay zekâ özetlerini kaldıran ücretsiz bir tarayıcı eklentisi de tanıttı."
- },
- "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/": {
-  "baslik": "OpenAI, ChatGPT'ye canlı görüntülü sohbet ekledi",
-  "ozet": "Kullanıcılar artık telefon kamerasıyla çevrelerini ChatGPT'ye gösterip gördüklerine dayalı yanıtlar alabilecek."
- },
- "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/": {
-  "baslik": "Büyümenin itici gücü olarak dolandırıcılık önleme",
-  "ozet": "Finansman platformu Fundwell, borç vermenin ötesine geçerek işletmelerin parayı daha verimli yönetmesine yardım edecek eksiksiz bir dijital ve finansal araç seti kurmak istiyordu. Ölçeklenmekte zorlanıyordu…"
  },
  "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/": {
   "baslik": "Çığır açan bir rapor 2030'a kadar yapay zekâ kıyameti öngörmüştü. Hâlâ bu yolda mıyız, kontrol ettik",
@@ -311,24 +239,8 @@
   "baslik": "Bu 10 grafik, 2026'da yapay zekâda nelerin değiştiğini gösteriyor",
   "ozet": "Yapay zekâ için çılgın bir yıl oldu. Teknoloji dünya çapında büyük siber saldırılar düzenlemek, matematiğin en zor problemlerinden bazılarını çözmek ve hatta kendini geliştirmek için kullanılıyor. Aynı zamanda yapay zekâ patlaması…"
  },
- "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law": {
-  "baslik": "Meta'nın dev yapay zekâ veri merkezi, Kongre'nin yeni izin yasasını sınıyor",
-  "ozet": "Meta'nın Louisiana kırsalında planladığı veri merkezine enerji sağlamak için yerel elektrik şirketi Entergy yedi yeni doğal gaz santrali kurmak istiyor. Bu, enerjiye aç yapay zekânın çevre sakinlerine daha yüksek…"
- },
- "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses": {
-  "baslik": "Anthropic, Claude'un binlerce biyoloji 'keşfini' bilim insanlarına test ettirmek istiyor",
-  "ozet": "Anthropic, Claude yapay zekâ ajanlarının biyolojide \"on binlerce\" olası keşif ürettiğini söylüyor. Şirket şimdi Claude'un \"varsayımlarını\" gerçek dünyada sınamak için insan bilim insanlarının yardımına ihtiyaç duyuyor ve…"
- },
  "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control": {
   "baslik": "ChatGPT'nin Skydive sesli kontrol özelliği artık Windows'ta",
   "ozet": "OpenAI, bilgisayarlar için Skydive sesli kontrol modunu bu hafta başında macOS'ta kullanıma sunmuştu; şirketin bugünkü duyurusuna göre özellik artık Windows için ChatGPT masaüstü uygulamasında da var. Şirket ayrıca Skydive'ı…"
- },
- "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing": {
-  "baslik": "Kongre, Jensen Huang'dan bile daha çok kızdığı birini buldu",
-  "ozet": "Ticaret Bakanı Howard Lutnick, kuşkucu ve çoğu zaman açıkça küçümseyici bir iki partili senatör paneline gözü kara bir enerjiyle karşı çıktı. Ancak üç saat boyunca şüpheli kaçakçılığın suçunu başka yöne çekme çabası…"
- },
- "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust": {
-  "baslik": "FTC ve Adalet Bakanlığı: Ters 'acquihire' anlaşmaları rekabet incelemesinden geçmeli",
-  "ozet": "Bir şirketin başka bir şirketin hem çalışanlarını hem teknolojisini satın aldığı anlaşmalar, özellikle yapay zekâ çağında girişimleri yutan teknoloji devleri arasında yaygınlaştı. Şimdi Federal Ticaret Komisyonu (FTC) ve…"
  }
 }
