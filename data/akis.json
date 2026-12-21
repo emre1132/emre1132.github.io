@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-20T19:21:25+00:00",
+ "guncellendi": "2026-12-21T00:24:51+00:00",
  "haberler": [
   {
    "baslik": "Siri ajanları iPhone'un kendisinde çalışabilir",
@@ -18,15 +18,6 @@
    "tarih": "2026-12-20T17:40:23+00:00",
    "ozet": "Kurumlara özel yapay zeka ajanları geliştiren Lokomotif AI, Slack içinde çalışan kendi ajan platformu Makinist'i kullanıma sundu. Platform dışarı giden her işten önce kullanıcıdan onay istiyor.",
    "gorsel": "https://ares.shiftdelete.net/static/img/content/26-12/20/lokomotif-ai-makinist-kapak-2012.jpg"
-  },
-  {
-   "baslik": "AMD 300 GB’lık DeepSeek modelini 192 GB bellekli bilgisayarda çalıştırdı",
-   "link": "https://www.teknoblog.com/amd-deepseek-v4-1-flash-ryzen-ssd/",
-   "kaynak": "Teknoblog",
-   "dil": "tr",
-   "tarih": "2026-12-20T17:28:00+00:00",
-   "ozet": "Bir yapay zekâ modelinin bilgisayara indirilen dosyalarının toplam büyüklüğü 300 GB’ı aşıyorsa, bu modeli 192 GB RAM’e sahip bir bilgisayarda çalıştırmak mümkün mü? AMD’nin DeepSeek V4.1 Flash ile gerçekleştirdiği…",
-   "gorsel": ""
   },
   {
    "baslik": "Apple, Siri için yeni nesil yapay zeka ajanları geliştiriyor",
@@ -696,28 +687,6 @@
    "ozet": "Lutnick'in, Nvidia'dan Jensen Huang'ın ulusal güvenliği hiçbir şekilde riske attığını bilmediğini söylemesinin ardından bir senatör \"Bunun ne kadar çılgınca olduğunun farkında mısınız?\" dedi.",
    "gorsel": "",
    "orijinal": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-   "ceviri": true
-  },
-  {
-   "baslik": "Lutnick: Çin'e kaçırılan çip ve GPU'ların uzaktan 'kullanılamaz' hâle getirilmesini zorunlu kılacağım",
-   "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-   "kaynak": "TechCrunch",
-   "dil": "en",
-   "tarih": "2026-12-17T19:55:41+00:00",
-   "ozet": "Lutnick, çip üreticilerinden ihracatı kısıtlı çiplere, yasaklı bir yere ulaşırlarsa çipleri kullanılamaz hâle getirecek bir yazılım eklemelerini istemek istiyor.",
-   "gorsel": "",
-   "orijinal": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-   "ceviri": true
-  },
-  {
-   "baslik": "Küçük borular büyük bir iş olabilir — Autofac bunu otomatikleştirebilirse",
-   "link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
-   "kaynak": "TechCrunch",
-   "dil": "en",
-   "tarih": "2026-12-17T19:30:32+00:00",
-   "ozet": "Risk sermayesinin endüstriyel donanıma yönelişi genellikle yukarıdan aşağıya ilerler: Roketler ve nükleer reaktörler gibi göz önündeki ürünler hayal gücünü yakalar, girişimciler ise ayrıntılara indikçe…",
-   "gorsel": "",
-   "orijinal": "Small pipes could be a big business — if Autofac can automate it",
    "ceviri": true
   },
   {
