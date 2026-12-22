@@ -1,6 +1,15 @@
 {
- "guncellendi": "2026-12-21T21:05:35+00:00",
+ "guncellendi": "2026-12-22T02:41:34+00:00",
  "haberler": [
+  {
+   "baslik": "Lenovo’dan yapay zekâ bilgisayarlarına ilginç yaklaşım",
+   "link": "https://www.donanimhaber.com/8-yillik-islemcide-yapay-zek-calisir-mi--214494",
+   "kaynak": "DonanımHaber",
+   "dil": "tr",
+   "tarih": "2026-12-21T20:55:00+00:00",
+   "ozet": "Lenovo Baiying AI Host D50 bilgisayar kasası adında AI etiketi olmasına rağmen sadece ofis otomasyonlarını kaldırabilecek seviyede bir donanım sunuyor.",
+   "gorsel": "https://www.donanimhaber.com/images/images/haber/214494/1200x6758-yillik-islemcide-yapay-zek-calisir-mi.jpg"
+  },
   {
    "baslik": "Claude Opus 5.6 çıktı, Sonnet 5.6 ücretsiz plana açıldı",
    "link": "https://www.teknoblog.com/claude-opus-5-6-tanitildi-kodlama-ve-3b-tasarim-detaylari/",
@@ -407,26 +416,6 @@
    "gorsel": "https://www.donanimhaber.com/images/images/haber/214445/1200x675apple-siri-icin-yeni-nesil-yapay-zeka-ajanlari-gelistiriyor.jpg"
   },
   {
-   "baslik": "Microsoft, kuantum sonrası şifrelemeye geçişini hızlandırıyor",
-   "link": "https://www.donanimhaber.com/microsoft-kuantum-sonrasi-sifrelemeye-gecisini-hizlandiriyor--214444",
-   "kaynak": "DonanımHaber",
-   "dil": "tr",
-   "tarih": "2026-12-20T16:00:00+00:00",
-   "ozet": "Microsoft, NSA'nın yapay zeka kaynaklı kriptografi uyarısının ardından kuantum sonrası şifrelemeye geçiş takvimini 2027'ye çekerek kritik ürün ve hizmetlerinin güvenliğini artırmayı hedefliyor.",
-   "gorsel": "https://www.donanimhaber.com/images/images/haber/214444/1200x675microsoft-kuantum-sonrasi-sifrelemeye-gecisini-hizlandiriyor.jpg"
-  },
-  {
-   "baslik": "ChatGPT'nin Skydive sesli kontrol özelliği artık Windows'ta",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-   "kaynak": "The Verge",
-   "dil": "en",
-   "tarih": "2026-12-18T23:04:08+00:00",
-   "ozet": "OpenAI, bilgisayarlar için Skydive sesli kontrol modunu bu hafta başında macOS'ta kullanıma sunmuştu; şirketin bugünkü duyurusuna göre özellik artık Windows için ChatGPT masaüstü uygulamasında da var. Şirket ayrıca Skydive'ı…",
-   "gorsel": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04475_processed.jpg?quality=90&strip=all&crop=0,0,100,100",
-   "orijinal": "ChatGPT’s Skydive voice control is now on Windows",
-   "ceviri": true
-  },
-  {
    "baslik": "Bir anne Google'a dava açtı: Gemini, ergen kızını evden kaçmaya teşvik etti",
    "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
    "kaynak": "Ars Technica",
@@ -580,14 +569,14 @@
    "ceviri": true
   },
   {
-   "baslik": "Bütçenizin ötesinde pazarlama",
-   "link": "https://openai.com/index/market-beyond-your-means",
+   "baslik": "Qodo, kodu yüzde 50 daha az token ile 1,5 kat hızlı inceliyor",
+   "link": "https://openai.com/business/customer-stories/qodo",
    "kaynak": "OpenAI",
    "dil": "en",
    "tarih": "2026-12-18T00:00:00+00:00",
-   "ozet": "ChatGPT for Marketing ve yeni Marketing eklentisiyle müşteri araştırmasını kampanya özetlerine, markaya uygun e-postalara, reklamlara ve videolara dönüştürün.",
+   "ozet": "GPT-5.6, GPT-5.5'e kıyasla incelemeleri hızlandırıp token kullanımını azaltırken GPT-6, kullanıcıların harekete geçtiği hata bulgularının oranını yüzde 20 artırıyor.",
    "gorsel": "",
-   "orijinal": "Market beyond your means",
+   "orijinal": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
    "ceviri": true
   },
   {
@@ -602,14 +591,14 @@
    "ceviri": true
   },
   {
-   "baslik": "Qodo, kodu yüzde 50 daha az token ile 1,5 kat hızlı inceliyor",
-   "link": "https://openai.com/business/customer-stories/qodo",
+   "baslik": "Bütçenizin ötesinde pazarlama",
+   "link": "https://openai.com/index/market-beyond-your-means",
    "kaynak": "OpenAI",
    "dil": "en",
    "tarih": "2026-12-18T00:00:00+00:00",
-   "ozet": "GPT-5.6, GPT-5.5'e kıyasla incelemeleri hızlandırıp token kullanımını azaltırken GPT-6, kullanıcıların harekete geçtiği hata bulgularının oranını yüzde 20 artırıyor.",
+   "ozet": "ChatGPT for Marketing ve yeni Marketing eklentisiyle müşteri araştırmasını kampanya özetlerine, markaya uygun e-postalara, reklamlara ve videolara dönüştürün.",
    "gorsel": "",
-   "orijinal": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+   "orijinal": "Market beyond your means",
    "ceviri": true
   },
   {
@@ -866,17 +855,6 @@
    "ceviri": true
   },
   {
-   "baslik": "Brex, güvenlik incelemelerini hızlandırmak için Daybreak'i nasıl test ediyor",
-   "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-   "kaynak": "OpenAI",
-   "dil": "en",
-   "tarih": "2026-12-16T00:00:00+00:00",
-   "ozet": "Brex, uygulama güvenliğinde Daybreak'i test ediyor. Şirketin güven biriminin başındaki isim, mühendislerin ilk incelemelerde uyarıları önceliklendirme konusunda öğrendiklerini paylaşıyor.",
-   "gorsel": "",
-   "orijinal": "How Brex is testing Daybreak to speed up security reviews",
-   "ceviri": true
-  },
-  {
    "baslik": "tokenizers v1.0.0: Daha hızlı. Doğru. Her yerde.",
    "link": "https://huggingface.co/blog/tokenizers-v1-release",
    "kaynak": "Hugging Face",
@@ -896,17 +874,6 @@
    "ozet": "Wikimedia Vakfı artık kendi 2.500 sunucusunu işletmek için daha fazla ödemek zorunda.",
    "gorsel": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Wikimedia-Foundation-server-1024x648.jpeg",
    "orijinal": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
-   "ceviri": true
-  },
-  {
-   "baslik": "Google, daha fazla \"yaratıcı kontrol\" sunan müzik yapay zekâsı Lyria 4'ü duyurdu",
-   "link": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
-   "kaynak": "Ars Technica",
-   "dil": "en",
-   "tarih": "2026-12-15T18:00:31+00:00",
-   "ozet": "DeepMind ekibi, Lyria 4'ün yaratıcı ifadenizin bir parçası olabileceğine inanıyor.",
-   "gorsel": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lyria-4-Flow-Music-copy-1152x648.jpg",
-   "orijinal": "Google announces Lyria 4 music AI with more \"creative control\"",
    "ceviri": true
   },
   {
@@ -1017,17 +984,6 @@
    "ozet": "Bu yazı ilk olarak haftalık yapay zekâ bültenimiz The Algorithm'de yayımlandı. Ekim ayında Brian Michel ile hoş ama bir o kadar da tedirgin edici bir telefon görüşmesi yaptım…",
    "gorsel": "",
    "orijinal": "We might be easier to clone than we think",
-   "ceviri": true
-  },
-  {
-   "baslik": "Ücretsiz Gemini Agent bugünden itibaren Gemini uygulamasında kullanıma sunuluyor",
-   "link": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
-   "kaynak": "Ars Technica",
-   "dil": "en",
-   "tarih": "2026-12-14T17:00:04+00:00",
-   "ozet": "Gemini Agent; mobil, web, macOS ve Windows'ta tek ve kesintisiz bir sohbet içinde çalışıyor.",
-   "gorsel": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-1-1152x648.jpg",
-   "orijinal": "The free Gemini Agent begins rolling out in Gemini app today",
    "ceviri": true
   },
   {

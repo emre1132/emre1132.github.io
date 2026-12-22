@@ -15,10 +15,6 @@
   "baslik": "Rusya, yabancıları Ukrayna'da savaşmaya ikna etmek için Silikon Vadisi'nin yapay zekâ araçlarını kullandı",
   "ozet": "ABD'li teknoloji şirketleri, Rus asker toplayıcılarının kendi yapay zekâ ve sosyal medya araçlarını kullandığını tespit etti."
  },
- "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/": {
-  "baslik": "Ücretsiz Gemini Agent bugünden itibaren Gemini uygulamasında kullanıma sunuluyor",
-  "ozet": "Gemini Agent; mobil, web, macOS ve Windows'ta tek ve kesintisiz bir sohbet içinde çalışıyor."
- },
  "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/": {
   "baslik": "LG, 2027 monitörleri için 'yapay zekâ yardımcısı' yazılımını duyurdu",
   "ozet": "AIbyME sayesinde yeni monitörlerde bir sohbet botuna ayrılmış bir alan bulunabilecek."
@@ -30,10 +26,6 @@
  "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/": {
   "baslik": "Wikipedia'nın yapay zekâ derdi: Donanım talebi maliyetleri üçe katladı, veri kazıma sunucuları zorluyor",
   "ozet": "Wikimedia Vakfı artık kendi 2.500 sunucusunu işletmek için daha fazla ödemek zorunda."
- },
- "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/": {
-  "baslik": "Google, daha fazla \"yaratıcı kontrol\" sunan müzik yapay zekâsı Lyria 4'ü duyurdu",
-  "ozet": "DeepMind ekibi, Lyria 4'ün yaratıcı ifadenizin bir parçası olabileceğine inanıyor."
  },
  "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/": {
   "baslik": "Anthropic biyolojiyi çözmek istiyor; bunun için bilim insanlarının yardımına ihtiyacı var",
@@ -163,10 +155,6 @@
   "baslik": "Küçük bir varlık yönetimi firması ChatGPT, Codex ve 'dots'u nasıl kullanıyor",
   "ozet": "Abundance Wealth Counselors, yapay zekâyı evrak işlerini otomatikleştirmek, kendine özel araçlar geliştirmek ve sorunları büyümeden yakalamak için kullanıyor."
  },
- "https://openai.com/business/customer-stories/brex-daybreak-security-reviews": {
-  "baslik": "Brex, güvenlik incelemelerini hızlandırmak için Daybreak'i nasıl test ediyor",
-  "ozet": "Brex, uygulama güvenliğinde Daybreak'i test ediyor. Şirketin güven biriminin başındaki isim, mühendislerin ilk incelemelerde uyarıları önceliklendirme konusunda öğrendiklerini paylaşıyor."
- },
  "https://openai.com/business/customer-stories/deutsche-telekom-iaw": {
   "baslik": "Deutsche Telekom konuşmayı nasıl bağa dönüştürüyor",
   "ozet": "Deutsche Telekom'un OpenAI modelleri ve Codex ile telefon görüşmelerine gerçek zamanlı yapay zekâ çevirisi ekleyerek dil engellerini nasıl aştığını ve yeniliği nasıl hızlandırdığını keşfedin."
@@ -238,9 +226,5 @@
  "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/": {
   "baslik": "Bu 10 grafik, 2026'da yapay zekâda nelerin değiştiğini gösteriyor",
   "ozet": "Yapay zekâ için çılgın bir yıl oldu. Teknoloji dünya çapında büyük siber saldırılar düzenlemek, matematiğin en zor problemlerinden bazılarını çözmek ve hatta kendini geliştirmek için kullanılıyor. Aynı zamanda yapay zekâ patlaması…"
- },
- "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control": {
-  "baslik": "ChatGPT'nin Skydive sesli kontrol özelliği artık Windows'ta",
-  "ozet": "OpenAI, bilgisayarlar için Skydive sesli kontrol modunu bu hafta başında macOS'ta kullanıma sunmuştu; şirketin bugünkü duyurusuna göre özellik artık Windows için ChatGPT masaüstü uygulamasında da var. Şirket ayrıca Skydive'ı…"
  }
 }
