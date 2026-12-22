@@ -23,10 +23,6 @@
   "baslik": "OpenAI'ın akıllı hoparlörünü ertelediği, ürünün kurumsal kullanımını değerlendirdiği bildiriliyor",
   "ozet": "OpenAI, cihazı bu yıl tanıtma planından vazgeçti."
  },
- "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/": {
-  "baslik": "Wikipedia'nın yapay zekâ derdi: Donanım talebi maliyetleri üçe katladı, veri kazıma sunucuları zorluyor",
-  "ozet": "Wikimedia Vakfı artık kendi 2.500 sunucusunu işletmek için daha fazla ödemek zorunda."
- },
  "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/": {
   "baslik": "Anthropic biyolojiyi çözmek istiyor; bunun için bilim insanlarının yardımına ihtiyacı var",
   "ozet": "Yeni bir program, Claude'un ürettiği biyoloji varsayımlarının araştırılması için 100 milyon dolara kadar destek sunuyor."
@@ -154,14 +150,6 @@
  "https://openai.com/business/customer-stories/abundance-wealth-counselors": {
   "baslik": "Küçük bir varlık yönetimi firması ChatGPT, Codex ve 'dots'u nasıl kullanıyor",
   "ozet": "Abundance Wealth Counselors, yapay zekâyı evrak işlerini otomatikleştirmek, kendine özel araçlar geliştirmek ve sorunları büyümeden yakalamak için kullanıyor."
- },
- "https://openai.com/business/customer-stories/deutsche-telekom-iaw": {
-  "baslik": "Deutsche Telekom konuşmayı nasıl bağa dönüştürüyor",
-  "ozet": "Deutsche Telekom'un OpenAI modelleri ve Codex ile telefon görüşmelerine gerçek zamanlı yapay zekâ çevirisi ekleyerek dil engellerini nasıl aştığını ve yeniliği nasıl hızlandırdığını keşfedin."
- },
- "https://openai.com/business/customer-stories/perfectted": {
-  "baslik": "PerfectTed yapay zekâyı herkesin avantajı hâline getiriyor",
-  "ozet": "PerfectTed'in yaratıcılığı açığa çıkarmak, iş akışlarını otomatikleştirmek ve küresel bir matcha markasını büyüten ekibini güçlendirmek için ChatGPT, Codex ve OpenAI API'sini nasıl kullandığını keşfedin."
  },
  "https://openai.com/business/customer-stories/qodo": {
   "baslik": "Qodo, kodu yüzde 50 daha az token ile 1,5 kat hızlı inceliyor",
