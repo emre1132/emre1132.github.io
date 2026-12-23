@@ -1,6 +1,24 @@
 {
- "guncellendi": "2026-12-22T19:21:59+00:00",
+ "guncellendi": "2026-12-23T01:25:37+00:00",
  "haberler": [
+  {
+   "baslik": "Samsung, Exynos Modem 2700'ü tanıttı: Galaxy S27 serisine uydudan 5G geliyor",
+   "link": "https://www.donanimhaber.com/samsung-exynos-modem-2700-u-tanitti-uydudan-5g-destegi-sunuyor--214536",
+   "kaynak": "DonanımHaber",
+   "dil": "tr",
+   "tarih": "2026-12-22T21:20:00+00:00",
+   "ozet": "Samsung, Exynos Modem 2700'ü resmen tanıttı. Uydu üzerinden 5G bağlantısı ve yapay zeka destekli NPU ile gelen yeni modem, Galaxy S27 serisinin bazı modellerinde kullanılacak.",
+   "gorsel": "https://www.donanimhaber.com/images/images/haber/214536/1200x675samsung-exynos-modem-2700-u-tanitti-uydudan-5g-destegi-sunuyor.jpg"
+  },
+  {
+   "baslik": "Güneş enerjisi santrallerini artık robotlar kuruyor",
+   "link": "https://www.donanimhaber.com/gunes-enerjisi-santrallerini-artik-robotlar-kuruyor--214534",
+   "kaynak": "DonanımHaber",
+   "dil": "tr",
+   "tarih": "2026-12-22T20:59:00+00:00",
+   "ozet": "ABD'de güneş enerjisi kurulumlarındaki iş gücü açığı, şirketleri robotlara yöneltiyor. Yapay zeka destekli robotlar, günde 600'den fazla güneş panelinin yerleştirilmesini sağlıyor.",
+   "gorsel": "https://www.donanimhaber.com/images/images/haber/214534/1200x675gunes-enerjisi-santrallerini-artik-robotlar-kuruyor.jpg"
+  },
   {
    "baslik": "FSR 4 kare üretimi modu RX 6000 ve 7000'e geldi",
    "link": "https://shiftdelete.net/fsr-4-kare-uretimi-rx-6000-rx-7000-noexcuse-fg",
@@ -173,15 +191,6 @@
    "gorsel": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-22_10-09-54_4lpsA-660x371.jpg"
   },
   {
-   "baslik": "Microsoft CEO’su Satya Nadella’dan yapay zeka şirketlerine siber güvenlik eleştirisi",
-   "link": "https://www.log.com.tr/microsoft-ceosu-satya-nadelladan-yapay-zeka-sirketlerine-siber-guvenlik-elestirisi/",
-   "kaynak": "LOG",
-   "dil": "tr",
-   "tarih": "2026-12-22T07:01:59+00:00",
-   "ozet": "Microsoft CEO’su Satya Nadella, pazar günü kişisel blog sayfasında yayımladığı “The asymmetry of fire and new physics of cyber” başlıklı yazıda, yapay zeka şirketlerini yalnızca kriz yaratmakla değil, aynı zamanda bu…",
-   "gorsel": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-22_09-59-53_R6tjO-660x371.jpg"
-  },
-  {
    "baslik": "Claude Opus 5.6 ve Sonnet 5.6 Modelleri Tanıtıldı",
    "link": "https://www.webtekno.com/claude-opus-5-6-ve-sonnet-5-6-tanitildi-h230974.html",
    "kaynak": "Webtekno",
@@ -245,24 +254,6 @@
    "gorsel": "https://ares.shiftdelete.net/static/img/content/26-12/21/claude-opus-5-6-manset-ender-2112.jpg"
   },
   {
-   "baslik": "AI Günlükleri: Yapay zekâ dünyasında bu hafta (21 Aralık 2026)",
-   "link": "https://www.donanimhaber.com/yapay-zeka-dunyasinda-bu-hafta-21-aralik-2026--214485",
-   "kaynak": "DonanımHaber",
-   "dil": "tr",
-   "tarih": "2026-12-21T18:44:00+00:00",
-   "ozet": "Yapay zekâ dünyasında bu hafta neler yaşandı; yeni neler tanıtıldı? \"AI Günlükleri\" serimizde, hızla büyüyen bu alanda neler olup bittiğini haftalık olarak kayıt altına almaya devam ediyoruz.",
-   "gorsel": "https://www.donanimhaber.com/images/images/haber/214485/1200x675yapay-zeka-dunyasinda-bu-hafta-21-aralik-2026.jpg"
-  },
-  {
-   "baslik": "Google kabul etti: Arama’daki yapay zeka tıklamaları azalttı",
-   "link": "https://www.donanimhaber.com/google-kabul-etti-arama-daki-yapay-zeka-tiklamalari-azaltti--214486",
-   "kaynak": "DonanımHaber",
-   "dil": "tr",
-   "tarih": "2026-12-21T18:02:00+00:00",
-   "ozet": "Google, yapay zeka destekli aramaların kaynak sitelere giden tıklamaları azalttığını kabul etti. Şirketin bu açıklamayı içeren blog yazısı ise kısa süre sonra yayından kaldırıldı.",
-   "gorsel": "https://www.donanimhaber.com/images/images/haber/214486/1200x675google-kabul-etti-arama-daki-yapay-zeka-tiklamalari-azaltti.jpg"
-  },
-  {
    "baslik": "OpenAI, yeni yapay zeka modeli GPT-Ada'yı ve Voyager programını tanıttı",
    "link": "https://webrazzi.com/2026/12/21/openai-yeni-yapay-zeka-modeli-gpt-adayi-ve-voyager-programini-tanitti/",
    "kaynak": "Webrazzi",
@@ -279,15 +270,6 @@
    "tarih": "2026-12-21T17:42:15+00:00",
    "ozet": "Yapay zeka ajanlarının işini artık telefondan izleyip onaylayabilirsiniz. Ücretsiz uygulama Türkçe destek sunuyor ve Türkiye'den indirilebiliyor.",
    "gorsel": "https://ares.shiftdelete.net/static/img/content/26-12/21/google-antigravity-mobil-kapak-ender.jpg"
-  },
-  {
-   "baslik": "ABD, insansı robot yarışında Çin'i geride bırakabilir",
-   "link": "https://www.donanimhaber.com/abd-insansi-robot-yarisinda-cin-i-geride-birakabilir--214488",
-   "kaynak": "DonanımHaber",
-   "dil": "tr",
-   "tarih": "2026-12-21T17:41:00+00:00",
-   "ozet": "ABD, gelişmiş yapay zeka modelleri ve milyonlarca robot üretme hedefiyle insansı robot yarışında Çin'in liderliğini tehdit ediyor. Tesla ve Figure AI'ın yatırımları rekabeti kızıştırıyor.",
-   "gorsel": "https://www.donanimhaber.com/images/images/haber/214488/1200x675abd-insansi-robot-yarisinda-cin-i-geride-birakabilir.jpg"
   },
   {
    "baslik": "OpenAI, GPT-Ada'yı duyurdu",
@@ -522,6 +504,17 @@
    "ceviri": true
   },
   {
+   "baslik": "Daha iyi modellerden daha hızlı çıkarıma: Etched ile",
+   "link": "https://openai.com/index/faster-inference-with-etched",
+   "kaynak": "OpenAI",
+   "dil": "en",
+   "tarih": "2026-12-18T00:00:00+00:00",
+   "ozet": "OpenAI modelleri Etched çiplerinde çıkarımı hızlandırdı. 28 saatte bir Kimi-K3 çekirdeği yazıp optimize ederek tahmini performans tavanının yüzde 97'sine ulaştılar.",
+   "gorsel": "",
+   "orijinal": "From better models to faster inference with Etched",
+   "ceviri": true
+  },
+  {
    "baslik": "Bütçenizin ötesinde pazarlama",
    "link": "https://openai.com/index/market-beyond-your-means",
    "kaynak": "OpenAI",
@@ -552,17 +545,6 @@
    "ozet": "GPT-5.6, GPT-5.5'e kıyasla incelemeleri hızlandırıp token kullanımını azaltırken GPT-6, kullanıcıların harekete geçtiği hata bulgularının oranını yüzde 20 artırıyor.",
    "gorsel": "",
    "orijinal": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-   "ceviri": true
-  },
-  {
-   "baslik": "Daha iyi modellerden daha hızlı çıkarıma: Etched ile",
-   "link": "https://openai.com/index/faster-inference-with-etched",
-   "kaynak": "OpenAI",
-   "dil": "en",
-   "tarih": "2026-12-18T00:00:00+00:00",
-   "ozet": "OpenAI modelleri Etched çiplerinde çıkarımı hızlandırdı. 28 saatte bir Kimi-K3 çekirdeği yazıp optimize ederek tahmini performans tavanının yüzde 97'sine ulaştılar.",
-   "gorsel": "",
-   "orijinal": "From better models to faster inference with Etched",
    "ceviri": true
   },
   {
@@ -640,17 +622,6 @@
    "ozet": "Yeni Google Finance uygulaması artık iOS'ta. Portföylerinizi gerçek zamanlı verilerle izleyin ve anında yapay zekâ içgörüleri alın.",
    "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Finance_iOSApp_SocialShare_2784.max-600x600.format-webp_7tnTmM5.webp",
    "orijinal": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-   "ceviri": true
-  },
-  {
-   "baslik": "Küresel seçim sonrası raporu",
-   "link": "https://openai.com/index/global-post-election-report",
-   "kaynak": "OpenAI",
-   "dil": "en",
-   "tarih": "2026-12-17T17:00:00+00:00",
-   "ozet": "OpenAI, ChatGPT'nin 2026'da seçmenlerin güvenilir bilgiye ulaşmasına nasıl yardım ettiğini inceliyor. Rapor, yapay zekâ kötüye kullanımını önleme ve seçim sistemlerini koruma çalışmalarını ele alıyor.",
-   "gorsel": "",
-   "orijinal": "Global post-election report",
    "ceviri": true
   },
   {
@@ -1019,6 +990,13 @@
  ],
  "videolar": [
   {
+   "id": "urGA01okek8",
+   "baslik": "Claude Opus 5.6 Çıktı! Nasıl Kullanılır? 3D Modelleme Özelliği de Geldi! Yapay Zeka Eğitimi",
+   "kanal": "Osman Özdemir",
+   "tarih": "2026-12-22T22:23:05+00:00",
+   "ozet": "Claude Opus 5.6 çıktı! Bu videoda Claude Opus 5.6 nasıl kullanılır, neler yapıyor ve yeni 3D modelleme özelliği ne işe yarıyor, kod bilmeyenler için Türkçe ve sade anlatıyorum…"
+  },
+  {
    "id": "vvAIjKg-QKc",
    "baslik": "Sesle bilgisayar kontrol dönemi başlıyor! Yapay zeka gündemi #2",
    "kanal": "ShiftDelete.Net",
@@ -1234,13 +1212,6 @@
    "kanal": "Bilgisayar Kavramları",
    "tarih": "2026-12-15T04:39:25+00:00",
    "ozet": "Sivas'tan Ankara'ya, akademiden Amerika'ya, veri analistliğinden yazılım mühendisliğine… Bu bölümde Dallas'taki TURANT (Kuzey Teksas Türk Amerikan Derneği) Başkanı ve yazılım…"
-  },
-  {
-   "id": "lCUuFLWdm6M",
-   "baslik": "Nano Banana 3 ile Fotoğraf Düzenle Yapay Zeka Gemini Artık İyi #yapayzeka #osmanözdemir #gemini",
-   "kanal": "Osman Özdemir",
-   "tarih": "2026-12-14T15:39:52+00:00",
-   "ozet": "girişimcilik ya da yapay zeka ile oyun yapmak fotoğraf düzenlemek istiyorsan kanalımızı takip et. yapay zekayı doğru kullanmayı öğren. gemini limit sorunu yaşıyor musun? Claude'da…"
   },
   {
    "id": "kgzuykRTLJE",

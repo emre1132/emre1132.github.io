@@ -159,10 +159,6 @@
   "baslik": "Daha iyi modellerden daha hızlı çıkarıma: Etched ile",
   "ozet": "OpenAI modelleri Etched çiplerinde çıkarımı hızlandırdı. 28 saatte bir Kimi-K3 çekirdeği yazıp optimize ederek tahmini performans tavanının yüzde 97'sine ulaştılar."
  },
- "https://openai.com/index/global-post-election-report": {
-  "baslik": "Küresel seçim sonrası raporu",
-  "ozet": "OpenAI, ChatGPT'nin 2026'da seçmenlerin güvenilir bilgiye ulaşmasına nasıl yardım ettiğini inceliyor. Rapor, yapay zekâ kötüye kullanımını önleme ve seçim sistemlerini koruma çalışmalarını ele alıyor."
- },
  "https://openai.com/index/how-we-built-intelligent-ui": {
   "baslik": "ChatGPT'de Intelligent UI'ı nasıl geliştirdik",
   "ozet": "OpenAI'ın ChatGPT'deki Intelligent UI'ı yeni bir yanıt biçimi, sunucu tarafı derleyici, istemci çalışma ortamı ve platforma özgü görüntüleyicilerle nasıl kurduğunu öğrenin."
