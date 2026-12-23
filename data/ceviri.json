@@ -11,10 +11,6 @@
   "baslik": "Açık modeller bu yıl parladı: Bilmeniz gerekenler",
   "ozet": "Uzmanlar, açık modellerin neden açık kaynaklı yazılımlarla tam olarak aynı şekilde işlemediğini açıklıyor."
  },
- "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/": {
-  "baslik": "Rusya, yabancıları Ukrayna'da savaşmaya ikna etmek için Silikon Vadisi'nin yapay zekâ araçlarını kullandı",
-  "ozet": "ABD'li teknoloji şirketleri, Rus asker toplayıcılarının kendi yapay zekâ ve sosyal medya araçlarını kullandığını tespit etti."
- },
  "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/": {
   "baslik": "LG, 2027 monitörleri için 'yapay zekâ yardımcısı' yazılımını duyurdu",
   "ozet": "AIbyME sayesinde yeni monitörlerde bir sohbet botuna ayrılmış bir alan bulunabilecek."
@@ -26,14 +22,6 @@
  "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/": {
   "baslik": "Anthropic biyolojiyi çözmek istiyor; bunun için bilim insanlarının yardımına ihtiyacı var",
   "ozet": "Yeni bir program, Claude'un ürettiği biyoloji varsayımlarının araştırılması için 100 milyon dolara kadar destek sunuyor."
- },
- "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/": {
-  "baslik": "Google'ın okullarda yapay zekâ aramasındaki katı tutumu ona 1 milyar dolara mal oldu",
-  "ozet": "FTC, Google'ı okullardaki yapay zekâ aramasıyla ilgili ebeveyn taleplerine boyun eğmeye zorladı."
- },
- "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/": {
-  "baslik": "ChatGPT bir adama Airbnb'ye karşı mücadelesinde yardım etti, ama yapay zekâ kullanımı ona pahalıya patlayabilir",
-  "ozet": "Airbnb ile hukuk mücadelesi veren Kansaslı adam, yapay zekâ kullanımı nedeniyle yaptırımlarla karşı karşıya."
  },
  "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/": {
   "baslik": "Bir anne Google'a dava açtı: Gemini, ergen kızını evden kaçmaya teşvik etti",
@@ -151,10 +139,6 @@
   "baslik": "Küçük bir varlık yönetimi firması ChatGPT, Codex ve 'dots'u nasıl kullanıyor",
   "ozet": "Abundance Wealth Counselors, yapay zekâyı evrak işlerini otomatikleştirmek, kendine özel araçlar geliştirmek ve sorunları büyümeden yakalamak için kullanıyor."
  },
- "https://openai.com/business/customer-stories/qodo": {
-  "baslik": "Qodo, kodu yüzde 50 daha az token ile 1,5 kat hızlı inceliyor",
-  "ozet": "GPT-5.6, GPT-5.5'e kıyasla incelemeleri hızlandırıp token kullanımını azaltırken GPT-6, kullanıcıların harekete geçtiği hata bulgularının oranını yüzde 20 artırıyor."
- },
  "https://openai.com/index/faster-inference-with-etched": {
   "baslik": "Daha iyi modellerden daha hızlı çıkarıma: Etched ile",
   "ozet": "OpenAI modelleri Etched çiplerinde çıkarımı hızlandırdı. 28 saatte bir Kimi-K3 çekirdeği yazıp optimize ederek tahmini performans tavanının yüzde 97'sine ulaştılar."
@@ -174,14 +158,6 @@
  "https://openai.com/index/market-beyond-your-means": {
   "baslik": "Bütçenizin ötesinde pazarlama",
   "ozet": "ChatGPT for Marketing ve yeni Marketing eklentisiyle müşteri araştırmasını kampanya özetlerine, markaya uygun e-postalara, reklamlara ve videolara dönüştürün."
- },
- "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/": {
-  "baslik": "Neden 'loş' yazılım fabrikaları ileriye giden yol",
-  "ozet": "1980'lerde otomobillerin çoğu bugünkü kadar iyi üretilmiyordu. Parçalar çoğu zaman tam oturmuyor, araçlar montaj hattından hâlâ işçilik gerektirerek çıkıyordu. Üreticiler hacim için üretiyordu…"
- },
- "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/": {
-  "baslik": "Doktorlara kendi yapay zekâ klonlarını oluşturmaları için saatte 500 dolar ödeniyor",
-  "ozet": "İlaç şirketleri, reçete yazma alışkanlıklarını anlamak için pazar araştırması kapsamında her yıl doktorlara milyarlarca dolar ödüyor; ancak bir girişim dalgası, daha ucuz ve hızlı bir yaklaşımı deneyecekleri üzerine bahse giriyor…"
  },
  "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/": {
   "baslik": "Klonlanmamız düşündüğümüzden daha kolay olabilir",
