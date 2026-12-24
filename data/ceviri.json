@@ -135,14 +135,6 @@
   "baslik": "Sürüler, tekler, mesaj panoları ve Artifactory: Bir ajan sürüsünün konuşmasına izin vermek ne zaman işe yarar?",
   "ozet": ""
  },
- "https://openai.com/business/customer-stories/abundance-wealth-counselors": {
-  "baslik": "Küçük bir varlık yönetimi firması ChatGPT, Codex ve 'dots'u nasıl kullanıyor",
-  "ozet": "Abundance Wealth Counselors, yapay zekâyı evrak işlerini otomatikleştirmek, kendine özel araçlar geliştirmek ve sorunları büyümeden yakalamak için kullanıyor."
- },
- "https://openai.com/index/faster-inference-with-etched": {
-  "baslik": "Daha iyi modellerden daha hızlı çıkarıma: Etched ile",
-  "ozet": "OpenAI modelleri Etched çiplerinde çıkarımı hızlandırdı. 28 saatte bir Kimi-K3 çekirdeği yazıp optimize ederek tahmini performans tavanının yüzde 97'sine ulaştılar."
- },
  "https://openai.com/index/how-we-built-intelligent-ui": {
   "baslik": "ChatGPT'de Intelligent UI'ı nasıl geliştirdik",
   "ozet": "OpenAI'ın ChatGPT'deki Intelligent UI'ı yeni bir yanıt biçimi, sunucu tarafı derleyici, istemci çalışma ortamı ve platforma özgü görüntüleyicilerle nasıl kurduğunu öğrenin."
@@ -158,10 +150,6 @@
  "https://openai.com/index/market-beyond-your-means": {
   "baslik": "Bütçenizin ötesinde pazarlama",
   "ozet": "ChatGPT for Marketing ve yeni Marketing eklentisiyle müşteri araştırmasını kampanya özetlerine, markaya uygun e-postalara, reklamlara ve videolara dönüştürün."
- },
- "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/": {
-  "baslik": "Klonlanmamız düşündüğümüzden daha kolay olabilir",
-  "ozet": "Bu yazı ilk olarak haftalık yapay zekâ bültenimiz The Algorithm'de yayımlandı. Ekim ayında Brian Michel ile hoş ama bir o kadar da tedirgin edici bir telefon görüşmesi yaptım…"
  },
  "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/": {
   "baslik": "Yapay zekâ robotlara düşünmeyi öğretti, şimdi hareket etmeyi öğrenmeleri gerekiyor",
