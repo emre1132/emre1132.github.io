@@ -1,6 +1,42 @@
 {
- "guncellendi": "2026-12-23T19:00:42+00:00",
+ "guncellendi": "2026-12-24T01:30:09+00:00",
  "haberler": [
+  {
+   "baslik": "Fark Labs CES 2027'ye 16 girişimle gidiyor",
+   "link": "https://shiftdelete.net/fark-labs-ces-2027-16-girisim",
+   "kaynak": "ShiftDelete",
+   "dil": "tr",
+   "tarih": "2026-12-23T20:28:09+00:00",
+   "ozet": "Mobilite, enerji, robotik, yapay zeka ve sağlık alanındaki girişimler Las Vegas'ta müşteri, dağıtım ortağı ve yatırımcı arayacak. Stant North Hall'da 14107 numarada.",
+   "gorsel": "https://ares.shiftdelete.net/static/img/content/26-12/23/fark-labs-ces-2027-kapak.jpg"
+  },
+  {
+   "baslik": "Figure AI, 400 insansı robotu aynı merkezde eğitmeye başladı",
+   "link": "https://www.donanimhaber.com/figure-ai-400-insansi-robotu-ayni-merkezde-egitmeye-basladi--214578",
+   "kaynak": "DonanımHaber",
+   "dil": "tr",
+   "tarih": "2026-12-23T20:24:00+00:00",
+   "ozet": "Figure AI, insansı robotların gerçek dünyada deneyim kazanarak öğrenmesini sağlamak amacıyla 400 robotun aynı anda çalıştığı The Loop adlı araştırma merkezini tanıttı.",
+   "gorsel": "https://www.donanimhaber.com/images/images/haber/214578/1200x675figure-ai-400-insansi-robotu-ayni-merkezde-egitmeye-basladi.jpg"
+  },
+  {
+   "baslik": "Google'dan yapay zeka saldırılarını önleyen yeni güvenlik teknolojisi",
+   "link": "https://www.donanimhaber.com/google-yapay-zeka-saldirilarini-gerceklesmeden-engelliyor--214573",
+   "kaynak": "DonanımHaber",
+   "dil": "tr",
+   "tarih": "2026-12-23T19:18:00+00:00",
+   "ozet": "Google DeepMind, yapay zeka ajanlarını kötü amaçlı talimatlara karşı koruyan ve saldırıları henüz gerçekleşmeden durdurabilen yeni güvenlik teknolojisini devreye alıyor.",
+   "gorsel": "https://www.donanimhaber.com/images/images/haber/214573/1200x675google-yapay-zeka-saldirilarini-gerceklesmeden-engelliyor.jpg"
+  },
+  {
+   "baslik": "Qualcomm sürücüsü yapay zeka hızını geri getirdi",
+   "link": "https://shiftdelete.net/qualcomm-adreno-surucu-32-0-187-1-yapay-zeka-hizi",
+   "kaynak": "ShiftDelete",
+   "dil": "tr",
+   "tarih": "2026-12-23T19:00:26+00:00",
+   "ozet": "Snapdragon X2 Elite için yayınlanan Adreno 32.0.187.1 sürücüsü, önceki sürümle gelen LLM yavaşlamasını düzeltiyor. Bir kullanıcının testinde 30 milyar parametreli modelde hız yüzde 350 arttı.",
+   "gorsel": "https://ares.shiftdelete.net/static/img/content/26-12/23/surface-laptop-snapdragon-x2-elite-kapak-2312.jpg"
+  },
   {
    "baslik": "Sam Altman felakete mi hazırlanıyor? Yeni evine sığınak kurdurması dikkat çeki",
    "link": "https://www.donanimhaber.com/sam-altman-felaket-icin-hazirlik-yapiyor-olabilir--214569",
@@ -916,7 +952,7 @@
  "videolar": [
   {
    "id": "xU6tcYgAatQ",
-   "baslik": "Satan reklam yapmak için en pratik yöntem...",
+   "baslik": "Satan reklam yapmak için en pratik yol...",
    "kanal": "Umut İlhan ile Sonraki Adım",
    "tarih": "2026-12-23T16:20:55+00:00",
    "ozet": "https://www.topview.ai/?via=umut #Reklam · Topview iş birliği | Bir marka aynı Instagram reklamını neden 56 gün boyunca yayında tutar? Meta Reklam Kütüphanesi'nde bulduğum bu…"
