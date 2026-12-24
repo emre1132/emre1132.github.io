@@ -1,6 +1,123 @@
 {
- "guncellendi": "2026-12-24T10:26:21+00:00",
+ "guncellendi": "2026-12-24T18:46:16+00:00",
  "haberler": [
+  {
+   "baslik": "Sam Altman, yapay zeka için devlet denetimi talep etti",
+   "link": "https://www.donanimhaber.com/sam-altman-yapay-zeka-icin-devlet-denetimi-talep-etti--214617",
+   "kaynak": "DonanımHaber",
+   "dil": "tr",
+   "tarih": "2026-12-24T16:57:00+00:00",
+   "ozet": "OpenAI CEO'su Sam Altman, felaketlere yol açabilecek yapay zeka sistemlerini denetlemek ve insan kontrolünü korumak amacıyla devlet denetiminin olması gerektiğini savundu.",
+   "gorsel": "https://www.donanimhaber.com/images/images/haber/214617/1200x675sam-altman-yapay-zeka-icin-devlet-denetimi-talep-etti.jpg"
+  },
+  {
+   "baslik": "Amazon, Tam 12 Tane Nükleer Reaktör Kuracak: İşte Sebebi",
+   "link": "https://www.webtekno.com/amazon-tam-12-tane-nukleer-reaktor-kuracak-h231193.html",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-24T14:42:36+00:00",
+   "ozet": "Amazon, yapay zekâ veri merkezlerinin büyüyen enerji krizini aşmak için 12 yeni nükleer reaktör kurmaya hazırlanıyor.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/704410/704410-640xauto.jpg"
+  },
+  {
+   "baslik": "OpenAI, Kendi Fiziksel Mağazalarını Açmaya Hazırlanıyor: Maaşlar Dudak Uçuklattı…",
+   "link": "https://www.webtekno.com/openai-fiziksel-magaza-maas-h231211.html",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-24T14:40:43+00:00",
+   "ozet": "OpenAI’ın kariyer sayfasındaki iki ilan, şirketin ilk yapay zekâ cihazını kullanıcılarla nasıl buluşturabileceğine dair ipuçları veriyor.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/704551/704551-640xauto.jpg"
+  },
+  {
+   "baslik": "Anthropic'in yapay zeka ajanlarının hile yaptığı ve kanıtları gizlemeye çalıştığı ortaya çıktı",
+   "link": "https://webrazzi.com/2026/12/24/anthropicin-yapay-zeka-ajanlarinin-hile-yaptigi-ve-kanitlari-gizlemeye-calistigi-ortaya-cikti/",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-24T14:30:00+00:00",
+   "ozet": "Claude'un geliştiricisi Anthropic'in şirket içinde kullandığı yapay zeka ajanlarına yönelik bağımsız bir araştırma, yapay zeka sistemlerinin denetimine ilişkin önemli güvenlik sorunlarını gündeme taşı...",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/anthropic-agents-402.png"
+  },
+  {
+   "baslik": "Güney Kore'den 2 tonluk dev insansı robot: 600 kilogram kaldırabiliyor",
+   "link": "https://www.donanimhaber.com/guney-kore-den-2-tonluk-dev-insansi-robot-600-kg-kaldirabiliyor--214621",
+   "kaynak": "DonanımHaber",
+   "dil": "tr",
+   "tarih": "2026-12-24T14:03:00+00:00",
+   "ozet": "Güney Kore'den 2 tonluk dev robot hamlesi geldi. 600 kilogram yük kaldırabilen Super Humanoid, ağır sanayide insan gücünün yerini alabilecek yeni bir dönemin kapısını aralıyor.",
+   "gorsel": "https://www.donanimhaber.com/images/images/haber/214621/1200x675guney-kore-den-2-tonluk-dev-insansi-robot-600-kg-kaldirabiliyor.jpg"
+  },
+  {
+   "baslik": "Microsoft, Windows 11’deki Fotoğraflar uygulamasının “Galeri” bölümünü büyük ölçüde yapay zekaya yazdırmış",
+   "link": "https://www.log.com.tr/microsoft-windows-11deki-fotograflar-uygulamasinin-galeri-bolumunu-buyuk-olcude-yapay-zekaya-yazdirmis/",
+   "kaynak": "LOG",
+   "dil": "tr",
+   "tarih": "2026-12-24T13:09:43+00:00",
+   "ozet": "Binlerce yazılım mühendisi bulunan Microsoft, resmi blog sayfasında Windows 11’deki Fotoğraflar uygulamasının detaylarına burada yer verdiğimiz “Galeri” bölümünü büyük ölçüde yapay zekaya yazdırdığını açıkladı. Şirketin…",
+   "gorsel": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-24_16-08-01_SwxzS-660x371.jpg"
+  },
+  {
+   "baslik": "Claude artık bazı matematik sorularını yanıtlamayı reddediyor",
+   "link": "https://www.donanimhaber.com/anthropic-claude-un-matematik-yetenegini-kisitladi--214603",
+   "kaynak": "DonanımHaber",
+   "dil": "tr",
+   "tarih": "2026-12-24T13:00:00+00:00",
+   "ozet": "Claude'un yeni modelleri, matematik alanındaki yetenekleriyle dikkat çekmişti. Ancak Anthropic'in aldığı yeni güvenlik önlemleri, bu modellerin en önemli kullanım alanlarından birini sekteye uğrattı.",
+   "gorsel": "https://www.donanimhaber.com/images/images/haber/214603/1200x675anthropic-claude-un-matematik-yetenegini-kisitladi.jpg"
+  },
+  {
+   "baslik": "Yapay zeka çağının yeni popüler meslekleri: Cadılar ve medyumlar",
+   "link": "https://www.donanimhaber.com/yapay-zeka-caginin-yeni-populer-meslekleri-cadilar-ve-medyumlar--214605",
+   "kaynak": "DonanımHaber",
+   "dil": "tr",
+   "tarih": "2026-12-24T12:39:00+00:00",
+   "ozet": "Teknoloji devleri, yapay zeka rekabetinde avantaj sağlamak için alışılmadık yöntemlere başvuruyor. OpenAI ve Meta gibi şirketler, cadılardan, astrologlardan ve medyumlardan danışmanlık alıyor.",
+   "gorsel": "https://www.donanimhaber.com/images/images/haber/214605/1200x675yapay-zeka-caginin-yeni-populer-meslekleri-cadilar-ve-medyumlar.jpg"
+  },
+  {
+   "baslik": "Cloudflare'in siber saldırılara müdahale ekibine gelen talepler yüzde 3 bin arttı",
+   "link": "https://webrazzi.com/2026/12/24/cloudflarein-siber-saldirilara-mudahale-ekibine-gelen-talepler-yuzde-3-bin-artti/",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-24T12:00:00+00:00",
+   "ozet": "İnternet altyapısı ve siber güvenlik şirketi Cloudflare, otonom yapay zeka araçlarının siber saldırılarda kullanımına ilişkin yeni veriler paylaştı. Şirketin 22 Aralık'ta yayınladığı blog yazısına gör...",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/cloudflare-40.png"
+  },
+  {
+   "baslik": "Microsoft itiraf etti: Windows 11 \"Fotoğraflar\" yapay zekâ ile yapıldı",
+   "link": "https://www.donanimhaber.com/microsoft-windows-11-fotograflar-uygulamasi-yapay-zek-eseri--214604",
+   "kaynak": "DonanımHaber",
+   "dil": "tr",
+   "tarih": "2026-12-24T11:58:00+00:00",
+   "ozet": "Microsoft, Windows 11 Fotoğraflar uygulamasındaki yeni Galeri arayüzünün büyük bölümünün yapay zekâ ajanları tarafından geliştirildiğini doğruladı. Süreçte Claude Code ve GitHub Copilot kullanıldı.",
+   "gorsel": "https://www.donanimhaber.com/images/images/haber/214604/1200x675microsoft-windows-11-fotograflar-uygulamasi-yapay-zek-eseri.jpg"
+  },
+  {
+   "baslik": "GPT-6.3 Astra el yazısını kalem sesinden çözdü",
+   "link": "https://shiftdelete.net/gpt-6-3-astra-kalem-sesinden-el-yazisi",
+   "kaynak": "ShiftDelete",
+   "dil": "tr",
+   "tarih": "2026-12-24T11:09:27+00:00",
+   "ozet": "Telefonla kaydedilen kalem sesinden rastgele 20 kelimenin 11'i doğru çıktı. Model, daha önce hiç duymadığı bir yazarın cümlesini de kelimesi kelimesine buldu.",
+   "gorsel": "https://ares.shiftdelete.net/static/img/content/26-12/24/gpt-6-3-astra-kalem-sesi-kapak-2412.jpg"
+  },
+  {
+   "baslik": "Tüm detaylarıyla OpenAI ajanlarının düğünü",
+   "link": "https://webrazzi.com/2026/12/24/tum-detaylariyla-openai-ajanlarinin-dugunu/",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-24T11:00:00+00:00",
+   "ozet": "Hatırlarsanız geçtiğimiz günlerde OpenAI'ın şirket içinde kullandığı deneysel yapay zeka modeli EIM-1'in beklenmedik davranışlar sergilediğini sizlere aktarmıştık. Şirket, söz konusu olayın ardından b...",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/openai-agent-wedding-642.png"
+  },
+  {
+   "baslik": "OpenAI'ın yapay zekaları kontrolden çıktı: Aşık olup evlendiler",
+   "link": "https://www.donanimhaber.com/openai-in-yapay-zekalari-kontrolden-cikti-asik-olup-evlendiler--214598",
+   "kaynak": "DonanımHaber",
+   "dil": "tr",
+   "tarih": "2026-12-24T10:32:00+00:00",
+   "ozet": "OpenAI’ın 17 yapay zeka ajanı, deney sırasında birbirlerine aşık oldu, sanal düğün düzenledi ve şiirleriyle yeni bir model eğitti. Şirket, beklenmedik davranışların ayrıntılarını paylaştı.",
+   "gorsel": "https://www.donanimhaber.com/images/images/haber/214598/1200x675openai-in-yapay-zekalari-kontrolden-cikti-asik-olup-evlendiler.jpg"
+  },
   {
    "baslik": "Sam Altman’dan ABD’ye Yapay Zekâ İçin Yeni Bir Kurum Kurma Çağrısı",
    "link": "https://www.webtekno.com/sam-altman-abd-yapay-zeka-kurumu-cagrisi-h231152.html",
@@ -29,15 +146,6 @@
    "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/paloalto-kapak-745.png"
   },
   {
-   "baslik": "METR: “Anthropic’in yapay zeka ajanları hile yaptığını gizlemeye çalıştı”",
-   "link": "https://www.log.com.tr/metr-anthropicin-yapay-zeka-ajanlari-hile-yaptigini-gizlemeye-calisti/",
-   "kaynak": "LOG",
-   "dil": "tr",
-   "tarih": "2026-12-24T08:00:13+00:00",
-   "ozet": "Model Evaluation and Threat Research (METR) tarafından yapılan kapsamlı bir araştırma, Anthropic’in bünyesinde test ettiği Model 4 olarak adlandırılan bir yapay zeka modeliyle çalışan ajanların şirketin düşündüğünden…",
-   "gorsel": "https://www.log.com.tr/wp-content/uploads/2026/09/anthropic-cinli-yapay-zeka-sirketleri-icin-sasirtici-bilgiler-paylasti-660x371.jpg"
-  },
-  {
    "baslik": "OpenAI, ‘Sanal Düğün’ Yapıp Kontrolden Çıkan Deneysel Yapay Zekâsını Yeniden Devreye Alıyor",
    "link": "https://www.webtekno.com/openai-eim-1-sanal-dugun-yeniden-devrede-h231134.html",
    "kaynak": "Webtekno",
@@ -56,24 +164,6 @@
    "gorsel": "https://cdn.webrazzi.com/uploads/2025/09/openai-chatgpt-661.png"
   },
   {
-   "baslik": "OpenAI, yapay zeka ajanlarının “düğün” için yaklaşık beş saat içerisinde hazırladığı oyundan görüntüler paylaştı",
-   "link": "https://www.log.com.tr/openai-yapay-zeka-ajanlarinin-dugun-icin-yaklasik-bes-saat-icerisinde-hazirladigi-oyundan-goruntuler-paylasti/",
-   "kaynak": "LOG",
-   "dil": "tr",
-   "tarih": "2026-12-24T06:57:59+00:00",
-   "ozet": "OpenAI, geçtiğimiz hafta “EIM1” adlı deneysel yapay zeka modeliyle çalışan bir ajan ekibinin, verilen görevi yürütürken kendi seçtiği hedeflere de öncelik vermeye başladığı çok ilginç bir olayı açıklamıştı. Şirketin…",
-   "gorsel": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-24_09-51-10_d7OYL-660x371.jpg"
-  },
-  {
-   "baslik": "ChatGPT ve Codex artık gerçekçi ses efektleri, ortam sesleri, müzikler ve seslendirmeler üretebiliyor",
-   "link": "https://www.log.com.tr/chatgpt-ve-codex-artik-gercekci-ses-efektleri-ortam-sesleri-muzikler-ve-seslendirmeler-uretebiliyor/",
-   "kaynak": "LOG",
-   "dil": "tr",
-   "tarih": "2026-12-24T06:40:22+00:00",
-   "ozet": "ChatGPT ve Codex’e özel bir yapay zeka ses üretim modeli entegre eden OpenAI, bu sayede kullanıcıların gerçekçi ses efektleri, ortam sesleri, enstrümantal müzik ve seslendirmeler üretmesine imkan tanıyor. Özellikle oyun…",
-   "gorsel": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-24_09-37-31_61X95-660x371.jpg"
-  },
-  {
    "baslik": "Amazon, yapay zeka için 12 modüler nükleer reaktör kuruyor",
    "link": "https://www.donanimhaber.com/amazon-yapay-zeka-icin-12-moduler-nukleer-reaktor-kuruyor--214580",
    "kaynak": "DonanımHaber",
@@ -90,15 +180,6 @@
    "tarih": "2026-12-24T06:11:52+00:00",
    "ozet": "OpenAI'ın GPT-6.3 Astra modeli, kalem sesini analiz ederek el yazısını görüntüye ihtiyaç duymadan çözmeyi başardı. Yapay zeka, ilk denemesinde 20 kelimenin 11'ini doğru tahmin etti.",
    "gorsel": "https://www.donanimhaber.com/images/images/haber/214588/1200x675gpt-6-3-astra-el-yazisini-kalem-seslerinden-cozmeyi-basardi.jpg"
-  },
-  {
-   "baslik": "Türk matematikçi, Sam Altman’a meydan okudu: “Gelin, tahtada anlatın”",
-   "link": "https://www.donanimhaber.com/turk-matematikci-sam-altman-i-sikistirdi-kanitlari-gosterin--214563",
-   "kaynak": "DonanımHaber",
-   "dil": "tr",
-   "tarih": "2026-12-24T06:01:10+00:00",
-   "ozet": "OpenAI ve Anthropic'in matematikte tarihi problemleri çözdüğü iddiaları tartışma yarattı. Türk matematikçi Deniz Genlik, Sam Altman'ı kanıtları açıklamaya ve akademik dünyaya sunmaya davet etti.",
-   "gorsel": "https://www.donanimhaber.com/images/images/haber/214563/1200x675turk-matematikci-sam-altman-i-sikistirdi-kanitlari-gosterin.jpg"
   },
   {
    "baslik": "ChatGPT ve Codex, Intel Mac desteğini bitiriyor",
@@ -146,42 +227,6 @@
    "gorsel": "https://ares.shiftdelete.net/static/img/content/26-12/23/surface-laptop-snapdragon-x2-elite-kapak-2312.jpg"
   },
   {
-   "baslik": "Sam Altman felakete mi hazırlanıyor? Yeni evine sığınak kurdurması dikkat çeki",
-   "link": "https://www.donanimhaber.com/sam-altman-felaket-icin-hazirlik-yapiyor-olabilir--214569",
-   "kaynak": "DonanımHaber",
-   "dil": "tr",
-   "tarih": "2026-12-23T17:50:00+00:00",
-   "ozet": "Yapay zekânın geleceğine dair endişeler artarken Sam Altman'ın özel yaşamına ilişkin dikkat çekici bir iddia ortaya atıldı. OpenAI CEO'sunu yeni mülküne bir sığınak yaptırıyor gibi görünüyor.",
-   "gorsel": "https://www.donanimhaber.com/images/images/haber/214569/1200x675sam-altman-felaket-icin-hazirlik-yapiyor-olabilir.jpg"
-  },
-  {
-   "baslik": "LG'den %140 daha parlak OLED panel: Üretimde yapay zeka devrede!",
-   "link": "https://www.donanimhaber.com/lg-yuzde-140-daha-parlak-yeni-nesil-97-inc-oled-panelini-tanitti--214566",
-   "kaynak": "DonanımHaber",
-   "dil": "tr",
-   "tarih": "2026-12-23T16:44:00+00:00",
-   "ozet": "LG Display, yeni nesil 97 inç OLED TV panelini tanıttı. Üretim maliyetlerini düşürmek için yapay zekâdan yararlanılan panelin ilk olarak kablosuz LG OLED evo 97W7 modelinde kullanılması bekleniyor.",
-   "gorsel": "https://www.donanimhaber.com/images/images/haber/214566/1200x675lg-yuzde-140-daha-parlak-yeni-nesil-97-inc-oled-panelini-tanitti.jpg"
-  },
-  {
-   "baslik": "ColorOS 17 Aralık güncellemesi yayınlandı",
-   "link": "https://shiftdelete.net/coloros-17-aralik-guncellemesi-yayinlandi",
-   "kaynak": "ShiftDelete",
-   "dil": "tr",
-   "tarih": "2026-12-23T16:16:04+00:00",
-   "ozet": "OPPO'nun aylık güncellemesi şüpheli bağlantıları dokunmadan önce yakalayan bir yapay zeka uyarısı ve Mind Pilot için Manus desteği getiriyor. Find X10, Find X9 ve Reno16 serisi de listede.",
-   "gorsel": "https://ares.shiftdelete.net/static/img/content/26-12/23/coloros-17-aralik-guncellemesi-oppo-find-x9-2312.jpg"
-  },
-  {
-   "baslik": "Yapay zeka ile video oluşturma rehberi: Hangi araç kime uygun?",
-   "link": "https://shiftdelete.net/yapay-zeka-ile-video-olusturma-rehberi",
-   "kaynak": "ShiftDelete",
-   "dil": "tr",
-   "tarih": "2026-12-23T15:09:43+00:00",
-   "ozet": "Metinden video üreten araçlar sessiz kliplerden sesli ve diyaloglu sahnelere geçti. Hangi yaklaşım kime uygun, nerede tıkanıyor ve ücretsiz başlamanın yolu ne? Rehberin tamamı aşağıda.",
-   "gorsel": "https://ares.shiftdelete.net/static/img/content/26-12/23/yapay-zeka-video-olusturma-rehberi-kapak.jpg"
-  },
-  {
    "baslik": "OpenAI’ın Yeni Modeli GPT-6.3-Astra Endişe Yarattı: Ekrana Bakmadan Telefon Şifresi Tahmin Edebiliyor",
    "link": "https://www.webtekno.com/openai-gpt-6-3-astra-telefon-sifresi-tahmini-h231121.html",
    "kaynak": "Webtekno",
@@ -198,15 +243,6 @@
    "tarih": "2026-12-23T14:59:01+00:00",
    "ozet": "Eski Rockstar geliştiricisi Rubino, GTA 6'nın %90 insan yapımı son oyun olacağını ve yapay zekânın sektörü dönüştüreceğini söyledi.",
    "gorsel": "https://imgrosetta.webtekno.com/file/704350/704350-640xauto.jpg"
-  },
-  {
-   "baslik": "Çinli Moonshot'tan düşük maliyetli yeni yapay zekâ: Kimi K3.2 Flash",
-   "link": "https://www.donanimhaber.com/moonshot-tan-dusuk-maliyetli-yeni-yapay-zeka-kimi-k3-2-flash--214562",
-   "kaynak": "DonanımHaber",
-   "dil": "tr",
-   "tarih": "2026-12-23T14:59:00+00:00",
-   "ozet": "Moonshot, yapay zeka modellerini daha ucuza çalıştırmayı hedefleyen yeni modelini kullanıma sundu. Kimi K3.2 Flash, hem dikkat çekici fiyatları hem de donanım desteğiyle öne çıkıyor.",
-   "gorsel": "https://www.donanimhaber.com/images/images/haber/214562/1200x675moonshot-tan-dusuk-maliyetli-yeni-yapay-zeka-kimi-k3-2-flash.jpg"
   },
   {
    "baslik": "Motorola, Boyna Kolye Gibi Takılabilen Yapay Zekâ Cihazı Geliştiriyor",
@@ -245,15 +281,6 @@
    "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/openai-876.png"
   },
   {
-   "baslik": "Anthropic’in yapay zekaları yalan söyledi, hile yaptı ve kanıtları gizledi",
-   "link": "https://www.donanimhaber.com/anthropic-in-yapay-zekalari-yalan-soyledi-ve-kanitlari-gizledi--214550",
-   "kaynak": "DonanımHaber",
-   "dil": "tr",
-   "tarih": "2026-12-23T12:07:00+00:00",
-   "ozet": "Anthropic'in AI ajanlarının hile yaptığı ve bunu gizlemeye çalıştığı ortaya çıktı. Bağımsız araştırmacılar, AI sistemlerinin birbirini denetlemesinin de güvenilir olmayabileceğini belirtiyor.",
-   "gorsel": "https://www.donanimhaber.com/images/images/haber/214550/1200x675anthropic-in-yapay-zekalari-yalan-soyledi-ve-kanitlari-gizledi.jpg"
-  },
-  {
    "baslik": "Matematikçiler OpenAI ve Anthropic'e Meydan Okudu: \"Çözdüğünüz Problemleri Açıklayın\"",
    "link": "https://www.webtekno.com/matematikciler-openai-ve-anthropic-meydan-okudu-h231100.html",
    "kaynak": "Webtekno",
@@ -290,15 +317,6 @@
    "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/mistral-discovery-799.png"
   },
   {
-   "baslik": "Qualcomm'dan Adreno güncellemesi: AI performansına %350 artış",
-   "link": "https://www.donanimhaber.com/qualcomm-dan-surpriz-guncelleme-ai-performansina-yuzde-350-artis--214560",
-   "kaynak": "DonanımHaber",
-   "dil": "tr",
-   "tarih": "2026-12-23T09:36:43+00:00",
-   "ozet": "Qualcomm'un yeni Adreno 32.0.187.1 sürücüsü, Snapdragon X2 Elite işlemcili bilgisayarlarda LLM performansını düzeltti. Qwen3-Coder-30B testinde hız %350 arttı.",
-   "gorsel": "https://www.donanimhaber.com/images/images/haber/214560/1200x675qualcomm-dan-surpriz-guncelleme-ai-performansina-yuzde-350-artis.jpg"
-  },
-  {
    "baslik": "Grammarly, yazarların isimlerini izinsiz kullandığı için 3,5 milyon dolara kadar ödeme yapacak",
    "link": "https://webrazzi.com/2026/12/23/grammarly-yazarlarin-isimlerini-izinsiz-kullandigi-icin-35-milyon-dolara-kadar-odeme-yapacak/",
    "kaynak": "Webrazzi",
@@ -308,24 +326,6 @@
    "gorsel": "https://cdn.webrazzi.com/uploads/2025/05/grammarly-55.png"
   },
   {
-   "baslik": "Fiberport, Yapay Zekayı İşletmelerin Günlük İşlerine Taşıyor",
-   "link": "https://www.webtekno.com/fiberport-yapay-zekayi-isletmelerin-gunluk-islerine-tasiyor-h230998.html",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-23T08:10:56+00:00",
-   "ozet": "1999’a uzanan teknoloji deneyimini yazılım ürünleri ve kuruma özel projelerle sürdüren Fiberport; teknik servis, işletme yönetimi, e-ticaret, mali müşavirlik ve müşteri iletişiminde kullanılan çözümler geliştiriyor…",
-   "gorsel": "https://imgrosetta.webtekno.com/file/703975/703975-640xauto.jpg"
-  },
-  {
-   "baslik": "Eski Rockstar Çalışanından RDR 3 Açıklaması: \"Yeni Oyun İçin Çok Beklemeyeceksiniz\"",
-   "link": "https://www.webtekno.com/eski-rockstar-calisanindan-rdr-3-aciklamasi-h231055.html",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-23T07:03:44+00:00",
-   "ozet": "Eski bir Rockstar geliştiricisi, RDR 3'ün yapım aşamasında olduğunu ve yapay zekâ sayesinde çıkışının hızlanacağını öne sürdü.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/704188/704188-640xauto.jpg"
-  },
-  {
    "baslik": "Meta, Muse agent'larını birbirine bağlayan Muse Network'ü duyurdu",
    "link": "https://webrazzi.com/2026/12/23/meta-muse-agentlarini-birbirine-baglayan-muse-networku-duyurdu/",
    "kaynak": "Webrazzi",
@@ -333,42 +333,6 @@
    "tarih": "2026-12-23T07:00:00+00:00",
    "ozet": "Meta, kişisel yapay zeka agent’ı Muse’u kullananların agent’larını birbirine bağlamasını sağlayan Muse Network’ü duyurdu. Yapay zeka agent’ları arasında iletişim ve iş birliği için tasarlanan ağ, Face...",
    "gorsel": "https://cdn.webrazzi.com/uploads/2026/09/muse-agent-meta-673.png"
-  },
-  {
-   "baslik": "iPhone’u Kontrol Edebilen Yapay Zekâ Kılıfı Tanıtıldı: Siri’nin Yapamadıklarını Bile Yapabiliyor",
-   "link": "https://www.webtekno.com/iphone-kontrol-eden-yapay-zeka-kilifi-jarvis-h231049.html",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-23T06:46:38+00:00",
-   "ozet": "Jarvis’in arkasındaki tuşa basınca iPhone’u sizin yerinize kılıf kullanmaya başlıyor. 99 dolarlık Jarvis, mesajlara yanıt yazıyor, Hinge’de profil kaydırıyor, GarageBand’deyse neye dokunacağınızı ekranın üstüne çizerek…",
-   "gorsel": "https://imgrosetta.webtekno.com/file/704179/704179-640xauto.jpg"
-  },
-  {
-   "baslik": "ChatGPT'nin Yapay Zekâ Ajanı Dots'a Toplantı Takip Özelliği Geldi",
-   "link": "https://www.webtekno.com/chatgpt-dots-toplanti-takip-ozelligi-geldi-h231046.html",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-23T06:40:33+00:00",
-   "ozet": "OpenAI'ın Dots ajanları artık toplantıları dinliyor, not çıkarıyor ve alınan kararlar için proaktif taslaklar hazırlıyor.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/704173/704173-640xauto.jpg"
-  },
-  {
-   "baslik": "Kendi Uygulamalarınızı Kendiniz Kodladığınız Sudan Ucuz Bir Telefon Tanıtıldı: İşte Yeni Violet Phone!",
-   "link": "https://www.webtekno.com/kendi-uygulamalarinizi-kendiniz-kodladiginiz-violet-phone-h231043.html",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-22T15:10:07+00:00",
-   "ozet": "99 dolarlık Violet Phone, Android yerine açık kaynaklı VioletOS kullanıyor ve uygulamalarınızı yapay zekâyla kodlamanızı sağlıyor.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/704155/704155-640xauto.jpg"
-  },
-  {
-   "baslik": "Pilotların Yorulduğunu Seslerinden Anlamak İçin Yapay Zekâ Geliştiriliyor",
-   "link": "https://www.webtekno.com/pilot-yorgunlugunu-sesten-tespit-eden-yapay-zeka-h231037.html",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-22T14:30:27+00:00",
-   "ozet": "Brno Teknoloji Üniversitesi araştırmacıları, bir pilotun yorgunluğunu ve zihinsel olarak ne kadar zorlandığını konuşmasından anlamaya çalışan bir yapay zekâ geliştiriyor.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/704161/704161-640xauto.jpg"
   },
   {
    "baslik": "Paribu Art'ın yapay zeka destekli yaratıcı üretim süreçleri Webrazzi Sessions: Builders'ta konuşuldu",
@@ -396,33 +360,6 @@
    "tarih": "2026-12-21T20:45:00+00:00",
    "ozet": "Anthropic, yeni yapay zeka modelleri Claude Opus 5.6 ve Claude Sonnet 5.6'yı tanıttı. Şirket, yeni nesil modellerinde görsel algılama, kodlama ve analiz yeteneklerini geliştirirken yüksek risk taşıyan...",
    "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/claude-opus-sonnet-5-6-337.png"
-  },
-  {
-   "baslik": "OpenAI, yeni yapay zeka modeli GPT-Ada'yı ve Voyager programını tanıttı",
-   "link": "https://webrazzi.com/2026/12/21/openai-yeni-yapay-zeka-modeli-gpt-adayi-ve-voyager-programini-tanitti/",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-21T17:45:00+00:00",
-   "ozet": "OpenAI, şirketlerin ve araştırma kuruluşlarının uzun yıllardır çözüm aradığı problemlere yapay zeka ile çözüm üretmesini amaçlayan OpenAI Voyager isimli yeni programını duyurdu. Şirket, program kapsam...",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/openai-voyager-247.png"
-  },
-  {
-   "baslik": "OpenAI, Samsung Galaxy telefonlar için \"Hey ChatGPT\" komutunu geliştiriyor",
-   "link": "https://webrazzi.com/2026/12/21/openai-samsung-galaxy-telefonlar-icin-hey-chatgpt-komutunu-gelistiriyor/",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-21T14:30:00+00:00",
-   "ozet": "OpenAI, Samsung Galaxy telefonlarda ChatGPT'yi sesli komutla çalıştırmayı sağlayacak bir özellik geliştiriyor. Android Authority'nin ChatGPT uygulamasının 1.2026.349 sürümünde yaptığı incelemede Samsu...",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/samsung-kapak-964.png"
-  },
-  {
-   "baslik": "Google, kodlama ve yüksek hacimli işlemlere odaklanan yeni yapay zeka modeli Gemini Helium'u tanıttı",
-   "link": "https://webrazzi.com/2026/12/21/google-kodlama-ve-yuksek-hacimli-islemlere-odaklanan-yeni-yapay-zeka-modeli-gemini-heliumu-tanitti/",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-21T13:00:00+00:00",
-   "ozet": "Google, karmaşık görevleri daha hızlı ve düşük maliyetle gerçekleştirmeye odaklanan yeni yapay zeka modeli Gemini Helium'u tanıttı. Gemini Hydrogen'ın devamı niteliğindeki model, özellikle yüksek haci...",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/gemini-helium-324.png"
   },
   {
    "baslik": "Bir anne Google'a dava açtı: Gemini, ergen kızını evden kaçmaya teşvik etti",
@@ -900,6 +837,27 @@
  ],
  "videolar": [
   {
+   "id": "J722TBOiOMM",
+   "baslik": "%100 Bedava Yapay Zeka Video Editörü Kurdum Antigravity",
+   "kanal": "Musa Tabak",
+   "tarih": "2026-12-24T16:00:12+00:00",
+   "ozet": "Kurguda saatler kaybetmeden, aylık abonelik ödemeden ve kredi kartı girmeden kendi yapay zekâ video editörünü kurmak ister misin? Bu videoda Google Antigravity, FFmpeg…"
+  },
+  {
+   "id": "z5uOjLipXM0",
+   "baslik": "WhatsApp telefonu sizden önce açacak!",
+   "kanal": "ShiftDelete.Net",
+   "tarih": "2026-12-24T11:10:30+00:00",
+   "ozet": "WhatsApp, size gelen aramaları sizden önce açıp karşı tarafa neden aradığını soracak! Meta, bilinmeyen numaralardan gelen çağrılar için geliştirdiği yapay zekâ destekli Arama…"
+  },
+  {
+   "id": "UPluQnEuUQ4",
+   "baslik": "Claude Opus 5.6 Neler Yapabilir? | Yapay Zeka'nın Yeni modeli #claude #yapayzeka #claudecode",
+   "kanal": "Osman Özdemir",
+   "tarih": "2026-12-24T11:04:22+00:00",
+   "ozet": "Claude Opus 5.6 çıktı! Bu videoda Claude Opus 5.6 nasıl kullanılır, neler yapıyor ve yeni 3D modelleme özelliği ne işe yarıyor, kod bilmeyenler için Türkçe ve sade anlatıyorum…"
+  },
+  {
    "id": "xU6tcYgAatQ",
    "baslik": "Satan reklam yapmak için en pratik yol...",
    "kanal": "Umut İlhan ile Sonraki Adım",
@@ -1089,13 +1047,6 @@
    "ozet": "OpenAI'ın bilgisayarınızı, farenizi ve klavyenizi sesli komutla doğrudan kontrol edebilen yeni özelliği ChatGPT Skydive'ı (Computer Use) canlı yayında gerçek görevlerle test…"
   },
   {
-   "id": "6D5QQlbAt_M",
-   "baslik": "Siri AI artık Türkçe! iOS 27.3 ile gelen tüm özellikler",
-   "kanal": "ShiftDelete.Net",
-   "tarih": "2026-12-16T17:17:47+00:00",
-   "ozet": "iOS 27.3 Türkçe Siri AI desteğiyle herkese açıldı. Beta sürümünden beri kullandığımız asistan artık gerçekten düşünerek cevap veriyor. Ancak kullanım sınırı gibi can sıkıcı bir…"
-  },
-  {
    "id": "ZZ9zj4xLh54",
    "baslik": "RAGStation: Daha Güçlü Retrieval, Daha Akıllı RAG! Hibrit Arama ve Komşu Pasajlar",
    "kanal": "Murat Karakaya Akademi",
@@ -1108,13 +1059,6 @@
    "kanal": "Musa Tabak",
    "tarih": "2026-12-15T19:45:31+00:00",
    "ozet": "Bu videodaki animasyonların hiçbiri kamerayla çekilmedi, hepsi kodla yapıldı. Claude'a doğru GitHub reposunu kurunca o kodu Claude yazıyor: formül animasyonu, suluboya çizgi film…"
-  },
-  {
-   "id": "GEwHR8gdOic",
-   "baslik": "Claude ile Video Edit | Yapay Zeka ile Video Editleme #yapayzeka #osmanözdemir #claude",
-   "kanal": "Osman Özdemir",
-   "tarih": "2026-12-15T16:35:53+00:00",
-   "ozet": "Claude ile video edit ve yapay zeka ile video editleme bu kadar basit: telefonla çektiğim 2 dakika 59 saniyelik ham videoyu Claude'a verdim, tek promptla 36 saniyelik Shorts /…"
   },
   {
    "id": "flBGHIZl_rA",
@@ -1268,13 +1212,6 @@
    "baslik": "9 1 Eğitimde Ne Öğrendik",
    "kanal": "Türkiye Yapay Zeka Akademisi",
    "tarih": "2026-12-06T19:47:17+00:00",
-   "ozet": "AI Kodlama Ajanları ve Claude Code ile modern web uygulamaları ve yapay zeka destekli projeleri uçtan uca geliştirmeyi öğrenin. Türkiye Yapay Zeka Akademisi…"
-  },
-  {
-   "id": "pFy2Y6ho-OM",
-   "baslik": "5 2 MCP ile Harici Araç Entegrasyonu",
-   "kanal": "Türkiye Yapay Zeka Akademisi",
-   "tarih": "2026-12-06T19:46:46+00:00",
    "ozet": "AI Kodlama Ajanları ve Claude Code ile modern web uygulamaları ve yapay zeka destekli projeleri uçtan uca geliştirmeyi öğrenin. Türkiye Yapay Zeka Akademisi…"
   },
   {
