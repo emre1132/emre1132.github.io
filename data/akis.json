@@ -1,6 +1,51 @@
 {
- "guncellendi": "2026-12-24T18:46:16+00:00",
+ "guncellendi": "2026-12-25T01:21:48+00:00",
  "haberler": [
+  {
+   "baslik": "Biwin’in yapay zekâ için geliştirdiği SSD üreticiye göre 7400 MB/s’ye kadar okuyor",
+   "link": "https://www.teknoblog.com/biwin-m350a-ssd-ces-2027/",
+   "kaynak": "Teknoblog",
+   "dil": "tr",
+   "tarih": "2026-12-24T20:46:00+00:00",
+   "ozet": "Biwin M350A 1 ve 2 TB kapasiteyle geliyor. Şirket CES 2027’de daha hızlı M560’ın ne kadar güç çektiğini ayrı bir ölçüm cihazıyla gösterecek. Biwin’in yapay zekâ için geliştirdiği SSD üreticiye göre 7400 MB/s’ye kadar…",
+   "gorsel": ""
+  },
+  {
+   "baslik": "Anthropic pazar değerinde SpaceX’i geçti",
+   "link": "https://www.donanimhaber.com/anthropic-rekor-seviyelere-ulasti--214632",
+   "kaynak": "DonanımHaber",
+   "dil": "tr",
+   "tarih": "2026-12-24T19:45:00+00:00",
+   "ozet": "Geçen ay halka arz edilen yapay zekâ sektörünün yükselen yıldızı Anthropic, kısa süre içerisinde iki kat yükseliş göstererek SpaceX pazar değerini geride bıraktı.",
+   "gorsel": "https://www.donanimhaber.com/images/images/haber/214632/1200x675anthropic-rekor-seviyelere-ulasti.jpg"
+  },
+  {
+   "baslik": "Samsung’un cam alt tabakalı yapay zekâ çipi ilk güvenilirlik testini geçmiş olabilir",
+   "link": "https://www.teknoblog.com/samsung-cam-alt-tabaka-broadcom-testi/",
+   "kaynak": "Teknoblog",
+   "dil": "tr",
+   "tarih": "2026-12-24T19:44:00+00:00",
+   "ozet": "The Elec’e göre Samsung’un cam alt tabakalı yapay zekâ çipi Broadcom’un ilk testini geçti. Şirket onayı, nihai sipariş ve seri üretim henüz doğrulanmadı. Samsung’un cam alt tabakalı yapay zekâ çipi ilk güvenilirlik…",
+   "gorsel": ""
+  },
+  {
+   "baslik": "Xpeng otomobillerinde ve insansı robotunda kullandığı çipe ortak arayabilir",
+   "link": "https://www.teknoblog.com/xpeng-turing-cip-yatirimci/",
+   "kaynak": "Teknoblog",
+   "dil": "tr",
+   "tarih": "2026-12-24T19:36:00+00:00",
+   "ozet": "Xpeng Turing işlemcilerini geliştiren birime dışarıdan yatırım almayı değerlendiriyor. Çin’de iki Volkswagen modeli de bu çipleri kullanıyor. Xpeng otomobillerinde ve insansı robotunda kullandığı çipe ortak arayabilir…",
+   "gorsel": ""
+  },
+  {
+   "baslik": "Nokia tehdit raporu: Siber saldırılar hızlandı",
+   "link": "https://shiftdelete.net/nokia-tehdit-raporu-2026-yapay-zeka-siber-saldiri",
+   "kaynak": "ShiftDelete",
+   "dil": "tr",
+   "tarih": "2026-12-24T19:11:38+00:00",
+   "ozet": "Nokia'nın 2026 tehdit istihbaratı çalışması yapay zekanın siber suçları hızlandırdığını gösteriyor. DDoS saldırıları kısalırken sıklaşıyor, kuantum riski de büyüyor.",
+   "gorsel": "https://ares.shiftdelete.net/static/img/content/26-12/24/nokia-tehdit-raporu-2026-kapak-2412.jpg"
+  },
   {
    "baslik": "Sam Altman, yapay zeka için devlet denetimi talep etti",
    "link": "https://www.donanimhaber.com/sam-altman-yapay-zeka-icin-devlet-denetimi-talep-etti--214617",
@@ -207,15 +252,6 @@
    "tarih": "2026-12-23T20:24:00+00:00",
    "ozet": "Figure AI, insansı robotların gerçek dünyada deneyim kazanarak öğrenmesini sağlamak amacıyla 400 robotun aynı anda çalıştığı The Loop adlı araştırma merkezini tanıttı.",
    "gorsel": "https://www.donanimhaber.com/images/images/haber/214578/1200x675figure-ai-400-insansi-robotu-ayni-merkezde-egitmeye-basladi.jpg"
-  },
-  {
-   "baslik": "Google'dan yapay zeka saldırılarını önleyen yeni güvenlik teknolojisi",
-   "link": "https://www.donanimhaber.com/google-yapay-zeka-saldirilarini-gerceklesmeden-engelliyor--214573",
-   "kaynak": "DonanımHaber",
-   "dil": "tr",
-   "tarih": "2026-12-23T19:18:00+00:00",
-   "ozet": "Google DeepMind, yapay zeka ajanlarını kötü amaçlı talimatlara karşı koruyan ve saldırıları henüz gerçekleşmeden durdurabilen yeni güvenlik teknolojisini devreye alıyor.",
-   "gorsel": "https://www.donanimhaber.com/images/images/haber/214573/1200x675google-yapay-zeka-saldirilarini-gerceklesmeden-engelliyor.jpg"
   },
   {
    "baslik": "Qualcomm sürücüsü yapay zeka hızını geri getirdi",
