@@ -1,14 +1,41 @@
 {
- "guncellendi": "2026-12-26T10:03:47+00:00",
+ "guncellendi": "2026-12-26T17:41:27+00:00",
  "haberler": [
   {
-   "baslik": "Yapay zekânın nereden geldiğini anlamak isteyenler için Data Sapiens",
-   "link": "https://www.teknoblog.com/data-sapiens-atil-samancioglu-yapay-zeka-kitabi/",
-   "kaynak": "Teknoblog",
+   "baslik": "Samsung Galaxy Store'a yapay zeka destekli uygulama özeti geliyor",
+   "link": "https://www.donanimhaber.com/samsung-galaxy-store-a-yapay-zeka-destekli-uygulama-ozeti-geliyor--214694",
+   "kaynak": "DonanımHaber",
    "dil": "tr",
-   "tarih": "2026-12-26T08:09:18+00:00",
-   "ozet": "Atıl Samancıoğlu’nun 2026’da Sahi Kitap etiketiyle yayımlanan kitabı, veri biliminin tarihinden günümüzün büyük dil modellerine uzanırken algoritmaların kararları ve adaleti nasıl etkilediğini tartışmaya açıyor. Yapay…",
-   "gorsel": ""
+   "tarih": "2026-12-26T15:00:00+00:00",
+   "ozet": "Samsung, Galaxy Store için yapay zeka destekli uygulama özetleri geliştiriyor. One UI 9.5 beta sürümünde tespit edilen özellik, uygulama indirme deneyimini daha bilinçli hale getirebilir.",
+   "gorsel": "https://www.donanimhaber.com/images/images/haber/214694/1200x675samsung-galaxy-store-a-yapay-zeka-destekli-uygulama-ozeti-geliyor.jpg"
+  },
+  {
+   "baslik": "E-ink tabletler çağ atlıyor: Yüksek hassasiyetli kalem, çevrim dışı yapay zekâ",
+   "link": "https://www.donanimhaber.com/hanvon-m10-max-tanitildi-iste-ozellikleri-ve-fiyati--214690",
+   "kaynak": "DonanımHaber",
+   "dil": "tr",
+   "tarih": "2026-12-26T11:30:00+00:00",
+   "ozet": "Hanvon M10 Max adlı tablet e-ink ekranlı olmasına rağmen yerel olarak yapay zekâ modellerini çalıştırabiliyor, yüksek hassasiyetli ekran kalemi sunuyor.",
+   "gorsel": "https://www.donanimhaber.com/images/images/haber/214690/1200x675hanvon-m10-max-tanitildi-iste-ozellikleri-ve-fiyati.jpg"
+  },
+  {
+   "baslik": "Dünya kağıt belgelere geri dönüyor: Xerox hisseleri fırladı",
+   "link": "https://www.donanimhaber.com/dunya-kagit-belgelere-geri-donuyor-xerox-hisseleri-firladi--214681",
+   "kaynak": "DonanımHaber",
+   "dil": "tr",
+   "tarih": "2026-12-26T11:00:00+00:00",
+   "ozet": "Yapay zeka destekli siber saldırıların artmasıyla birlikte şirketler yeniden kağıt belgelere ve fiziksel arşivlemeye dönmeye başladı. Xerox ve HP gibi baskı devlerinin hisseleri hızla yükseliyor.",
+   "gorsel": "https://www.donanimhaber.com/images/images/haber/214681/1200x675dunya-kagit-belgelere-geri-donuyor-xerox-hisseleri-firladi.jpg"
+  },
+  {
+   "baslik": "Chuwi yapay zekâ bilgisayarları satmaya başlıyor",
+   "link": "https://www.donanimhaber.com/chuwi-unibox-ai495-pro-tanitildi-iste-ozellikleri-ve-fiyati--214689",
+   "kaynak": "DonanımHaber",
+   "dil": "tr",
+   "tarih": "2026-12-26T10:30:00+00:00",
+   "ozet": "Chuwi UniBox AI495 Pro iş istasyonu 131 TOPS yapay zekâ performansı, 192GB birleşik bellek ve 2TB kapasite ile yerel dil modellerini çalıştırmanıza imkân tanıyor.",
+   "gorsel": "https://www.donanimhaber.com/images/images/haber/214689/1200x675chuwi-unibox-ai495-pro-tanitildi-iste-ozellikleri-ve-fiyati.jpg"
   },
   {
    "baslik": "Figure, 400 insansı robotun aynı anda eğitildiği araştırma tesisi The Loop’u tanıttı [Video]",
@@ -83,15 +110,6 @@
    "gorsel": "https://www.donanimhaber.com/images/images/haber/214645/1200x675sinemada-bu-hafta-25-aralik-2026.jpg"
   },
   {
-   "baslik": "OpenAI'dan sürpriz karar: ChatGPT ve Codex için Intel dönemi sona eriyor",
-   "link": "https://www.donanimhaber.com/chatgpt-ve-codex-icin-intel-mac-donemi-kapaniyor--214644",
-   "kaynak": "DonanımHaber",
-   "dil": "tr",
-   "tarih": "2026-12-25T11:01:00+00:00",
-   "ozet": "Intel işlemcili Mac'ler yakında ChatGPT ve Codex masaüstü uygulaması için resmi desteği kaybedecek. OpenAI, kullanıcıların gelecekte uyumluluk sorunu yaşayabileceklerini belirtti.",
-   "gorsel": "https://www.donanimhaber.com/images/images/haber/214644/1200x675chatgpt-ve-codex-icin-intel-mac-donemi-kapaniyor.jpg"
-  },
-  {
    "baslik": "\"Yılbaşında Ne Hediye Alsam?\" Diye Düşünenlere \"Alexa ile Alışveriş\" Asistanı Kişiselleştirilmiş Öneriler Sunuyor",
    "link": "https://www.webtekno.com/alexa-ile-alisveris-asistani-kisisellestirilmis-oneriler-sunuyor-h231223.html",
    "kaynak": "Webtekno",
@@ -110,15 +128,6 @@
    "gorsel": "https://cdn.webrazzi.com/uploads/2025/05/donald-trump-694.png"
   },
   {
-   "baslik": "Antigravity yılbaşında Gemini kotasını sıfırladı",
-   "link": "https://shiftdelete.net/antigravity-yilbasi-gemini-kotasi-sifirlandi",
-   "kaynak": "ShiftDelete",
-   "dil": "tr",
-   "tarih": "2026-12-25T08:44:27+00:00",
-   "ozet": "Sıfırlama, haftalık yenileme saatinizi değiştirmiyor. Platform 2026'da 44 haftada 304 güncelleme aldı ve mobil uygulama Türkiye'de kısıtlı değil.",
-   "gorsel": "https://ares.shiftdelete.net/static/img/content/26-12/21/google-antigravity-mobil-kapak-ender.jpg"
-  },
-  {
    "baslik": "Ekşi Sözlük'te Yeni Veri Sızıntısı Yaşandı: Hangi Veriler Etkilendi?",
    "link": "https://www.webtekno.com/eksi-sozluk-yeni-veri-sizintisi-yasandi-h231218.html",
    "kaynak": "Webtekno",
@@ -126,24 +135,6 @@
    "tarih": "2026-12-25T08:07:45+00:00",
    "ozet": "Ekşi Sözlük, 28 yıllık tarihinde ilk kez yapay zekâ destekli bir veri ihlali yaşadığını duyurdu.",
    "gorsel": "https://imgrosetta.webtekno.com/file/704566/704566-640xauto.jpg"
-  },
-  {
-   "baslik": "Çin’in devasa AI veri merkezi yatırımı elektrik şebekesine takıldı",
-   "link": "https://www.donanimhaber.com/cin-in-dev-ai-veri-merkezi-yatirimi-elektrik-sebekesine-takildi--214628",
-   "kaynak": "DonanımHaber",
-   "dil": "tr",
-   "tarih": "2026-12-25T07:48:00+00:00",
-   "ozet": "Çin'in 34 GW'lık yapay zeka veri merkezi yatırımı, 300 GW'lık elektrik üretim kapasitesine rağmen trafo yetersizliği nedeniyle yavaşlıyor. 2027'de enerji darboğazı derinleşebilir.",
-   "gorsel": "https://www.donanimhaber.com/images/images/haber/214628/1200x675cin-in-dev-ai-veri-merkezi-yatirimi-elektrik-sebekesine-takildi.jpg"
-  },
-  {
-   "baslik": "Cloudflare, yapay zeka destekli siber saldırılarda rekor artış bildirdi",
-   "link": "https://www.donanimhaber.com/cloudflare-ai-destekli-siber-saldirilarda-rekor-artis-yasaniyor--214627",
-   "kaynak": "DonanımHaber",
-   "dil": "tr",
-   "tarih": "2026-12-25T07:01:15+00:00",
-   "ozet": "İnternet altyapısı ve güvenlik platformu Cloudflare, yapay zeka destekli siber saldırıların artmasıyla 1 Aralık'tan bu yana müdahale taleplerinin yüzde 3.000 yükseldiğini açıkladı.",
-   "gorsel": "https://www.donanimhaber.com/images/images/haber/214627/1200x675cloudflare-ai-destekli-siber-saldirilarda-rekor-artis-yasaniyor.jpg"
   },
   {
    "baslik": "Amazon, Tam 12 Tane Nükleer Reaktör Kuracak: İşte Sebebi",
