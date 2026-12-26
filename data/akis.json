@@ -1,6 +1,24 @@
 {
- "guncellendi": "2026-12-26T01:13:21+00:00",
+ "guncellendi": "2026-12-26T10:03:47+00:00",
  "haberler": [
+  {
+   "baslik": "Yapay zekânın nereden geldiğini anlamak isteyenler için Data Sapiens",
+   "link": "https://www.teknoblog.com/data-sapiens-atil-samancioglu-yapay-zeka-kitabi/",
+   "kaynak": "Teknoblog",
+   "dil": "tr",
+   "tarih": "2026-12-26T08:09:18+00:00",
+   "ozet": "Atıl Samancıoğlu’nun 2026’da Sahi Kitap etiketiyle yayımlanan kitabı, veri biliminin tarihinden günümüzün büyük dil modellerine uzanırken algoritmaların kararları ve adaleti nasıl etkilediğini tartışmaya açıyor. Yapay…",
+   "gorsel": ""
+  },
+  {
+   "baslik": "Figure, 400 insansı robotun aynı anda eğitildiği araştırma tesisi The Loop’u tanıttı [Video]",
+   "link": "https://www.log.com.tr/figure-400-insansi-robotun-ayni-anda-egitildigi-arastirma-tesisi-the-loopu-tanitti-video/",
+   "kaynak": "LOG",
+   "dil": "tr",
+   "tarih": "2026-12-26T07:05:17+00:00",
+   "ozet": "ABD merkezli insansı robot üreticisi Figure, yeni araştırma tesisi The Loop’ta yüzlerce robotu bir araya getirerek gerçek dünyadaki kullanım senaryolarına odaklanan pekiştirmeli öğrenme çalışmaları yapmaya başladı…",
+   "gorsel": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-26_10-01-05_77EEq-660x371.jpg"
+  },
   {
    "baslik": "Yazılı Pusulası denemeyi yapay zekayla puanlıyor",
    "link": "https://shiftdelete.net/yazili-pusulasi-denemeyi-yapay-zekayla-puanliyor",
@@ -126,24 +144,6 @@
    "tarih": "2026-12-25T07:01:15+00:00",
    "ozet": "İnternet altyapısı ve güvenlik platformu Cloudflare, yapay zeka destekli siber saldırıların artmasıyla 1 Aralık'tan bu yana müdahale taleplerinin yüzde 3.000 yükseldiğini açıkladı.",
    "gorsel": "https://www.donanimhaber.com/images/images/haber/214627/1200x675cloudflare-ai-destekli-siber-saldirilarda-rekor-artis-yasaniyor.jpg"
-  },
-  {
-   "baslik": "Anthropic pazar değerinde SpaceX’i geçti",
-   "link": "https://www.donanimhaber.com/anthropic-rekor-seviyelere-ulasti--214632",
-   "kaynak": "DonanımHaber",
-   "dil": "tr",
-   "tarih": "2026-12-24T19:45:00+00:00",
-   "ozet": "Geçen ay halka arz edilen yapay zekâ sektörünün yükselen yıldızı Anthropic, kısa süre içerisinde iki kat yükseliş göstererek SpaceX pazar değerini geride bıraktı.",
-   "gorsel": "https://www.donanimhaber.com/images/images/haber/214632/1200x675anthropic-rekor-seviyelere-ulasti.jpg"
-  },
-  {
-   "baslik": "Sam Altman, yapay zeka için devlet denetimi talep etti",
-   "link": "https://www.donanimhaber.com/sam-altman-yapay-zeka-icin-devlet-denetimi-talep-etti--214617",
-   "kaynak": "DonanımHaber",
-   "dil": "tr",
-   "tarih": "2026-12-24T16:57:00+00:00",
-   "ozet": "OpenAI CEO'su Sam Altman, felaketlere yol açabilecek yapay zeka sistemlerini denetlemek ve insan kontrolünü korumak amacıyla devlet denetiminin olması gerektiğini savundu.",
-   "gorsel": "https://www.donanimhaber.com/images/images/haber/214617/1200x675sam-altman-yapay-zeka-icin-devlet-denetimi-talep-etti.jpg"
   },
   {
    "baslik": "Amazon, Tam 12 Tane Nükleer Reaktör Kuracak: İşte Sebebi",
