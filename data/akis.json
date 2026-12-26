@@ -1,6 +1,15 @@
 {
- "guncellendi": "2026-12-25T18:44:16+00:00",
+ "guncellendi": "2026-12-26T01:13:21+00:00",
  "haberler": [
+  {
+   "baslik": "Yazılı Pusulası denemeyi yapay zekayla puanlıyor",
+   "link": "https://shiftdelete.net/yazili-pusulasi-denemeyi-yapay-zekayla-puanliyor",
+   "kaynak": "ShiftDelete",
+   "dil": "tr",
+   "tarih": "2026-12-25T19:46:49+00:00",
+   "ozet": "Öğrenci kağıtta çözdüğü denemenin fotoğrafını gönderiyor, Bilge adlı yapay zeka öğretmen her soruya ayrı puan veriyor. Uygulama ücretsiz, değerlendirme özelliği ise Premium abonelikte.",
+   "gorsel": "https://ares.shiftdelete.net/static/img/content/26-12/26/yazili-pusulasi-sinif-ders-kapak.jpg"
+  },
   {
    "baslik": "Claude şifre kaydetme özelliği beta olarak geldi",
    "link": "https://shiftdelete.net/claude-sifre-kaydetme-otomatik-giris",
@@ -9,15 +18,6 @@
    "tarih": "2026-12-25T18:18:34+00:00",
    "ozet": "Varsayılan ayarda her giriş geçiş anahtarıyla onaylanıyor. Beta özellik şimdilik yalnızca ABD'de Pro, Max ve Ultra planlarında açılıyor.",
    "gorsel": "https://ares.shiftdelete.net/static/img/content/26-12/25/claude-kayitli-giris-sifre-kapak.jpg"
-  },
-  {
-   "baslik": "Apple iPhone’da yapay zekâyla düzenlenen fotoğrafların kontrolünü kolaylaştırdı",
-   "link": "https://www.teknoblog.com/apple-intelligence-fotograf-yapay-zeka-kontrolu/",
-   "kaynak": "Teknoblog",
-   "dil": "tr",
-   "tarih": "2026-12-25T18:12:00+00:00",
-   "ozet": "Apple Intelligence ile düzenlenen fotoğrafların imzalı bilgilerini Apple’ın sitesinden kontrol edebilirsiniz. Fotoğraf tarayıcıdan dışarı çıkmıyor. Apple iPhone’da yapay zekâyla düzenlenen fotoğrafların kontrolünü…",
-   "gorsel": ""
   },
   {
    "baslik": "Yapay zeka modeli QR koduna sığdırıldı: Sadece 2,8 KB boyutunda",
