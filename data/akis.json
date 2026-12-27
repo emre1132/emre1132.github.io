@@ -1,6 +1,33 @@
 {
- "guncellendi": "2026-12-26T21:52:16+00:00",
+ "guncellendi": "2026-12-27T13:22:02+00:00",
  "haberler": [
+  {
+   "baslik": "Moore Threads yeni ekran kartını tanıtıyor: 50 kat daha hızlı RT",
+   "link": "https://www.donanimhaber.com/moore-threads-yeni-ekran-kartini-tanitiyor-50-kat-daha-hizli-rt--214702",
+   "kaynak": "DonanımHaber",
+   "dil": "tr",
+   "tarih": "2026-12-27T08:30:00+00:00",
+   "ozet": "Moore Threads, yeni nesil Lushan GPU'sunu 29 Aralık'ta tanıtacak. Şirket, ekran kartında 50 kat ışın izleme ve 64 kat yapay zekâ performansı artışı vadediyor.",
+   "gorsel": "https://www.donanimhaber.com/images/images/haber/214702/1200x675moore-threads-yeni-ekran-kartini-tanitiyor-50-kat-daha-hizli-rt.jpg"
+  },
+  {
+   "baslik": "GPT-6.3 Astra ile yeni gezegen adayı bulundu",
+   "link": "https://shiftdelete.net/gpt-6-3-astra-tic-38515255-gezegen-adayi",
+   "kaynak": "ShiftDelete",
+   "dil": "tr",
+   "tarih": "2026-12-27T05:02:43+00:00",
+   "ozet": "TIC 38515255 yıldızının çevresindeki aday, Dünya'nın yaklaşık 1,36 katı büyüklükte ve yaşanabilir bölgede. Bulgunun doğrulanması için Mart 2027'deki yeni geçiş bekleniyor.",
+   "gorsel": "https://ares.shiftdelete.net/static/img/content/26-12/27/toi-700-d-dunya-boyutunda-gezegen-kapak-2712.jpg"
+  },
+  {
+   "baslik": "PlayStation verileri yapay zekayı eğitebilecek",
+   "link": "https://shiftdelete.net/playstation-gizlilik-ilkesi-yapay-zeka-egitimi",
+   "kaynak": "ShiftDelete",
+   "dil": "tr",
+   "tarih": "2026-12-27T04:24:05+00:00",
+   "ozet": "Türkiye sayfasında da yer alan yeni madde, sesli mesajlardan oyun kayıtlarına uzanan geniş bir veri yelpazesini kapsıyor. Ayarlarda yapay zeka eğitimine özel bir kapatma düğmesi bulunmuyor.",
+   "gorsel": "https://ares.shiftdelete.net/static/img/content/26-12/27/playstation-dualsense-edge-pulse-elite-kapak-2712.jpg"
+  },
   {
    "baslik": "Samsung Galaxy Store'a yapay zeka destekli uygulama özeti geliyor",
    "link": "https://www.donanimhaber.com/samsung-galaxy-store-a-yapay-zeka-destekli-uygulama-ozeti-geliyor--214694",
@@ -47,33 +74,6 @@
    "gorsel": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-26_10-01-05_77EEq-660x371.jpg"
   },
   {
-   "baslik": "Yazılı Pusulası denemeyi yapay zekayla puanlıyor",
-   "link": "https://shiftdelete.net/yazili-pusulasi-denemeyi-yapay-zekayla-puanliyor",
-   "kaynak": "ShiftDelete",
-   "dil": "tr",
-   "tarih": "2026-12-25T19:46:49+00:00",
-   "ozet": "Öğrenci kağıtta çözdüğü denemenin fotoğrafını gönderiyor, Bilge adlı yapay zeka öğretmen her soruya ayrı puan veriyor. Uygulama ücretsiz, değerlendirme özelliği ise Premium abonelikte.",
-   "gorsel": "https://ares.shiftdelete.net/static/img/content/26-12/26/yazili-pusulasi-sinif-ders-kapak.jpg"
-  },
-  {
-   "baslik": "Claude şifre kaydetme özelliği beta olarak geldi",
-   "link": "https://shiftdelete.net/claude-sifre-kaydetme-otomatik-giris",
-   "kaynak": "ShiftDelete",
-   "dil": "tr",
-   "tarih": "2026-12-25T18:18:34+00:00",
-   "ozet": "Varsayılan ayarda her giriş geçiş anahtarıyla onaylanıyor. Beta özellik şimdilik yalnızca ABD'de Pro, Max ve Ultra planlarında açılıyor.",
-   "gorsel": "https://ares.shiftdelete.net/static/img/content/26-12/25/claude-kayitli-giris-sifre-kapak.jpg"
-  },
-  {
-   "baslik": "Yapay zeka modeli QR koduna sığdırıldı: Sadece 2,8 KB boyutunda",
-   "link": "https://www.donanimhaber.com/yapay-zeka-modeli-qr-koduna-sigdirildi-sadece-2-8-kb-boyutunda--214665",
-   "kaynak": "DonanımHaber",
-   "dil": "tr",
-   "tarih": "2026-12-25T16:07:00+00:00",
-   "ozet": "Nepal merkezli Ampixa Labs, yalnızca 2.795 bayt boyutundaki metinden sese modelini tek bir QR koduna sığdırdı. Model, herhangi bir indirme işlemine gerek kalmadan tarayıcı üzerinden çalışabiliyor.",
-   "gorsel": "https://www.donanimhaber.com/images/images/haber/214665/1200x675yapay-zeka-modeli-qr-koduna-sigdirildi-sadece-2-8-kb-boyutunda.jpg"
-  },
-  {
    "baslik": "Google, Antigravity kullanıcılarının Gemini kullanım limitlerini sıfırladı",
    "link": "https://webrazzi.com/2026/12/25/google-antigravity-kullanicilarinin-gemini-kullanim-limitlerini-sifirladi/",
    "kaynak": "Webrazzi",
@@ -81,15 +81,6 @@
    "tarih": "2026-12-25T14:30:00+00:00",
    "ozet": "Google, yapay zeka ajanlarıyla yazılım geliştirmeye imkan tanıyan Antigravity platformunun kullanıcılarına Noel sürprizi yaptı. Şirket, 24 Aralık'ta platformdaki Gemini modellerinin kullanım limitleri...",
    "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/antigravity-google-249.png"
-  },
-  {
-   "baslik": "Nvidia’nın yapay zeka çipleri \"hurda\" olarak gösterilip Çin'e sokuldu",
-   "link": "https://www.donanimhaber.com/nvidia-nin-ciplerinin-cin-e-nasil-kacirildigi-ortaya-cikti--214648",
-   "kaynak": "DonanımHaber",
-   "dil": "tr",
-   "tarih": "2026-12-25T14:06:00+00:00",
-   "ozet": "Nvidia'ın yapay zeka çiplerinin Çin'e nasıl ulaştırıldığı ortaya çıktı. Kaçakçıların ihracat kısıtlamalarını aşmak için çipleri “hurda” statüsünde gösterdiği bildirildi.",
-   "gorsel": "https://www.donanimhaber.com/images/images/haber/214648/1200x675nvidia-nin-ciplerinin-cin-e-nasil-kacirildigi-ortaya-cikti.jpg"
   },
   {
    "baslik": "Samsung Galaxy Store’a Yapay Zekâ Geliyor: Peki Ne İşe Yarayacak?",
@@ -173,15 +164,6 @@
    "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/openai-agent-wedding-642.png"
   },
   {
-   "baslik": "Sam Altman’dan ABD’ye Yapay Zekâ İçin Yeni Bir Kurum Kurma Çağrısı",
-   "link": "https://www.webtekno.com/sam-altman-abd-yapay-zeka-kurumu-cagrisi-h231152.html",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-24T09:47:02+00:00",
-   "ozet": "OpenAI CEO’su Sam Altman, ABD’nin en güçlü yapay zekâ modellerini denetleyecek bir federal kurum kurmasını istiyor.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/704405/704405-640xauto.jpg"
-  },
-  {
    "baslik": "Tesla'nın otonom aracı Cybercab ilk bireysel sahibine ulaştı",
    "link": "https://webrazzi.com/2026/12/24/tesla-nin-otonom-araci-cybercab-ilk-bireysel-sahibine-ulasti/",
    "kaynak": "Webrazzi",
@@ -198,15 +180,6 @@
    "tarih": "2026-12-24T08:15:00+00:00",
    "ozet": "Yapay zeka, siber saldırıların hızını ve yöntemlerini değiştirirken şirketlerin güvenlik açıklarını tespit etme ve bu açıklara müdahale etme ihtiyacı da artıyor. Geleneksel güvenlik taramalarının bu y...",
    "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/paloalto-kapak-745.png"
-  },
-  {
-   "baslik": "OpenAI, ‘Sanal Düğün’ Yapıp Kontrolden Çıkan Deneysel Yapay Zekâsını Yeniden Devreye Alıyor",
-   "link": "https://www.webtekno.com/openai-eim-1-sanal-dugun-yeniden-devrede-h231134.html",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-24T07:29:40+00:00",
-   "ozet": "OpenAI, deneysel yapay zekâ modeli EIM-1’i daha sıkı kısıtlamalarla yeniden şirket içi kullanıma açıyor. Deney sırasında yapay zekâ ajanları bir “sanal düğün” düzenlemişti. Ancak şirketin raporuna göre deneyin…",
-   "gorsel": "https://imgrosetta.webtekno.com/file/704372/704372-640xauto.jpg"
   },
   {
    "baslik": "OpenAI, ChatGPT ve Codex için Intel Mac desteğini 15 Ocak'ta sonlandıracak",
@@ -729,6 +702,13 @@
  ],
  "videolar": [
   {
+   "id": "JyI_ZH5Q-UM",
+   "baslik": "CHATGPT VE CLAUDE'A 5 FOTOĞRAFLA EMLAK VİDEOSU YAPTIRDIM | SONUÇLAR AŞIRI TUTARLI !",
+   "kanal": "Enes Özcan ile Yapay Zeka",
+   "tarih": "2026-12-27T08:21:36+00:00",
+   "ozet": "🎄 Higgsfield Christmas Plan’da %70’e varan indirim + 20.000 kredi 👉 https://higgsfield.ai/ab/wixyyh Reklam • Bu video Higgsfield sponsorluğunda hazırlandı. Diyelim ki bir emlak…"
+  },
+  {
    "id": "AwiA656A0zk",
    "baslik": "Yapay zeka süreyi neden abartıyor?",
    "kanal": "Umut İlhan ile Sonraki Adım",
@@ -930,13 +910,6 @@
    "kanal": "Evrim Ağacı",
    "tarih": "2026-12-20T06:00:01+00:00",
    "ozet": "Son yıllarda teknoloji dünyasında, özellikle de yapay zekâ ekosisteminde cidden aklın sınırlarını zorlayan bir çılgınlık yaşanıyor: Yapay zekayı besleyen veri merkezlerini Dünya…"
-  },
-  {
-   "id": "MlumSFyDY98",
-   "baslik": "CHATGPT'YE CANLI KAMERAYLA KONUŞMA ÖZELLİĞİ GELDİ..",
-   "kanal": "Enes Özcan ile Yapay Zeka",
-   "tarih": "2026-12-19T19:05:17+00:00",
-   "ozet": "Gizlimiz kalmadı.. Yapay zekâ asistanı artık bizi dinleyip insan gibi konuşmakla kalmıyor, kameradan gördüklerini de canlı canlı yorumluyor. Videoda barfiks yaparken hareketlerimi…"
   },
   {
    "id": "PeJQvqJFfvw",
