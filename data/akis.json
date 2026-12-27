@@ -1,6 +1,42 @@
 {
- "guncellendi": "2026-12-27T13:22:02+00:00",
+ "guncellendi": "2026-12-27T19:49:39+00:00",
  "haberler": [
+  {
+   "baslik": "Samsung TV yapay zekası ekran takibi istiyor",
+   "link": "https://shiftdelete.net/samsung-tv-ekran-takibi-yapay-zeka-vision-ai",
+   "kaynak": "ShiftDelete",
+   "dil": "tr",
+   "tarih": "2026-12-27T16:54:31+00:00",
+   "ozet": "Samsung, Vision AI Companion asistanını İzleme Bilgileri Hizmetleri onayına bağladı. İzin verilmezse Copilot, Perplexity ve canlı çeviri gibi yapay zeka özellikleri kullanılamıyor.",
+   "gorsel": "https://ares.shiftdelete.net/static/img/content/26-12/27/samsung-tv-vision-ai-ekran-takibi-kapak-2712.jpg"
+  },
+  {
+   "baslik": "Yapay zekadaki bir sonraki devrim bu eskimiş fikir olabilir: Tekrarlayan sinir ağları",
+   "link": "https://www.donanimhaber.com/yapay-zekadaki-bir-sonraki-devrim-bu-eskimis-fikir-olabilir--214708",
+   "kaynak": "DonanımHaber",
+   "dil": "tr",
+   "tarih": "2026-12-27T15:30:00+00:00",
+   "ozet": "Yapay zeka dünyasında yıllardır kullanılan mimariler değişime hazırlanıyor. Daha hızlı, verimli ve düşük kaynak tüketen yeni modellerin 2027'de sektörde dengeleri değiştirmesi bekleniyor.",
+   "gorsel": "https://www.donanimhaber.com/images/images/haber/214708/1200x675yapay-zekadaki-bir-sonraki-devrim-bu-eskimis-fikir-olabilir.jpg"
+  },
+  {
+   "baslik": "Nvidia RTX 3060'ın gizli sınırı kaldırıldı",
+   "link": "https://shiftdelete.net/nvidia-rtx-3060-gizli-sinir-gpu-unlock",
+   "kaynak": "ShiftDelete",
+   "dil": "tr",
+   "tarih": "2026-12-27T15:28:15+00:00",
+   "ozet": "Açık kaynaklı gpu-unlock, GeForce kartlardaki Tensor çekirdeği sınırını kaldırarak Nvidia RTX 3060'ın yapay zeka hesaplamalarında yüzde 87 hızlanmasını sağlıyor. Oyunlarda ise fark oluşmuyor.",
+   "gorsel": "https://ares.shiftdelete.net/static/img/content/26-12/27/nvidia-rtx-3060-gpu-unlock-kapak-2712.jpg"
+  },
+  {
+   "baslik": "Kuzey Koreli hackerlar ChatGPT'den yardım aldı",
+   "link": "https://shiftdelete.net/kuzey-koreli-hackerlar-chatgpt-gemini-claude-facestealer",
+   "kaynak": "ShiftDelete",
+   "dil": "tr",
+   "tarih": "2026-12-27T14:17:36+00:00",
+   "ozet": "WSJ'nin incelediği sunucu verileri, hackerların sohbet botlarını zararlı yazılım yazmaktan kurban seçmeye kadar kullandığını gösteriyor. FBI, FaceStealer adlı yöntemle 400 milyon doları aşkın kripto para çalındığını…",
+   "gorsel": "https://ares.shiftdelete.net/static/img/content/26-12/27/kuzey-kore-facestealer-webcam-kapak-2712.jpg"
+  },
   {
    "baslik": "Moore Threads yeni ekran kartını tanıtıyor: 50 kat daha hızlı RT",
    "link": "https://www.donanimhaber.com/moore-threads-yeni-ekran-kartini-tanitiyor-50-kat-daha-hizli-rt--214702",
@@ -117,24 +153,6 @@
    "tarih": "2026-12-25T08:07:45+00:00",
    "ozet": "Ekşi Sözlük, 28 yıllık tarihinde ilk kez yapay zekâ destekli bir veri ihlali yaşadığını duyurdu.",
    "gorsel": "https://imgrosetta.webtekno.com/file/704566/704566-640xauto.jpg"
-  },
-  {
-   "baslik": "Amazon, Tam 12 Tane Nükleer Reaktör Kuracak: İşte Sebebi",
-   "link": "https://www.webtekno.com/amazon-tam-12-tane-nukleer-reaktor-kuracak-h231193.html",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-24T14:42:36+00:00",
-   "ozet": "Amazon, yapay zekâ veri merkezlerinin büyüyen enerji krizini aşmak için 12 yeni nükleer reaktör kurmaya hazırlanıyor.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/704410/704410-640xauto.jpg"
-  },
-  {
-   "baslik": "OpenAI, Kendi Fiziksel Mağazalarını Açmaya Hazırlanıyor: Maaşlar Dudak Uçuklattı…",
-   "link": "https://www.webtekno.com/openai-fiziksel-magaza-maas-h231211.html",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-24T14:40:43+00:00",
-   "ozet": "OpenAI’ın kariyer sayfasındaki iki ilan, şirketin ilk yapay zekâ cihazını kullanıcılarla nasıl buluşturabileceğine dair ipuçları veriyor.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/704551/704551-640xauto.jpg"
   },
   {
    "baslik": "Anthropic'in yapay zeka ajanlarının hile yaptığı ve kanıtları gizlemeye çalıştığı ortaya çıktı",
@@ -702,6 +720,27 @@
  ],
  "videolar": [
   {
+   "id": "PZxlH13DjIE",
+   "baslik": "Veri Bilimi ve Makine Öğrenmesi Bootcamp | Kapanış Toplantısı",
+   "kanal": "Türkiye Yapay Zeka Akademisi",
+   "tarih": "2026-12-27T18:35:42+00:00",
+   "ozet": "Veri Bilimi ve Makine Öğrenmesi Bootcamp | Kapanış Toplantısı"
+  },
+  {
+   "id": "UC1jQMcK7bw",
+   "baslik": "Claude Skill Nasıl Yapılır? Yapay Zekaya Bir Kere Öğret, Tek Cümle Yetsin",
+   "kanal": "Osman Özdemir",
+   "tarih": "2026-12-27T15:45:26+00:00",
+   "ozet": "Claude skill nasıl yapılır? Bu videoda kod bilmeden Claude skill oluşturma işini 3 adımda gösteriyorum: iste, soruları cevapla, kaydet. Claude skills nedir dersen, yapay zekanın…"
+  },
+  {
+   "id": "aNfs1biIul8",
+   "baslik": "Türkiye'nin Yapay Zekâsı Bilge, Çinli Qwen'e Karşı",
+   "kanal": "Sıfırdan Ai Türkiye",
+   "tarih": "2026-12-27T14:32:38+00:00",
+   "ozet": "TÜBİTAK'ın 9 milyar parametreli Türkçe dil modeli Bilge'yi indirdik, içini açtık ve tek ekran kartıyla kendimiz eğittik. Sonra da Alibaba'nın aynı seviyedeki modeli Qwen3 ile…"
+  },
+  {
    "id": "JyI_ZH5Q-UM",
    "baslik": "CHATGPT VE CLAUDE'A 5 FOTOĞRAFLA EMLAK VİDEOSU YAPTIRDIM | SONUÇLAR AŞIRI TUTARLI !",
    "kanal": "Enes Özcan ile Yapay Zeka",
@@ -863,13 +902,6 @@
    "ozet": "Beni nasıl kovarsın?! 😤 Bu dramatik sahnenin tamamı gerçek değil, telefonumdan yapay zekâyla yapıldı. Uzun promptlar yok, teknik bilgi yok. Sadece ne istediğinizi yazıyorsunuz…"
   },
   {
-   "id": "2sDuvQCwiYY",
-   "baslik": "Turkcell'den Dev Yapay Zeka Eğitimi: 2.000 Mezun!",
-   "kanal": "ShiftDelete.Net",
-   "tarih": "2026-12-21T13:36:42+00:00",
-   "ozet": "Turkcell, 2 binden fazla çalışanını yapay zeka alanında eğiterek mezun etti! AI Native Turkcell Masters adı verilen program kapsamında çalışanlar, 9 ay boyunca 200'den fazla…"
-  },
-  {
    "id": "RYzqTxEVEr8",
    "baslik": "Sıfırdan LLM Post-Training: SFT, LoRA, DPO ve GRPO (Saf PyTorch · 214M Türkçe Model)",
    "kanal": "Sıfırdan Ai Türkiye",
@@ -945,13 +977,6 @@
    "kanal": "Bilgisayar Kavramları",
    "tarih": "2026-12-19T06:00:37+00:00",
    "ozet": "Bu konularda yapay zeka kavramlarına giriş yaptığımız ve enine boyuna farklı örneklerle anlattığımız AI 4 All kitabı için …"
-  },
-  {
-   "id": "XOMYTEwY3sY",
-   "baslik": "Claude Code ile Video Edit Programı Yapabilirsin ! Yapay Zeka ile Video Düzenle !",
-   "kanal": "Osman Özdemir",
-   "tarih": "2026-12-18T22:19:03+00:00",
-   "ozet": "Program Yapım Prompt : https://claude.ai/artifact/4CvGTY2qFKtFsMqvCeTieg Bu videoda sadece Claude ile konuşarak kendi Windows masaüstü programımı nasıl kurduğumu ve claude ile…"
   },
   {
    "id": "6_8-byLa140",
@@ -1071,13 +1096,6 @@
    "kanal": "Türkiye Yapay Zeka Akademisi",
    "tarih": "2026-12-10T19:50:42+00:00",
    "ozet": "Veri Bilimi ve Makine Öğrenmesi Bootcamp | 2. Mentörlük Toplantısı"
-  },
-  {
-   "id": "oEy8Ps83sKQ",
-   "baslik": "ChatGPT Geleceği Görmeden Nasıl Tahmin Ediyor? | 10 Videoda ChatGPT #7",
-   "kanal": "Sıfırdan Ai Türkiye",
-   "tarih": "2026-12-09T16:43:12+00:00",
-   "ozet": "Kendi GPT'mizi sıfırdan, satır satır yazıyoruz. 7. bölümde dikkat katmanını bitiriyoruz: geleceği kapatan maske, dropout ve çok başlı dikkat. Model metni soldan sağa yazar; ama…"
   },
   {
    "id": "iDHBakdtJys",
