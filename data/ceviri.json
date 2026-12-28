@@ -7,10 +7,6 @@
   "baslik": "Gemini Helium bugün kullanıma sunuldu, bir aylık Gemini 4 Hydrogen'ın yerini alıyor",
   "ozet": "Gemini Helium, daha az token kullanırken Hydrogen'ı geride bırakıyor."
  },
- "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/": {
-  "baslik": "Açık modeller bu yıl parladı: Bilmeniz gerekenler",
-  "ozet": "Uzmanlar, açık modellerin neden açık kaynaklı yazılımlarla tam olarak aynı şekilde işlemediğini açıklıyor."
- },
  "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/": {
   "baslik": "LG, 2027 monitörleri için 'yapay zekâ yardımcısı' yazılımını duyurdu",
   "ozet": "AIbyME sayesinde yeni monitörlerde bir sohbet botuna ayrılmış bir alan bulunabilecek."
@@ -66,10 +62,6 @@
  "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/": {
   "baslik": "Playground dünya genelinde daha fazla ülke ve dile açılıyor",
   "ozet": "Google Playground 30'dan fazla yeni ülkeye ve 40'tan fazla dile genişliyor. Kod yazmadan tarayıcı oyunları geliştirip paylaşın. Yeniliklere göz atın."
- },
- "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/": {
-  "baslik": "Google AI Ultra planınızı uygun kodlama ajanlarında deneyin",
-  "ozet": "Google AI Ultra planınızı Gemini 4 ile Amp, Vercel'in fx'i, Hermes Agent, omp, OpenClaw, OpenCode ve Pi'de kullanın."
  },
  "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/": {
   "baslik": "Biyotıp için EmbeddingGemma tanıtıldı",
