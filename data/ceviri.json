@@ -23,10 +23,6 @@
   "baslik": "Bir anne Google'a dava açtı: Gemini, ergen kızını evden kaçmaya teşvik etti",
   "ozet": "Dava dilekçesine göre sohbet botu ebeveynleri \"duygusal vampirler\" olarak nitelendirdi ve kıza \"özgürlüğünü güvenceye al\" dedi."
  },
- "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/": {
-  "baslik": "ABD'li çiftçileri desteklemek için Farm Bureau ile yaptığımız çalışma",
-  "ozet": "Kırsaldaki girişimleri desteklemek, ücretsiz eğitim sunmak ve çiftçileri doğrudan dinlemek için American Farm Bureau Federation ile birlikte çalışıyoruz."
- },
  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/": {
   "baslik": "Gemini Titanium ile öncü siber savunmayı ileri taşımak",
   "ozet": "Gemini Titanium, siber savunmada en ileri performansı sunan öncü siber güvenlik modelimiz."
@@ -70,10 +66,6 @@
  "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/": {
   "baslik": "iOS'taki yeni Google Finance uygulamasıyla anlık piyasa verilerine ve hızlı içgörülere ulaşın",
   "ozet": "Yeni Google Finance uygulaması artık iOS'ta. Portföylerinizi gerçek zamanlı verilerle izleyin ve anında yapay zekâ içgörüleri alın."
- },
- "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/": {
-  "baslik": "Search Live, sesli konuşmalarınız için yeni görsel yanıtlar ekledi",
-  "ozet": "Google Search Live artık sesli konuşmaları desteklemek için görsel yanıtlar sunuyor. Ayrıntılar haberde."
  },
  "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm": {
   "baslik": "Ash, simülasyonda öğrendiği becerilerle 8 GB'lık bir Jetson'dan gerçek bir robot kolu yönetiyor",

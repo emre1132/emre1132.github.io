@@ -1,6 +1,42 @@
 {
- "guncellendi": "2026-12-29T17:18:07+00:00",
+ "guncellendi": "2026-12-29T23:42:01+00:00",
  "haberler": [
+  {
+   "baslik": "Google için felaket olabilir: Gemini 4 modellerinin kaynak kodları çalındı",
+   "link": "https://www.donanimhaber.com/google-iki-gemini-4-modelinin-kaynak-kodlari-calindigini-duyurdu--214824",
+   "kaynak": "DonanımHaber",
+   "dil": "tr",
+   "tarih": "2026-12-29T21:40:00+00:00",
+   "ozet": "Google'ın iki yeni yapay zeka modeli Gemini 4 Hydrogen ve Carbon'a ait kaynak kodları bir siber saldırıyla çalındı. Şirket, olayı doğrularken henüz tüm detayları açıklamadı.",
+   "gorsel": "https://www.donanimhaber.com/images/images/haber/214824/1200x675google-iki-gemini-4-modelinin-kaynak-kodlari-calindigini-duyurdu.jpg"
+  },
+  {
+   "baslik": "Meta'nın Muse Network'ü, farklı kullanıcıların yapay zekâ ajanlarını birbirine bağlıyor",
+   "link": "https://www.donanimhaber.com/meta-nin-yapay-zek-asistanlari-artik-birlikte-calisabiliyor--214808",
+   "kaynak": "DonanımHaber",
+   "dil": "tr",
+   "tarih": "2026-12-29T19:34:00+00:00",
+   "ozet": "Meta'nın yeni sistemi, farklı kullanıcıların yapay zekâ ajanlarını birbirine bağlıyor. Böylece asistanlar takvimleri karşılaştırıp ortak planlar yapabiliyor ve günlük işleri üstlenebiliyor.",
+   "gorsel": "https://www.donanimhaber.com/images/images/haber/214808/1200x675meta-nin-yapay-zek-asistanlari-artik-birlikte-calisabiliyor.jpg"
+  },
+  {
+   "baslik": "Dans edip şarkı söyleyebilen “android” robot NORA tanıtıldı",
+   "link": "https://www.donanimhaber.com/dans-edip-sarki-soyleyebilen-android-robot-nora-tanitildi--214812",
+   "kaynak": "DonanımHaber",
+   "dil": "tr",
+   "tarih": "2026-12-29T18:35:00+00:00",
+   "ozet": "AgiBot, bale yapabilen, şarkı söyleyen ve insanlarla etkileşim kurabilen android robotu NORA'yı tanıttı. Robot, gerçekçi yüz ifadeleri ve gelişmiş hareket kabiliyetiyle öne çıkıyor.",
+   "gorsel": "https://www.donanimhaber.com/images/images/haber/214812/1200x675dans-edip-sarki-soyleyebilen-android-robot-nora-tanitildi.jpg"
+  },
+  {
+   "baslik": "GPS'e ihtiyaç duymadan konumunu bulabilen robot geliştirildi",
+   "link": "https://www.donanimhaber.com/gps-e-ihtiyac-duymadan-konumunu-bulabilen-robot-gelistirildi--214814",
+   "kaynak": "DonanımHaber",
+   "dil": "tr",
+   "tarih": "2026-12-29T18:13:00+00:00",
+   "ozet": "MIT araştırmacıları, robotların uydu bağlantısına ihtiyaç duymadan coğrafi konumlarını belirlemesini sağlayan Meridian sistemini geliştirdi. Peki sistem nasıl çalışıyor?",
+   "gorsel": "https://www.donanimhaber.com/images/images/haber/214814/1200x675gps-e-ihtiyac-duymadan-konumunu-bulabilen-robot-gelistirildi.jpg"
+  },
   {
    "baslik": "Gemini'ye internetsiz sohbet özelliği gelebilir",
    "link": "https://shiftdelete.net/gemini-internet-olmadan-cevrimdisi-sohbet-gemma-4",
@@ -8,7 +44,7 @@
    "dil": "tr",
    "tarih": "2026-12-29T17:12:14+00:00",
    "ozet": "Google uygulamasının kodlarında Gemini için çevrimdışı sohbet seçeneği bulundu. Telefona indirilen yaklaşık 2,6 GB'lık Gemma 4 modeli, internet yokken de yanıt üretebilir.",
-   "gorsel": "https://ares.shiftdelete.net/static/img/content/26-12/29/gemma-4-telefonda-cihaz-ici-yapay-zeka-kapak-2912.jpg"
+   "gorsel": "https://ares.shiftdelete.net/static/img/content/26-12/19/gemini-google-mesajlar-kapak-1912.jpg"
   },
   {
    "baslik": "Stanford araştırmacısı, Claude'u bilimsel araştırma verilerini silmekle suçluyor",
@@ -182,33 +218,6 @@
    "gorsel": "https://www.donanimhaber.com/images/images/haber/214774/1200x675anthropic-muhendisi-yapay-zekanin-insan-oldurme-yetkisini-savundu.jpg"
   },
   {
-   "baslik": "Claude Code'da effort ayarı limiti uzatıyor",
-   "link": "https://shiftdelete.net/claude-code-effort-ayari-kullanim-limiti",
-   "kaynak": "ShiftDelete",
-   "dil": "tr",
-   "tarih": "2026-12-28T20:50:29+00:00",
-   "ozet": "Kolay işlerde düşünme seviyesini low yapmak, bir kullanıcının testinde Opus 5.6 ile yaklaşık yüzde 20, Sonnet 5.6 ile yüzde 26 daha fazla kullanım sağladı.",
-   "gorsel": "https://ares.shiftdelete.net/static/img/content/26-12/28/claude-code-efor-ayari-kapak-2812.jpg"
-  },
-  {
-   "baslik": "Codex ile iPhone'dan iPhone uygulaması yapılıyor",
-   "link": "https://shiftdelete.net/codex-cloud-iphone-uygulamasi-onizleme",
-   "kaynak": "ShiftDelete",
-   "dil": "tr",
-   "tarih": "2026-12-28T20:15:52+00:00",
-   "ozet": "OpenAI, Codex Cloud'a iPhone ve iPad uygulamaları için canlı önizleme ekledi. Xcode kurmadan uygulamayı sohbetin yanında deneyebilir, değişiklikleri telefondan da isteyebilirsiniz.",
-   "gorsel": "https://ares.shiftdelete.net/static/img/content/26-12/28/codex-app-resmi-kapak-2812.jpg"
-  },
-  {
-   "baslik": "ChatGPT'ye yerleşik Spotify çalar gelebilir",
-   "link": "https://shiftdelete.net/chatgpt-spotify-calar-tam-sarki",
-   "kaynak": "ShiftDelete",
-   "dil": "tr",
-   "tarih": "2026-12-28T20:13:29+00:00",
-   "ozet": "Ortaya çıkan ekran görüntüsüne göre Spotify hesabını bağlayan kullanıcılar şarkıları uygulama değiştirmeden tam dinleyebilir. Beğenilen Şarkılar da sohbetten yönetilebilir.",
-   "gorsel": "https://ares.shiftdelete.net/static/img/content/26-12/28/kablosuz-kulaklik-muzik-temsili-kapak-2812.jpg"
-  },
-  {
    "baslik": "Nvidia, öncü yapay zeka modellerinde de liderlik hedefliyor",
    "link": "https://www.donanimhaber.com/nvidia-oncu-yapay-zeka-modellerinde-de-liderlik-hedefliyor--214769",
    "kaynak": "DonanımHaber",
@@ -216,33 +225,6 @@
    "tarih": "2026-12-28T19:32:00+00:00",
    "ozet": "Nvidia CEO'su Jensen Huang, şirketin fiziksel yapay zekâdan robotik teknolojilerine kadar farklı alanlarda öncü modeller geliştireceğini açıkladı. Şirket ayrıca AI çiplerini kiralamayı planlıyor.",
    "gorsel": "https://www.donanimhaber.com/images/images/haber/214769/1200x675nvidia-oncu-yapay-zeka-modellerinde-de-liderlik-hedefliyor.jpg"
-  },
-  {
-   "baslik": "Gemini kullanım kuralları 5 Ocak'ta değişiyor",
-   "link": "https://shiftdelete.net/gemini-kullanim-kurallari-degisiyor",
-   "kaynak": "ShiftDelete",
-   "dil": "tr",
-   "tarih": "2026-12-28T19:18:18+00:00",
-   "ozet": "Google'ın yeni yapay zeka politikası, üretilen içeriğin kaynağını yanlış tanıtmayı aldatma amacı aranmadan yasaklıyor. İhlal edenlerin Google hizmetlerine erişimi de kesilebilecek.",
-   "gorsel": "https://ares.shiftdelete.net/static/img/content/26-12/28/google-bay-view-kampusu-temsili-kapak-2812.jpg"
-  },
-  {
-   "baslik": "Microsoft CEO'su Nadella, yapay zekanın insanlığa fayda sağlayacağından emin değil",
-   "link": "https://www.donanimhaber.com/nadella-yapay-zekanin-insanliga-fayda-saglayacagindan-emin-degil--214764",
-   "kaynak": "DonanımHaber",
-   "dil": "tr",
-   "tarih": "2026-12-28T17:20:00+00:00",
-   "ozet": "Microsoft CEO'su Satya Nadella, yapay zekanın insanlığa gerçekten fayda sağlayıp sağlamayacağını sorgulayarak teknolojik ilerlemenin tek başına yeterli olmadığını vurguladı.",
-   "gorsel": "https://www.donanimhaber.com/images/images/haber/214764/1200x675nadella-yapay-zekanin-insanliga-fayda-saglayacagindan-emin-degil.jpg"
-  },
-  {
-   "baslik": "Meizu AI Cube ortaya çıktı: Akıllı telefona alternatif yapay zeka cihazı",
-   "link": "https://www.donanimhaber.com/meizu-ai-cube-geliyor-4-inc-ekranli-yapay-zeka-cihazi--214770",
-   "kaynak": "DonanımHaber",
-   "dil": "tr",
-   "tarih": "2026-12-28T16:14:00+00:00",
-   "ozet": "Meizu, 4 inç kare ekranı ve 99 gram ağırlığıyla dikkat çeken AI Cube modelini 6 Ocak'ta tanıtmaya hazırlanıyor. Flyme AIOS işletim sistemiyle çalışan cihaz için Çin'de rezervasyonlar başladı.",
-   "gorsel": "https://www.donanimhaber.com/images/images/haber/214770/1200x675meizu-ai-cube-geliyor-4-inc-ekranli-yapay-zeka-cihazi.jpg"
   },
   {
    "baslik": "Google, Gemini Modellerinin Şifre Kırmasını Önleyecek Güvenlik Kalkanını Duyurdu",
@@ -780,31 +762,23 @@
    "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/playgroundbanner.max-600x600.format-webp.webp",
    "orijinal": "Playground is expanding to more countries and languages around the world.",
    "ceviri": true
-  },
-  {
-   "baslik": "Search Live, sesli konuşmalarınız için yeni görsel yanıtlar ekledi",
-   "link": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-   "kaynak": "Google Blog",
-   "dil": "en",
-   "tarih": "2026-12-10T17:00:00+00:00",
-   "ozet": "Google Search Live artık sesli konuşmaları desteklemek için görsel yanıtlar sunuyor. Ayrıntılar haberde.",
-   "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-600x600.format-webp.webp",
-   "orijinal": "Search Live adds new visual responses for your voice conversations.",
-   "ceviri": true
-  },
-  {
-   "baslik": "ABD'li çiftçileri desteklemek için Farm Bureau ile yaptığımız çalışma",
-   "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
-   "kaynak": "Google Blog",
-   "dil": "en",
-   "tarih": "2026-12-10T16:00:00+00:00",
-   "ozet": "Kırsaldaki girişimleri desteklemek, ücretsiz eğitim sunmak ve çiftçileri doğrudan dinlemek için American Farm Bureau Federation ile birlikte çalışıyoruz.",
-   "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Indiana_Geo.max-600x600.format-webp.webp",
-   "orijinal": "Our work with the Farm Bureau to support U.S. farmers",
-   "ceviri": true
   }
  ],
  "videolar": [
+  {
+   "id": "iniDO7DmRUU",
+   "baslik": "Yapay zeka videolarında para kazanma açma taktiği #yapayzeka #claude #osmanözdemir",
+   "kanal": "Osman Özdemir",
+   "tarih": "2026-12-29T22:37:45+00:00",
+   "ozet": "Osman Özdemir kanalında yapay zekayı sade bir dille anlatıyorum: ChatGPT, Gemini, Claude ve Claude Code nasıl kullanılır, yeni çıkan yapay zeka araçları ne işe yarar, hangisi…"
+  },
+  {
+   "id": "4n2bW44BHBM",
+   "baslik": "RAGStation: MCP ile Ajan Entegrasyonu Seçili Belgelerde Arama OCR ile Metin Çıkarımı 5 VT Desteği",
+   "kanal": "Murat Karakaya Akademi",
+   "tarih": "2026-12-29T18:40:22+00:00",
+   "ozet": "Kanalımıza destek olmak ve tüm ayrıcalıklardan yararlanmak için Kanala Katılınız / Üye Olunuz: https://www.youtube.com/channel/UCrCxCxTFL2ytaDrDYrN4_eA/join Colab Notebook linki…"
+  },
   {
    "id": "w0FI78W6Zl8",
    "baslik": "Claude 5 6 mı Gemini 4 Neon mu Aynı Kafeyi Verdim",
@@ -1037,13 +1011,6 @@
    "ozet": "Geçen 2 saatlik videoda sıfırdan kurduğumuz temel dil modelinin ardından verdiğimiz sözü tutuyoruz: bu kesintisiz teknik incelemede, hiçbir hazır post-training kütüphanesi…"
   },
   {
-   "id": "Z-Z29H_CPCk",
-   "baslik": "ChatGPT 6.3 Astra ile Oyun Geliştirme | Yapay Zeka ile #yapayzeka #osmanözdemir #chatgpt",
-   "kanal": "Osman Özdemir",
-   "tarih": "2026-12-20T10:16:12+00:00",
-   "ozet": "Chatgpt astra ile oyun geliştirme artık kolaylaşıyor.Osman Özdemir kanalında yapay zekayı sade bir dille anlatıyorum: ChatGPT, Gemini, Claude ve Claude Code nasıl kullanılır, yeni…"
-  },
-  {
    "id": "2DhDP1Sfqdc",
    "baslik": "Canlı: Yapay Zeka'lara Bulaşan Virüs, İmha Edilen Kitaplar ve Okunmayan Şifre Makalesi",
    "kanal": "Bilgisayar Kavramları",
@@ -1217,13 +1184,6 @@
    "kanal": "Tarık Buğra Yeter",
    "tarih": "2026-12-08T20:16:49+00:00",
    "ozet": "Türkiye'de dil modelleri geliştiriliyor; peki neden ChatGPT ya da Claude seviyesinde bir model çıkaramıyoruz? Maliyet, işlem gücü, yetenek ve veri. Rakamlar tahminidir. AI Gündem…"
-  },
-  {
-   "id": "LoHG781ac1o",
-   "baslik": "Bağlam penceresi nedir? Model ne kadar metni görebilir? | LLM 101 #8",
-   "kanal": "Tarık Buğra Yeter",
-   "tarih": "2026-12-08T20:16:30+00:00",
-   "ozet": "Bağlam penceresi, modelin tek seferde görebildiği metnin sınırıdır. Pencere dolunca ne olur, büyük pencere neden her sorunu çözmez ve pratikte ne yapmalı? LLM 101 #8 · Önceki…"
   }
  ]
 }
