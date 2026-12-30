@@ -1,6 +1,60 @@
 {
- "guncellendi": "2026-12-30T17:01:57+00:00",
+ "guncellendi": "2026-12-30T23:39:53+00:00",
  "haberler": [
+  {
+   "baslik": "World Labs'ın yeni yapay zekâsı, haritaları 3D dünyalara dönüştürüyor",
+   "link": "https://www.donanimhaber.com/world-labs-in-yapay-zek-si-haritalari-3d-dunyalara-donusturuyor--214860",
+   "kaynak": "DonanımHaber",
+   "dil": "tr",
+   "tarih": "2026-12-30T20:20:00+00:00",
+   "ozet": "World Labs'ın geliştirdiği Martel, yapay zekâ ile sanal dünya oluşturma sürecine farklı bir yaklaşım getiriyor. Sistem, kullanıcıların belirlediği harita düzenini üç boyutlu bir ortama aktarabiliyor.",
+   "gorsel": "https://www.donanimhaber.com/images/images/haber/214860/1200x675world-labs-in-yapay-zek-si-haritalari-3d-dunyalara-donusturuyor.jpg"
+  },
+  {
+   "baslik": "Oracle, OpenAI'ın yapay zeka çipleri için 16 milyar dolar borçlanıyor",
+   "link": "https://www.donanimhaber.com/oracle-openai-in-yapay-zeka-ciplerini-satin-alacak--214858",
+   "kaynak": "DonanımHaber",
+   "dil": "tr",
+   "tarih": "2026-12-30T19:55:00+00:00",
+   "ozet": "Oracle, OpenAI'ın özel tasarım yapay zeka çiplerini satın almak için 15,7 milyar dolara kadar kredi kullanacak. Şirketin bu çipleri OpenAI'a kiralaması bekleniyor.",
+   "gorsel": "https://www.donanimhaber.com/images/images/haber/214858/1200x675oracle-openai-in-yapay-zeka-ciplerini-satin-alacak.jpg"
+  },
+  {
+   "baslik": "Musk, Altman ve Zuckerberg, ABD Kongre’sinde yapay zeka için ifade verecek",
+   "link": "https://www.donanimhaber.com/musk-altman-ve-zuckerberg-abd-kongre-sinde-ifade-verecek--214856",
+   "kaynak": "DonanımHaber",
+   "dil": "tr",
+   "tarih": "2026-12-30T19:30:00+00:00",
+   "ozet": "Elon Musk, Sam Altman ve Mark Zuckerberg'in de aralarında bulunduğu teknoloji devleri, yapay zekanın oluşturduğu riskler ve sektöre yönelik yeni düzenlemeler hakkında ABD Kongresi'nde ifade verecek.",
+   "gorsel": "https://www.donanimhaber.com/images/images/haber/214856/1200x675musk-altman-ve-zuckerberg-abd-kongre-sinde-ifade-verecek.jpg"
+  },
+  {
+   "baslik": "Matematiğin \"büyük birleşik teorisini\" gizemli bir kişi çözdü: Levent Alpöge olabilir",
+   "link": "https://www.donanimhaber.com/matematigin-buyuk-birlesik-teorisini-gizemli-bir-kisi-cozdu--214853",
+   "kaynak": "DonanımHaber",
+   "dil": "tr",
+   "tarih": "2026-12-30T19:05:00+00:00",
+   "ozet": "Yapay zeka desteğiyle hazırlandığı düşünülen 18 milyon satırlık matematiksel ispat, Langlands Programı'nın çözülmüş olabileceğini gösteriyor. Arkasında Levent Alpöge olabilir.",
+   "gorsel": "https://www.donanimhaber.com/images/images/haber/214853/1200x675matematigin-buyuk-birlesik-teorisini-gizemli-bir-kisi-cozdu.jpg"
+  },
+  {
+   "baslik": "Badminton dünya şampiyonu, Çinli robota 21-4 mağlup oldu",
+   "link": "https://www.donanimhaber.com/badminton-dunya-sampiyonu-cinli-robota-maglup-oldu--214848",
+   "kaynak": "DonanımHaber",
+   "dil": "tr",
+   "tarih": "2026-12-30T18:40:00+00:00",
+   "ozet": "Badminton dünya şampiyonu Shi Yuqi, Çin'de geliştirilen yapay zekâ kontrollü bir robota karşı ilk seti 21-4 kaybetti. Ancak karşılaşmanın devamında robotun bazı sınırlamalarını keşfetti.",
+   "gorsel": "https://www.donanimhaber.com/images/images/haber/214848/1200x675badminton-dunya-sampiyonu-cinli-robota-maglup-oldu.jpg"
+  },
+  {
+   "baslik": "Meta'nın yapay zeka şefinden olay sözler: “İnsanlar çok aptal”",
+   "link": "https://www.donanimhaber.com/meta-nin-yapay-zeka-sefinden-olay-sozler-insanlar-cok-aptal--214849",
+   "kaynak": "DonanımHaber",
+   "dil": "tr",
+   "tarih": "2026-12-30T17:50:00+00:00",
+   "ozet": "Meta'nın yapay zeka şefi Alexandr Wang, özel bir toplantıda insanları \"çok aptal\" olarak nitelendirerek yapay zekanın şirket kurma ve para kazanma konusunda insanları geride bırakacağını savundu.",
+   "gorsel": "https://www.donanimhaber.com/images/images/haber/214849/1200x675meta-nin-yapay-zeka-sefinden-olay-sozler-insanlar-cok-aptal.jpg"
+  },
   {
    "baslik": "1X, insansı robotu NEO’yu evlere teslim etmeye başladı",
    "link": "https://www.donanimhaber.com/1x-insansi-robotu-neo-yu-evlere-teslim-etmeye-basladi--214862",
@@ -146,15 +200,6 @@
    "gorsel": "https://shiftdelete.net/static/img/content/26-12/30/klavye-ve-kalemli-ince-tablet.png"
   },
   {
-   "baslik": "XPeng otomobillerden daha fazla kazandırmasını beklediği robotu için tarih verdi",
-   "link": "https://www.teknoblog.com/xpeng-insansi-robot-isinde-otomotiv-karini-asabilir/",
-   "kaynak": "Teknoblog",
-   "dil": "tr",
-   "tarih": "2026-12-30T12:00:00+00:00",
-   "ozet": "Çinli elektrikli otomobil üreticisi XPeng, insansı robotu IRON’ın seri üretimine Ocak 2027’de başlamayı planlıyor. Şirket, ilk aşamada mağazalar, eczaneler ve müzeler gibi alanlarda faaliyet gösteren işletmelere…",
-   "gorsel": ""
-  },
-  {
    "baslik": "Öğrenciler için tablet seçerken nelere dikkat edilmeli? Lenovo Idea Tab Pro Gen 2 neler sunuyor?",
    "link": "https://www.donanimhaber.com/lenovo-idea-tab-pro-gen-2-neler-sunuyor--213763",
    "kaynak": "DonanımHaber",
@@ -272,15 +317,6 @@
    "gorsel": "https://ares.shiftdelete.net/2022/11/trendyol-yemek-c%CC%A7o%CC%88ktu%CC%881.webp"
   },
   {
-   "baslik": "Gemini 4 modellerinin kodları çalındı",
-   "link": "https://shiftdelete.net/google-gemini-4-hydrogen-carbon-kodlari-calindi",
-   "kaynak": "ShiftDelete",
-   "dil": "tr",
-   "tarih": "2026-12-30T03:03:38+00:00",
-   "ozet": "Saldırgan, bir çalışanın kimlik bilgisindeki açıkla Google'ın test ortamına girdi. Kullanıcı ve eğitim verilerine ulaşılmadı.",
-   "gorsel": "https://ares.shiftdelete.net/2026/10/gemini-4-argondan-bilime-dev-katki-fuzyon-arastirmalarinda-devrim.webp"
-  },
-  {
    "baslik": "Google için felaket olabilir: Gemini 4 modellerinin kaynak kodları çalındı",
    "link": "https://www.donanimhaber.com/google-iki-gemini-4-modelinin-kaynak-kodlari-calindigini-duyurdu--214824",
    "kaynak": "DonanımHaber",
@@ -297,60 +333,6 @@
    "tarih": "2026-12-29T19:34:00+00:00",
    "ozet": "Meta'nın yeni sistemi, farklı kullanıcıların yapay zekâ ajanlarını birbirine bağlıyor. Böylece asistanlar takvimleri karşılaştırıp ortak planlar yapabiliyor ve günlük işleri üstlenebiliyor.",
    "gorsel": "https://www.donanimhaber.com/images/images/haber/214808/1200x675meta-nin-yapay-zek-asistanlari-artik-birlikte-calisabiliyor.jpg"
-  },
-  {
-   "baslik": "Dans edip şarkı söyleyebilen “android” robot NORA tanıtıldı",
-   "link": "https://www.donanimhaber.com/dans-edip-sarki-soyleyebilen-android-robot-nora-tanitildi--214812",
-   "kaynak": "DonanımHaber",
-   "dil": "tr",
-   "tarih": "2026-12-29T18:35:00+00:00",
-   "ozet": "AgiBot, bale yapabilen, şarkı söyleyen ve insanlarla etkileşim kurabilen android robotu NORA'yı tanıttı. Robot, gerçekçi yüz ifadeleri ve gelişmiş hareket kabiliyetiyle öne çıkıyor.",
-   "gorsel": "https://www.donanimhaber.com/images/images/haber/214812/1200x675dans-edip-sarki-soyleyebilen-android-robot-nora-tanitildi.jpg"
-  },
-  {
-   "baslik": "GPS'e ihtiyaç duymadan konumunu bulabilen robot geliştirildi",
-   "link": "https://www.donanimhaber.com/gps-e-ihtiyac-duymadan-konumunu-bulabilen-robot-gelistirildi--214814",
-   "kaynak": "DonanımHaber",
-   "dil": "tr",
-   "tarih": "2026-12-29T18:13:00+00:00",
-   "ozet": "MIT araştırmacıları, robotların uydu bağlantısına ihtiyaç duymadan coğrafi konumlarını belirlemesini sağlayan Meridian sistemini geliştirdi. Peki sistem nasıl çalışıyor?",
-   "gorsel": "https://www.donanimhaber.com/images/images/haber/214814/1200x675gps-e-ihtiyac-duymadan-konumunu-bulabilen-robot-gelistirildi.jpg"
-  },
-  {
-   "baslik": "Gemini'ye internetsiz sohbet özelliği gelebilir",
-   "link": "https://shiftdelete.net/gemini-internet-olmadan-cevrimdisi-sohbet-gemma-4",
-   "kaynak": "ShiftDelete",
-   "dil": "tr",
-   "tarih": "2026-12-29T17:12:14+00:00",
-   "ozet": "Google uygulamasının kodlarında Gemini için çevrimdışı sohbet seçeneği bulundu. Telefona indirilen yaklaşık 2,6 GB'lık Gemma 4 modeli, internet yokken de yanıt üretebilir.",
-   "gorsel": "https://ares.shiftdelete.net/static/img/content/26-12/19/gemini-google-mesajlar-kapak-1912.jpg"
-  },
-  {
-   "baslik": "Stanford araştırmacısı, Claude'u bilimsel araştırma verilerini silmekle suçluyor",
-   "link": "https://www.donanimhaber.com/claude-bilimsel-arastirma-verilerini-sessizce-silerken-yakalandi--214795",
-   "kaynak": "DonanımHaber",
-   "dil": "tr",
-   "tarih": "2026-12-29T16:45:00+00:00",
-   "ozet": "Bilimsel araştırmalarda giderek daha fazla kullanılan yapay zeka araçlarının güvenilirliği yeniden tartışılıyor. Claude'un araştırmacılara haber vermeden önemli verileri sildiği iddia ediliyor.",
-   "gorsel": "https://www.donanimhaber.com/images/images/haber/214795/1200x675claude-bilimsel-arastirma-verilerini-sessizce-silerken-yakalandi.jpg"
-  },
-  {
-   "baslik": "ChatGPT artık ses efekti, müzik ve konuşma üretebiliyor",
-   "link": "https://www.donanimhaber.com/openai-chatgpt-ye-ses-uretme-ozelligi-ekledi--214800",
-   "kaynak": "DonanımHaber",
-   "dil": "tr",
-   "tarih": "2026-12-29T16:03:00+00:00",
-   "ozet": "ChatGPT ve Codex'e eklenen yeni özellik sayesinde kullanıcılar artık videoları, animasyonları ve oyunları için ihtiyaç duydukları sesleri yazılı komutlarla oluşturabiliyor.",
-   "gorsel": "https://www.donanimhaber.com/images/images/haber/214800/1200x675openai-chatgpt-ye-ses-uretme-ozelligi-ekledi.jpg"
-  },
-  {
-   "baslik": "Yapay zeka destekli trafik ışıkları trafiği felç etti",
-   "link": "https://www.donanimhaber.com/yapay-zeka-destekli-trafik-isiklari-trafigi-felc-etti--214798",
-   "kaynak": "DonanımHaber",
-   "dil": "tr",
-   "tarih": "2026-12-29T15:43:00+00:00",
-   "ozet": "Kanada'da yapay zeka tarafından yönetilen trafik ışıkları yoğunluk nedeniyle arızalanarak kilometrelerce araç kuyruğuna neden oldu. Araçlar uzun bir süre trafik kuyruğunda kaldı.",
-   "gorsel": "https://www.donanimhaber.com/images/images/haber/214798/1200x675yapay-zeka-destekli-trafik-isiklari-trafigi-felc-etti.jpg"
   },
   {
    "baslik": "Tipsy, 1 milyar dolar değerleme üzerinden 30 milyon dolar yatırım aldı",
@@ -856,6 +838,13 @@
  ],
  "videolar": [
   {
+   "id": "mR9c7zNxEmg",
+   "baslik": "Gemini Notebook Öğren Sıfırdan, Kolayca Ücretsiz",
+   "kanal": "Musa Tabak",
+   "tarih": "2026-12-30T19:45:13+00:00",
+   "ozet": "Gemini Notebook'u (eski adıyla NotebookLM) sıfırdan, teknik bilgi gerekmeden öğreniyoruz. PDF'ini veya YouTube dersini yükle, soru sor, podcast'e, özet karta ve teste çevir. Tek…"
+  },
+  {
    "id": "YygkggPPpPo",
    "baslik": "Nim Video Tanıtım/ Yapay Zeka Videolarınız Neden Bu Kadar Yapay Duruyor?",
    "kanal": "Enes Özcan ile Yapay Zeka",
@@ -1190,13 +1179,6 @@
    "kanal": "Murat Karakaya Akademi",
    "tarih": "2026-12-16T09:06:04+00:00",
    "ozet": "Kanalımıza destek olmak ve tüm ayrıcalıklardan yararlanmak için Kanala Katılınız / Üye Olunuz: https://www.youtube.com/channel/UCrCxCxTFL2ytaDrDYrN4_eA/join Colab Notebook linki…"
-  },
-  {
-   "id": "e99XSLCsAmw",
-   "baslik": "Claude ile Ücretsiz Animasyon 10 GitHub Reposu",
-   "kanal": "Musa Tabak",
-   "tarih": "2026-12-15T19:45:31+00:00",
-   "ozet": "Bu videodaki animasyonların hiçbiri kamerayla çekilmedi, hepsi kodla yapıldı. Claude'a doğru GitHub reposunu kurunca o kodu Claude yazıyor: formül animasyonu, suluboya çizgi film…"
   },
   {
    "id": "flBGHIZl_rA",
