@@ -1,6 +1,33 @@
 {
- "guncellendi": "2026-12-30T23:39:53+00:00",
+ "guncellendi": "2026-12-31T06:26:07+00:00",
  "haberler": [
+  {
+   "baslik": "Gemini 4 saldırısını FBI soruşturuyor",
+   "link": "https://shiftdelete.net/gemini-4-kod-hirsizligi-fbi-sorusturmasi",
+   "kaynak": "ShiftDelete",
+   "dil": "tr",
+   "tarih": "2026-12-31T06:24:18+00:00",
+   "ozet": "Financial Times'a göre Google, Gemini 4 kodlarının çalınması konusunda FBI ile birlikte çalışıyor. Model ağırlıklarının da çalınıp çalınmadığı tartışılıyor.",
+   "gorsel": "https://ares.shiftdelete.net/static/img/content/26-12/31/google-veri-merkezi-ag-odasi-kapak-3112.jpg"
+  },
+  {
+   "baslik": "NSA ortak açıklamayla bir kez daha uyardı: Yaygın şifreleme yöntemleri risk altında",
+   "link": "https://www.log.com.tr/nsa-ortak-aciklamayla-bir-kez-daha-uyardi-yaygin-sifreleme-yontemleri-risk-altinda/",
+   "kaynak": "LOG",
+   "dil": "tr",
+   "tarih": "2026-12-31T06:22:45+00:00",
+   "ozet": "ABD’de aralarında NSA, CISA ve NIST’in de bulunduğu beş kurum, kuantum sonrası şifrelemeyle ilgili yeni bir ortak açıklama yayımladı. Açıklamaya göre ABD merkezli yapay zeka şirketlerinin son dönemde ortaya koyduğu…",
+   "gorsel": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-31_09-20-06_A4xJy-660x371.jpg"
+  },
+  {
+   "baslik": "Matematik çözüldü: Levent Alpöge'den 18 milyon satırlık yapay zeka destekli ispat",
+   "link": "https://shiftdelete.net/matematik-cozuldu-levent-alpoge-den-18-milyon-satirlik-yapay-zeka-destekli-ispat",
+   "kaynak": "ShiftDelete",
+   "dil": "tr",
+   "tarih": "2026-12-31T05:43:32+00:00",
+   "ozet": "GitHub’da paylaşılan 18 milyon satırlık Lean ispatı Langlands Programı iddiasını gündeme taşıdı; gözler Levent Alpöge ve MIT doğrulamasında.",
+   "gorsel": "https://shiftdelete.net/static/img/content/26-12/31/depositphotos_473938110-stock-photo-thinking-ai-humanoid-robot-analyzing.jpg"
+  },
   {
    "baslik": "World Labs'ın yeni yapay zekâsı, haritaları 3D dünyalara dönüştürüyor",
    "link": "https://www.donanimhaber.com/world-labs-in-yapay-zek-si-haritalari-3d-dunyalara-donusturuyor--214860",
@@ -297,24 +324,6 @@
    "tarih": "2026-12-30T07:00:00+00:00",
    "ozet": "Sony Interactive Entertainment, PlayStation kullanıcılarının kişisel verilerinin kullanım kapsamını genişletti. Paylaşılan bilgilere göre şirket, 26 Aralık itibarıyla PlayStation kullanıcılarına gönd...",
    "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/playstation-587.png"
-  },
-  {
-   "baslik": "Çin'in ekran kartı Moore Threads MTT S180 geldi",
-   "link": "https://shiftdelete.net/moore-threads-mtt-s180-ekran-karti-tanitildi",
-   "kaynak": "ShiftDelete",
-   "dil": "tr",
-   "tarih": "2026-12-30T06:39:39+00:00",
-   "ozet": "Çinli Moore Threads'in 96 GB belleğe sahip yeni kartı, 3A oyunlar ve yerel yapay zeka için tasarlandı. Sahnede gösterilen 7 kat hız farkı ise oyunlarda değil, yerel yapay zeka testinde ölçüldü.",
-   "gorsel": "https://ares.shiftdelete.net/static/img/content/26-12/30/moore-threads-mtt-s180-ekran-karti-3012.jpg"
-  },
-  {
-   "baslik": "Trendyol yapay zeka serisi başlatıyor",
-   "link": "https://shiftdelete.net/trendyol-yapay-zeka-serisi",
-   "kaynak": "ShiftDelete",
-   "dil": "tr",
-   "tarih": "2026-12-30T03:21:44+00:00",
-   "ozet": "Trendyol, yapay zeka alanında edindiği deneyimleri ve karşılaştığı zorlukları anlatacak yeni bir içerik serisine hazırlanıyor. İlk adım LinkedIn bülteni olacak.",
-   "gorsel": "https://ares.shiftdelete.net/2022/11/trendyol-yemek-c%CC%A7o%CC%88ktu%CC%881.webp"
   },
   {
    "baslik": "Google için felaket olabilir: Gemini 4 modellerinin kaynak kodları çalındı",
@@ -838,340 +847,11 @@
  ],
  "videolar": [
   {
-   "id": "mR9c7zNxEmg",
-   "baslik": "Gemini Notebook Öğren Sıfırdan, Kolayca Ücretsiz",
-   "kanal": "Musa Tabak",
-   "tarih": "2026-12-30T19:45:13+00:00",
-   "ozet": "Gemini Notebook'u (eski adıyla NotebookLM) sıfırdan, teknik bilgi gerekmeden öğreniyoruz. PDF'ini veya YouTube dersini yükle, soru sor, podcast'e, özet karta ve teste çevir. Tek…"
-  },
-  {
-   "id": "YygkggPPpPo",
-   "baslik": "Nim Video Tanıtım/ Yapay Zeka Videolarınız Neden Bu Kadar Yapay Duruyor?",
-   "kanal": "Enes Özcan ile Yapay Zeka",
-   "tarih": "2026-12-30T16:38:42+00:00",
-   "ozet": "İki videoda da sobanın başında kestane çizen bir baba var. Birinde sanki çocukken babamı kameraya çekmişim gibi hissediyorum. Sizce hangisi? Ben böyle bir video üretirken önce…"
-  },
-  {
-   "id": "Sc26GWaid-g",
-   "baslik": "Yapay Zeka ile Video Yapma: Karakterin Yüzü Hep Aynı Kalsın #yapayzeka #claude #osmanözdemir",
-   "kanal": "Osman Özdemir",
-   "tarih": "2026-12-30T15:38:06+00:00",
-   "ozet": "Yapay zeka ile video yaparken karakterin yüzü neden değişiyor, nasıl hep aynı kalır? Yapay zeka ile karakter oluşturma işinde iki adım yetiyor: önce karakter kartı, sonra…"
-  },
-  {
-   "id": "EGWLXMOVj-A",
-   "baslik": "32 Milyar Parametreli Yapay Zekâyı Jet Motoru İçin Kendimiz Eğittik",
-   "kanal": "Sıfırdan Ai Türkiye",
-   "tarih": "2026-12-30T13:45:10+00:00",
-   "ozet": "32 milyar parametreli açık bir yapay zekâyı, Qwen3'ü, tek ekran kartında post-train ettik. Amaç: uçak motoru yapan mühendise yardımcı olması. Modeli karta sığdırmaktan veriye…"
-  },
-  {
-   "id": "0dF2MW7WEzM",
-   "baslik": "Huawei MatePad Air Z inceleme: 5.9 mm, 12 inç 144 Hz PC gibi tablet",
-   "kanal": "ShiftDelete.Net",
-   "tarih": "2026-12-30T12:15:01+00:00",
-   "ozet": "Huawei MatePad Air Z inceleme videosuyla karşınızdayız! 144 Hz ekranı, yalnızca 5,9 mm kalınlığındaki ince tasarımı, 10.100 mAh bataryası ve yapay zeka destekli üretkenlik…"
-  },
-  {
-   "id": "iH_bAim97YQ",
-   "baslik": "Yapay zekalar iş arıyor, OpenAI'ın gizli modeli GPT-Ada sızdı! Yapay zeka gündemi #3",
-   "kanal": "ShiftDelete.Net",
-   "tarih": "2026-12-30T08:32:27+00:00",
-   "ozet": "Yapay zeka gündemimizin üçüncü bölümünde Enes ile birlikte haftanın öne çıkan gelişmelerini konuştuk. Bu bölüm, 2026'nın son yapay zeka gündemi. Videoda Meta'nın birbirleriyle…"
-  },
-  {
    "id": "4n2bW44BHBM",
    "baslik": "RAGStation: MCP ile Ajan Entegrasyonu Seçili Belgelerde Arama OCR ile Metin Çıkarımı 5 VT Desteği",
    "kanal": "Murat Karakaya Akademi",
    "tarih": "2026-12-30T07:54:20+00:00",
    "ozet": "Kanalımıza destek olmak ve tüm ayrıcalıklardan yararlanmak için Kanala Katılınız / Üye Olunuz: https://www.youtube.com/channel/UCrCxCxTFL2ytaDrDYrN4_eA/join Colab Notebook linki…"
-  },
-  {
-   "id": "iniDO7DmRUU",
-   "baslik": "Yapay zeka videolarında para kazanma açma taktiği #yapayzeka #claude #osmanözdemir",
-   "kanal": "Osman Özdemir",
-   "tarih": "2026-12-29T22:37:45+00:00",
-   "ozet": "Osman Özdemir kanalında yapay zekayı sade bir dille anlatıyorum: ChatGPT, Gemini, Claude ve Claude Code nasıl kullanılır, yeni çıkan yapay zeka araçları ne işe yarar, hangisi…"
-  },
-  {
-   "id": "w0FI78W6Zl8",
-   "baslik": "Claude 5 6 mı Gemini 4 Neon mu Aynı Kafeyi Verdim",
-   "kanal": "Musa Tabak",
-   "tarih": "2026-12-29T16:00:18+00:00",
-   "ozet": "Claude mu Gemini mi? İkisine de zarar eden aynı kafeyi verdim: hesapları düzelttiler, bir karar önerdiler ve sipariş sitesi yaptılar. İki site de ilk denemede çalıştı ama biri…"
-  },
-  {
-   "id": "Zvki7HvRGvM",
-   "baslik": "GPT-6.3 Astra’ya Bilgisayarımın İçinde Film Çektirdim!",
-   "kanal": "Enes Özcan ile Yapay Zeka",
-   "tarih": "2026-12-29T11:43:08+00:00",
-   "ozet": "🎄 Higgsfield’da CHRISTMAS70 koduyla %70’e varan indirim ve %20 ekstra kredi kazanmak için 👉 https://higgsfield.ai/ab/qirwbf Kasa Evreni’ni Higgsfield’da izle 👉…"
-  },
-  {
-   "id": "OBKTPRp9ciA",
-   "baslik": "VBO AI ve LLM Bootcamp-6 | Final Proje Sunumları 📽️",
-   "kanal": "Veri Bilimi Okulu",
-   "tarih": "2026-12-29T08:16:51+00:00",
-   "ozet": "AI & LLM Bootcamp’in 7. dönemi 12 Ocak 2027’de başlıyor! 🚀 10 hafta boyunca yapay zeka ve büyük dil modellerinin temellerinden başlayarak kendi AI Agent’ını geliştirmeye uzanan…"
-  },
-  {
-   "id": "j5LROzoh71c",
-   "baslik": "VBO AI ve LLM Bootcamp-5 | Final Proje Sunumları 📽️",
-   "kanal": "Veri Bilimi Okulu",
-   "tarih": "2026-12-29T07:26:22+00:00",
-   "ozet": "AI & LLM Bootcamp’in 7. dönemi 12 Ocak 2027’de başlıyor! 🚀 10 hafta boyunca yapay zeka ve büyük dil modellerinin temellerinden başlayarak kendi AI Agent’ını geliştirmeye uzanan…"
-  },
-  {
-   "id": "hjyLFmWqpBw",
-   "baslik": "VBO AI ve LLM Bootcamp-4 | Final Proje Sunumları 📽️",
-   "kanal": "Veri Bilimi Okulu",
-   "tarih": "2026-12-29T07:23:56+00:00",
-   "ozet": "AI & LLM Bootcamp’in 7. dönemi 12 Ocak 2027’de başlıyor! 🚀 10 hafta boyunca yapay zeka ve büyük dil modellerinin temellerinden başlayarak kendi AI Agent’ını geliştirmeye uzanan…"
-  },
-  {
-   "id": "lIIdUM5L1H4",
-   "baslik": "Yapay Zeka Videoları ile YouTube'dan Para Kazan: Doğru ve Yanlış Yöntem",
-   "kanal": "Osman Özdemir",
-   "tarih": "2026-12-29T01:43:41+00:00",
-   "ozet": "Yapay zeka videoları ile para kazanma nasıl olur, YouTube hangi yapay zeka videolarının para kazanmasını kapatıyor? Bu videoda yapay zeka ile YouTube'dan para kazanmanın yanlış ve…"
-  },
-  {
-   "id": "JM7vun9FE9o",
-   "baslik": "Claude ile Three js Kullanımı Sıfırdan 3D Sahne",
-   "kanal": "Musa Tabak",
-   "tarih": "2026-12-28T19:00:31+00:00",
-   "ozet": "Kod bilmeden Claude ile 3D sahne nasıl yapılır? Three.js kullanarak parçalarına ayrılan bir fotoğraf makinesi ve yağmurda ilerleyen Taksim tramvayı yaptırdık. Hazır model ve…"
-  },
-  {
-   "id": "7EAL2WG-K8w",
-   "baslik": "Claude’a oyun yaptırırken “daha gerçekçi yap” demek yeterli değil..",
-   "kanal": "Enes Özcan ile Yapay Zeka",
-   "tarih": "2026-12-28T14:12:05+00:00",
-   "ozet": "Bir yarış oyunu düşün. Tünelin ışıkları kaportaya yansıyor ama araba virajı dönerken sanki yolun üstünde süzülüyor. Bunu tek bir ekran görüntüsünden anlamak zor. Ben o yüzden…"
-  },
-  {
-   "id": "PZxlH13DjIE",
-   "baslik": "Veri Bilimi ve Makine Öğrenmesi Bootcamp | Kapanış Toplantısı",
-   "kanal": "Türkiye Yapay Zeka Akademisi",
-   "tarih": "2026-12-27T18:35:42+00:00",
-   "ozet": "Veri Bilimi ve Makine Öğrenmesi Bootcamp | Kapanış Toplantısı"
-  },
-  {
-   "id": "UC1jQMcK7bw",
-   "baslik": "Claude Skill Nasıl Yapılır? Yapay Zekaya Bir Kere Öğret, Tek Cümle Yetsin",
-   "kanal": "Osman Özdemir",
-   "tarih": "2026-12-27T15:45:26+00:00",
-   "ozet": "Claude skill nasıl yapılır? Bu videoda kod bilmeden Claude skill oluşturma işini 3 adımda gösteriyorum: iste, soruları cevapla, kaydet. Claude skills nedir dersen, yapay zekanın…"
-  },
-  {
-   "id": "aNfs1biIul8",
-   "baslik": "Türkiye'nin Yapay Zekâsı Bilge, Çinli Qwen'e Karşı",
-   "kanal": "Sıfırdan Ai Türkiye",
-   "tarih": "2026-12-27T14:32:38+00:00",
-   "ozet": "TÜBİTAK'ın 9 milyar parametreli Türkçe dil modeli Bilge'yi indirdik, içini açtık ve tek ekran kartıyla kendimiz eğittik. Sonra da Alibaba'nın aynı seviyedeki modeli Qwen3 ile…"
-  },
-  {
-   "id": "JyI_ZH5Q-UM",
-   "baslik": "CHATGPT VE CLAUDE'A 5 FOTOĞRAFLA EMLAK VİDEOSU YAPTIRDIM | SONUÇLAR AŞIRI TUTARLI !",
-   "kanal": "Enes Özcan ile Yapay Zeka",
-   "tarih": "2026-12-27T08:21:36+00:00",
-   "ozet": "🎄 Higgsfield Christmas Plan’da %70’e varan indirim + 20.000 kredi 👉 https://higgsfield.ai/ab/wixyyh Reklam • Bu video Higgsfield sponsorluğunda hazırlandı. Diyelim ki bir emlak…"
-  },
-  {
-   "id": "AwiA656A0zk",
-   "baslik": "Yapay zeka süreyi neden abartıyor?",
-   "kanal": "Umut İlhan ile Sonraki Adım",
-   "tarih": "2026-12-25T15:00:11+00:00",
-   "ozet": "Bir web sitesi için yapay zekânın süre tahmini 6 haftadan 3 saate indi. Soruya sadece 3 cümle ekledim. Bu videoda o üç cümleyi ve kendi işleriniz için daha gerçekçi bir takvim…"
-  },
-  {
-   "id": "uNicdSP9ZP0",
-   "baslik": "Lenovo Yoga 7i İnceleme: Hem Tablet Hem Bilgisayar!",
-   "kanal": "ShiftDelete.Net",
-   "tarih": "2026-12-25T14:30:01+00:00",
-   "ozet": "Hem dizüstü bilgisayar hem de tablet deneyimini bir araya getiren, 360 derece dönebilen dokunmatik OLED ekranı, Intel Core Ultra Series 3 işlemcisi ve yapay zeka özellikleriyle…"
-  },
-  {
-   "id": "VulQoMK3aqE",
-   "baslik": "ChatGPT Astra 6.3 zarı doğru tahmin etti mi?",
-   "kanal": "ShiftDelete.Net",
-   "tarih": "2026-12-25T12:17:40+00:00",
-   "ozet": "Sosyal medyada viral olan ChatGPT (GPT-6.3 Astra) videolarındaki gibi yapay zekâ gerçekten kapalı fincan içindeki zarın kaç geleceğini tahmin edebilir mi? Bunu 3 farklı aşamalı…"
-  },
-  {
-   "id": "HMVWzE49nME",
-   "baslik": "Bu Sefer Video Üreten Yapay Zekâ Eğittik! (Wan 2.2 · Post-Training)",
-   "kanal": "Sıfırdan Ai Türkiye",
-   "tarih": "2026-12-25T11:57:23+00:00",
-   "ozet": "Bugüne kadar kanalda sıfırdan büyük dil modelleri (LLM) kurup eğitmiştik. Bu videoda bambaşka bir yapay zekâ dünyasına geçiyoruz: difüzyon tabanlı açık kaynaklı bir video modelini…"
-  },
-  {
-   "id": "2BIf9xQpP_g",
-   "baslik": "Ajanlar Hazır. Ya Biz? | Webrazzi Summit 2026",
-   "kanal": "Webrazzi",
-   "tarih": "2026-12-25T09:06:53+00:00",
-   "ozet": "Yapay zekâ ajanları iş yapmaya hazır, peki şirketler ve çalışanlar hazır mı? Webrazzi Summit 2026'da Turkcell Yapay Zeka ve Analitik Çözümler Direktörü Yusuf Yiğit, yapay zekânın…"
-  },
-  {
-   "id": "bJIoQEJzFn4",
-   "baslik": "Yapay Zekâyı Ölçeklemek: Teknolojiden İş Dönüşümüne | Webrazzi Summit 2026",
-   "kanal": "Webrazzi",
-   "tarih": "2026-12-25T09:06:38+00:00",
-   "ozet": "Türkiye'de şirketler yapay zekâyı ne kadar benimsedi ve deneme aşamasından gerçek iş dönüşümüne nasıl geçebilir? Webrazzi Summit 2026'da Amazon Web Services (AWS) Türkiye Genel…"
-  },
-  {
-   "id": "LoL2GoytKro",
-   "baslik": "Sıfıra Yakın Tolerans, Sınırsız Ölçek: Havacılıkta Yapay Zeka | Webrazzi Summit 2026",
-   "kanal": "Webrazzi",
-   "tarih": "2026-12-25T09:06:33+00:00",
-   "ozet": "Hata payının sıfıra yakın olduğu havacılıkta yapay zekâ nasıl ölçeklenir? Webrazzi Summit 2026'da Turkish Technology Kıdemli Direktörü Nahit Yılmaz, Webrazzi Yönetici Editörü…"
-  },
-  {
-   "id": "VgtmdIbTuYA",
-   "baslik": "21 Dakikada Sıfırdan Yapay Zeka Öğren | Claude ile Otomasyon Kur | Claude İle Skill",
-   "kanal": "Osman Özdemir",
-   "tarih": "2026-12-25T09:06:33+00:00",
-   "ozet": "21 Dakikada Sıfırdan Yapay Zeka Öğren | Claude ile Otomasyon Kur | Claude İle Skill Sıfırdan yapay zeka eğitimi: yapay zeka nasıl kullanılır, doğru prompt nasıl yazılır ve Claude…"
-  },
-  {
-   "id": "NWOT6GzMtIo",
-   "baslik": "Agentic Commerce: Alışverişi Artık Ajanlar mı Yapacak? | Webrazzi Summit 2026",
-   "kanal": "Webrazzi",
-   "tarih": "2026-12-25T09:06:27+00:00",
-   "ozet": "Yapay zekâ ajanları alışverişi nasıl değiştiriyor? Webrazzi Summit 2026'daki panelde Dr. Esel Y. Çekin moderatörlüğünde A101 Ekstra ve A101 Pati Genel Müdürü Salih Yılmaz ile…"
-  },
-  {
-   "id": "Rc1867WRUOI",
-   "baslik": "2026’da Yapay Zekânın Durumu: Öngörülerden Gerçeklere ve Geleceğe | Webrazzi Summit 2026",
-   "kanal": "Webrazzi",
-   "tarih": "2026-12-25T09:06:23+00:00",
-   "ozet": "Yapay zekâ ile ilgili öngörülerin ne kadarı gerçeğe dönüştü ve şirketler bu yatırımlardan gerçekten finansal değer yaratıyor mu? Webrazzi Summit 2026'da McKinsey & Company Şirket…"
-  },
-  {
-   "id": "M7eslEpwGmY",
-   "baslik": "Deneyimin Yapay Zekâ Geleceği | Webrazzi Summit 2026",
-   "kanal": "Webrazzi",
-   "tarih": "2026-12-25T09:06:15+00:00",
-   "ozet": "Müşteri deneyimi yapay zekâ çağında nasıl yeniden tasarlanıyor? Webrazzi Summit 2026'da Deloitte Türkiye Teknoloji ve Dönüşüm Hizmetleri Lideri Hakan Göl, veriyle başlayan deneyim…"
-  },
-  {
-   "id": "RJihoc1c1FY",
-   "baslik": "Sektörde Yapay Zeka #06 Yapay Zeka ve Girişimcilik",
-   "kanal": "Türkiye Yapay Zeka Akademisi",
-   "tarih": "2026-12-25T06:51:13+00:00",
-   "ozet": "Sektörde Yapay Zeka’nın altıncı bölümünde, Bahtiyar Öztürk, Enes Dönmez ve Gülay Özleşen ile Yapay Zeka ve Girişimcilik dünyasını konuşuyoruz. Yapay zeka girişimciler için hangi…"
-  },
-  {
-   "id": "J722TBOiOMM",
-   "baslik": "%100 Bedava Yapay Zeka Video Editörü Kurdum Antigravity",
-   "kanal": "Musa Tabak",
-   "tarih": "2026-12-24T16:00:12+00:00",
-   "ozet": "Kurguda saatler kaybetmeden, aylık abonelik ödemeden ve kredi kartı girmeden kendi yapay zekâ video editörünü kurmak ister misin? Bu videoda Google Antigravity, FFmpeg…"
-  },
-  {
-   "id": "UPluQnEuUQ4",
-   "baslik": "Claude Opus 5.6 Neler Yapabilir? | Yapay Zeka'nın Yeni modeli #claude #yapayzeka #claudecode",
-   "kanal": "Osman Özdemir",
-   "tarih": "2026-12-24T11:04:22+00:00",
-   "ozet": "Claude Opus 5.6 çıktı! Bu videoda Claude Opus 5.6 nasıl kullanılır, neler yapıyor ve yeni 3D modelleme özelliği ne işe yarıyor, kod bilmeyenler için Türkçe ve sade anlatıyorum…"
-  },
-  {
-   "id": "xU6tcYgAatQ",
-   "baslik": "Yapay zeka ile satan reklam yaptım.",
-   "kanal": "Umut İlhan ile Sonraki Adım",
-   "tarih": "2026-12-23T16:20:55+00:00",
-   "ozet": "https://www.topview.ai/?via=umut #Reklam · Topview iş birliği | Bir marka aynı Instagram reklamını neden 56 gün boyunca yayında tutar? Meta Reklam Kütüphanesi'nde bulduğum bu…"
-  },
-  {
-   "id": "qydkY7ileQI",
-   "baslik": "Opus 5.6 vs GPT-6.3 Astra! Hangisi Daha İyi?",
-   "kanal": "Enes Özcan ile Yapay Zeka",
-   "tarih": "2026-12-23T14:30:00+00:00",
-   "ozet": "🔥 Muse Video 2, tüm Higgsfield planlarında 7 gün boyunca ücretsiz ve sınırsız! 👉 https://higgsfield.ai/ab/mwpota Reklam • Bu video Higgsfield sponsorluğunda hazırlandı. Yalnızca…"
-  },
-  {
-   "id": "hNhiZwyG5fY",
-   "baslik": "CLAUDE OPUS 5.6 SONUNDA GELDİ | BİLDİĞİNİZDEN FARKLI..",
-   "kanal": "Enes Özcan ile Yapay Zeka",
-   "tarih": "2026-12-22T15:01:42+00:00",
-   "ozet": "Claude Opus 5.6 çıktı ve tabloda GPT-6.3 Astra'yı geçiyor. Peki gerçek işlerde de öyle mi? İkisine ev, oyun ve web sitesi yaptırdım. Bu videoda Anthropic'in yayınladığı…"
-  },
-  {
-   "id": "RYzqTxEVEr8",
-   "baslik": "Sıfırdan LLM Post-Training: SFT, LoRA, DPO ve GRPO (Saf PyTorch · 214M Türkçe Model)",
-   "kanal": "Sıfırdan Ai Türkiye",
-   "tarih": "2026-12-20T19:15:27+00:00",
-   "ozet": "Geçen 2 saatlik videoda sıfırdan kurduğumuz temel dil modelinin ardından verdiğimiz sözü tutuyoruz: bu kesintisiz teknik incelemede, hiçbir hazır post-training kütüphanesi…"
-  },
-  {
-   "id": "2DhDP1Sfqdc",
-   "baslik": "Canlı: Yapay Zeka'lara Bulaşan Virüs, İmha Edilen Kitaplar ve Okunmayan Şifre Makalesi",
-   "kanal": "Bilgisayar Kavramları",
-   "tarih": "2026-12-20T06:18:27+00:00",
-   "ozet": "YAYINDA KONUŞACAKLARIMIZ Ajan yapılandırma dosyaları neden yeni bir saldırı yüzeyi oldu, ve kendinizi korumak için atmanız gereken beş adım Yapay zekanın yazdığı şifreleme…"
-  },
-  {
-   "id": "GZwXfoh6UU4",
-   "baslik": "Yapay Zeka Uzayı Nasıl Mahvedecek?",
-   "kanal": "Evrim Ağacı",
-   "tarih": "2026-12-20T06:00:01+00:00",
-   "ozet": "Son yıllarda teknoloji dünyasında, özellikle de yapay zekâ ekosisteminde cidden aklın sınırlarını zorlayan bir çılgınlık yaşanıyor: Yapay zekayı besleyen veri merkezlerini Dünya…"
-  },
-  {
-   "id": "PeJQvqJFfvw",
-   "baslik": "Sosyal Medya İçin Claude'a Kurulacak 10 GitHub Reposu",
-   "kanal": "Musa Tabak",
-   "tarih": "2026-12-19T18:30:11+00:00",
-   "ozet": "Aynı cümleyi iki Claude'a yazdım: \"El yapımı sabun satan Instagram hesabım için bir Reels senaryosu yaz.\" Biri her yerde görebileceğiniz bir metin yazdı, tek bir GitHub reposu…"
-  },
-  {
-   "id": "Jn3EuA2PluI",
-   "baslik": "Bir mühendisin görünmeyen yükü: sınavdan iş hayatına",
-   "kanal": "Tarık Buğra Yeter",
-   "tarih": "2026-12-19T18:07:13+00:00",
-   "ozet": "Dışarıdan bakınca iyi bir bölüm, iyi bir diploma, iyi bir iş. Bu videoda bir mühendisin üniversite sınavından iş hayatına kadar neyle uğraştığını, sektörde gördüklerim ve…"
-  },
-  {
-   "id": "hXT9PDvkJBQ",
-   "baslik": "Yapay Zeka ile YouTube’dan Para Kazanıyor. Peki Nasıl? (Ertan Dönmez)",
-   "kanal": "Umut İlhan ile Sonraki Adım",
-   "tarih": "2026-12-19T13:56:04+00:00",
-   "ozet": "Ertan Dönmez ilk bölümde 36 YouTube kanalını yapay zeka ajanlarıyla yönetiyordu; şimdi 80'i aşkın kanalı var. En çok kazandığı ay hangi kanaldan geldi, hangi işleri hâlâ elle…"
-  },
-  {
-   "id": "vuZtD8ZMJD4",
-   "baslik": "Yapay Zekanın Eğitim Modu ve Kurumsal Lisansların Bilinmeyen Yüzü",
-   "kanal": "Bilgisayar Kavramları",
-   "tarih": "2026-12-19T06:00:37+00:00",
-   "ozet": "Bu konularda yapay zeka kavramlarına giriş yaptığımız ve enine boyuna farklı örneklerle anlattığımız AI 4 All kitabı için …"
-  },
-  {
-   "id": "6_8-byLa140",
-   "baslik": "Sektörde Yapay Zeka #05 | Yapay Zeka ve Kuantum Teknolojileri",
-   "kanal": "Türkiye Yapay Zeka Akademisi",
-   "tarih": "2026-12-18T19:37:18+00:00",
-   "ozet": "Sektörde Yapay Zeka’nın beşinci bölümünde, Dr. Umut Demirezen ile Yapay Zeka ve Kuantum Teknolojileri dünyasını konuşuyoruz. Kuantum hesaplama yapay zekâyı nasıl dönüştürebilir?…"
-  },
-  {
-   "id": "rJDNBiv4AtE",
-   "baslik": "2 Saatte Sıfırdan Yapay Zekâ (LLM) Kodla: Tokenizer'dan 6,9M Parametrelik GPT'ye Tam Kurs",
-   "kanal": "Sıfırdan Ai Türkiye",
-   "tarih": "2026-12-17T20:09:34+00:00",
-   "ozet": "Kendi Türkçe GPT modelimizin bütün mimarisini — sıfırdan, satır satır, hiçbir hazır model kütüphanesi kullanmadan — tek videoda kuruyoruz. Metni sayılara çeviren ilk tokenizer'dan…"
-  },
-  {
-   "id": "ntM_kZGhjDY",
-   "baslik": "Claude ile Web Sitesi Kurulacak 10 GitHub Reposu",
-   "kanal": "Musa Tabak",
-   "tarih": "2026-12-17T19:15:28+00:00",
-   "ozet": "Aynı cümleyi iki Claude'a yazdım: biri tanıdık bir \"yapay zekâ sitesi\" yaptı, tek bir GitHub reposu kurduğum diğeri bambaşka bir sayfa. Bu videoda Claude'a web sitesi ve uygulama…"
-  },
-  {
-   "id": "NslO6RrcvqU",
-   "baslik": "ChatGPT Artık Bilgisayarımı Kullanıyor! Skydive CANLI TEST",
-   "kanal": "Umut İlhan ile Sonraki Adım",
-   "tarih": "2026-12-17T06:23:38+00:00",
-   "ozet": "OpenAI'ın bilgisayarınızı, farenizi ve klavyenizi sesli komutla doğrudan kontrol edebilen yeni özelliği ChatGPT Skydive'ı (Computer Use) canlı yayında gerçek görevlerle test…"
   },
   {
    "id": "ZZ9zj4xLh54",
@@ -1181,46 +861,11 @@
    "ozet": "Kanalımıza destek olmak ve tüm ayrıcalıklardan yararlanmak için Kanala Katılınız / Üye Olunuz: https://www.youtube.com/channel/UCrCxCxTFL2ytaDrDYrN4_eA/join Colab Notebook linki…"
   },
   {
-   "id": "flBGHIZl_rA",
-   "baslik": "Amerika'da Kariyer, Layoff ve Yapay Zekâ | Doç. Dr. Hatice Gonca Usta ve Türk Derneği TURANT",
-   "kanal": "Bilgisayar Kavramları",
-   "tarih": "2026-12-15T04:39:25+00:00",
-   "ozet": "Sivas'tan Ankara'ya, akademiden Amerika'ya, veri analistliğinden yazılım mühendisliğine… Bu bölümde Dallas'taki TURANT (Kuzey Teksas Türk Amerikan Derneği) Başkanı ve yazılım…"
-  },
-  {
-   "id": "sl5Fy2FL3uk",
-   "baslik": "ChatGPT Astra 6.3 ile 3D Oyun Yaptım, Fable 5.2 ile Karşılaştırdım",
-   "kanal": "Umut İlhan ile Sonraki Adım",
-   "tarih": "2026-12-13T15:09:17+00:00",
-   "ozet": "🎮 Zio Racers’ı oyna → https://kayraai.com/zio-racers-chatgpt-v2-9d3f6a81/ 🔔 Yeni yapay zekâ modellerini gerçek projelerde denediğim videoları kaçırmamak için Sonraki Adım’a abone…"
-  },
-  {
-   "id": "1y0wQaJFLk4",
-   "baslik": "Sıfırdan Yazdığımız Yapay Zekâ İlk Türkçe Cümlesini Kurdu! | 10 Videoda ChatGPT #9",
-   "kanal": "Sıfırdan Ai Türkiye",
-   "tarih": "2026-12-13T10:54:32+00:00",
-   "ozet": "Kendi GPT'mizi sıfırdan, satır satır yazıyoruz. 9. bölümde sekiz bölümdür topladığımız parçaları birleştiriyoruz: dikkat, ileri besleme, LayerNorm ve kısa yollardan bir…"
-  },
-  {
    "id": "z1TnNgNAjYg",
    "baslik": "Qwen Subagent for Claude: Açık Kaynak Hibrit Kodlama Altyapısı | Claude Planlıyor, Qwen Kodluyor!",
    "kanal": "Murat Karakaya Akademi",
    "tarih": "2026-12-13T08:10:02+00:00",
    "ozet": "Kanalımıza destek olmak ve tüm ayrıcalıklardan yararlanmak için Kanala Katılınız / Üye Olunuz: https://www.youtube.com/channel/UCrCxCxTFL2ytaDrDYrN4_eA/join Colab Notebook linki…"
-  },
-  {
-   "id": "LTL70C9IbLw",
-   "baslik": "Yapay Zeka, Kuantum Bilgisayarların Şifresini Kırmış Olabilir mi?",
-   "kanal": "Evrim Ağacı",
-   "tarih": "2026-12-13T06:00:19+00:00",
-   "ozet": "✅ Abacus AI'ın Geliştirdiği ChatLLM ile tüm yapay zekâ modelleri tek yerde: https://chatllm.abacus.ai/evm Geçtiğimiz günlerde kriptopara piyasalarında resmen bir deprem yaşandı…"
-  },
-  {
-   "id": "h-U4awOxzSc",
-   "baslik": "TÜBİTAK'ın BİLGE'sini Bağımsız Test Ettim: Rakamlar Doğru Çıktı… AMA | Canlı Yayın + Soru-Cevap",
-   "kanal": "Bilgisayar Kavramları",
-   "tarih": "2026-12-12T17:43:19+00:00",
-   "ozet": "TÜBİTAK'ın yerli yapay zekâ modeli BİLGE'yi bağımsız olarak test ettim. 7 model, 8 test, yaklaşık 8.600 soru ve 50 bin ölçümün sonuçlarını, artılarıyla eksileriyle anlattım…"
   },
   {
    "id": "r44h9hOGB5k",
@@ -1237,25 +882,11 @@
    "ozet": "Kanalımıza destek olmak ve tüm ayrıcalıklardan yararlanmak için Kanala Katılınız / Üye Olunuz: https://www.youtube.com/channel/UCrCxCxTFL2ytaDrDYrN4_eA/join Colab Notebook linki…"
   },
   {
-   "id": "OVPBMc0P9Hw",
-   "baslik": "Veri Bilimi ve Makine Öğrenmesi Bootcamp | 2. Mentörlük Toplantısı",
-   "kanal": "Türkiye Yapay Zeka Akademisi",
-   "tarih": "2026-12-10T19:50:42+00:00",
-   "ozet": "Veri Bilimi ve Makine Öğrenmesi Bootcamp | 2. Mentörlük Toplantısı"
-  },
-  {
-   "id": "iDHBakdtJys",
-   "baslik": "Bütün Yapay Zekaları Öğrenmene Gerek Yok",
-   "kanal": "Umut İlhan ile Sonraki Adım",
-   "tarih": "2026-12-09T14:48:39+00:00",
-   "ozet": "Sürekli yeni bir modelin çıktığı bu dönemde gerçekten her yapay zeka aracını takip etmek zorunda mısın? Claude, ChatGPT, Google Gemini ve Grok Bot arasında senin işini hangisi…"
-  },
-  {
-   "id": "vT7YA3Si41s",
-   "baslik": "Yapay zekânın asıl getirisi: Otomasyon | AI Gündem #2",
-   "kanal": "Tarık Buğra Yeter",
-   "tarih": "2026-12-08T20:17:15+00:00",
-   "ozet": "Claude'la web sitesi yapmak, içerik üretmek artık bilinen işler. Yeni trend otomasyon: Görüntü işleme ile bir mağazada ziyaretçi davranışını analiz etmekten fatura okumaya kadar…"
+   "id": "mxx3AGcE-AA",
+   "baslik": "RAGStation Koleksiyon olluşturma",
+   "kanal": "Murat Karakaya Akademi",
+   "tarih": "2026-12-05T17:50:13+00:00",
+   "ozet": "Kanalımıza destek olmak ve tüm ayrıcalıklardan yararlanmak için Kanala Katılınız / Üye Olunuz: https://www.youtube.com/channel/UCrCxCxTFL2ytaDrDYrN4_eA/join Colab Notebook linki…"
   }
  ]
 }
