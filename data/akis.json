@@ -1,6 +1,51 @@
 {
- "guncellendi": "2026-12-31T17:14:45+00:00",
+ "guncellendi": "2026-12-31T23:38:27+00:00",
  "haberler": [
+  {
+   "baslik": "Gemini Live, Android telefonlarda uygulamaları doğrudan kontrol edebilecek",
+   "link": "https://www.donanimhaber.com/gemini-live-a-gercek-zamanli-ekran-kontrolu-ozelligi-geliyor--214906",
+   "kaynak": "DonanımHaber",
+   "dil": "tr",
+   "tarih": "2026-12-31T20:11:00+00:00",
+   "ozet": "Google uygulamasının yeni sürümünde ortaya çıkan kodlar, Gemini Live'ın kullanıcıyla konuşurken Android uygulamalarını doğrudan kontrol edebileceğini gösteriyor.",
+   "gorsel": "https://www.donanimhaber.com/images/images/haber/214906/1200x675gemini-live-a-gercek-zamanli-ekran-kontrolu-ozelligi-geliyor.jpg"
+  },
+  {
+   "baslik": "Tek hedef Gemini değildi: Anthropic de siber saldırıya uğradı",
+   "link": "https://www.donanimhaber.com/tek-hedef-gemini-degildi-anthropic-de-siber-saldiriya-ugradi--214905",
+   "kaynak": "DonanımHaber",
+   "dil": "tr",
+   "tarih": "2026-12-31T19:49:00+00:00",
+   "ozet": "Google'ın ardından Anthropic de siber saldırıların hedefi oldu. Şirket, saldırıları engellediğini ve yapay zeka modelleri dahil hassas verilerin çalınmadığını açıkladı.",
+   "gorsel": "https://www.donanimhaber.com/images/images/haber/214905/1200x675tek-hedef-gemini-degildi-anthropic-de-siber-saldiriya-ugradi.jpg"
+  },
+  {
+   "baslik": "İlginç araştırma: Bellek krizinde donanım hırsızlığı başladı",
+   "link": "https://www.donanimhaber.com/ilginc-arastirma-bellek-krizinde-donanim-hirsizligi-basladi--214896",
+   "kaynak": "DonanımHaber",
+   "dil": "tr",
+   "tarih": "2026-12-31T19:05:00+00:00",
+   "ozet": "Yapay zekâ yatırımlarının tetiklediği bellek kıtlığı, RAM ve SSD fiyatlarını yükseltirken donanım hırsızlıklarını da artırdı. Güney Kore'de üç ayrı olay yaşandı.",
+   "gorsel": "https://www.donanimhaber.com/images/images/haber/214896/1200x675ilginc-arastirma-bellek-krizinde-donanim-hirsizligi-basladi.jpg"
+  },
+  {
+   "baslik": "Anthropic'in bilimsel keşifler üzerinde hak iddia etmesi tartışma yarattı",
+   "link": "https://www.donanimhaber.com/anthropic-in-bilimsel-kesifleri-patentlemesi-tepki-topluyor--214889",
+   "kaynak": "DonanımHaber",
+   "dil": "tr",
+   "tarih": "2026-12-31T18:18:00+00:00",
+   "ozet": "Anthropic'in son dönemde attığı adımlar, bilim dünyasında sert tepkileri beraberinde getirdi. Şirket, Claude ile yapılan keşifler üzerinde hak iddia ederek patentlerini alıyor.",
+   "gorsel": "https://www.donanimhaber.com/images/images/haber/214889/1200x675anthropic-in-bilimsel-kesifleri-patentlemesi-tepki-topluyor.jpg"
+  },
+  {
+   "baslik": "Çinli otomobil üreticisi: İnsansı robotlar otomobillerden daha kârlı hale gelecek",
+   "link": "https://www.donanimhaber.com/insansi-robotlar-otomobillerden-daha-karli-hale-gelecek--214894",
+   "kaynak": "DonanımHaber",
+   "dil": "tr",
+   "tarih": "2026-12-31T17:54:00+00:00",
+   "ozet": "XPeng CEO'su He Xiaopeng, insansı robotların 3-4 yıl içinde şirketin otomobil işinden daha fazla kâr getirebileceğini öngörüyor. Şirket, IRON robotunun seri üretimine Ocak’ta başlayacak.",
+   "gorsel": "https://www.donanimhaber.com/images/images/haber/214894/1200x675insansi-robotlar-otomobillerden-daha-karli-hale-gelecek.jpg"
+  },
   {
    "baslik": "Epic Games CEO'su: \"Yapay zeka oyunlar için teknoloji olmaktan çıktı\"",
    "link": "https://www.donanimhaber.com/epic-games-ceo-su-yapay-zeka-oyunlar-icin-yeni-alternatif--214892",
@@ -243,51 +288,6 @@
    "tarih": "2026-12-30T19:30:00+00:00",
    "ozet": "Elon Musk, Sam Altman ve Mark Zuckerberg'in de aralarında bulunduğu teknoloji devleri, yapay zekanın oluşturduğu riskler ve sektöre yönelik yeni düzenlemeler hakkında ABD Kongresi'nde ifade verecek.",
    "gorsel": "https://www.donanimhaber.com/images/images/haber/214856/1200x675musk-altman-ve-zuckerberg-abd-kongre-sinde-ifade-verecek.jpg"
-  },
-  {
-   "baslik": "Matematiğin \"büyük birleşik teorisini\" gizemli bir kişi çözdü: Levent Alpöge olabilir",
-   "link": "https://www.donanimhaber.com/matematigin-buyuk-birlesik-teorisini-gizemli-bir-kisi-cozdu--214853",
-   "kaynak": "DonanımHaber",
-   "dil": "tr",
-   "tarih": "2026-12-30T19:05:00+00:00",
-   "ozet": "Yapay zeka desteğiyle hazırlandığı düşünülen 18 milyon satırlık matematiksel ispat, Langlands Programı'nın çözülmüş olabileceğini gösteriyor. Arkasında Levent Alpöge olabilir.",
-   "gorsel": "https://www.donanimhaber.com/images/images/haber/214853/1200x675matematigin-buyuk-birlesik-teorisini-gizemli-bir-kisi-cozdu.jpg"
-  },
-  {
-   "baslik": "Badminton dünya şampiyonu, Çinli robota 21-4 mağlup oldu",
-   "link": "https://www.donanimhaber.com/badminton-dunya-sampiyonu-cinli-robota-maglup-oldu--214848",
-   "kaynak": "DonanımHaber",
-   "dil": "tr",
-   "tarih": "2026-12-30T18:40:00+00:00",
-   "ozet": "Badminton dünya şampiyonu Shi Yuqi, Çin'de geliştirilen yapay zekâ kontrollü bir robota karşı ilk seti 21-4 kaybetti. Ancak karşılaşmanın devamında robotun bazı sınırlamalarını keşfetti.",
-   "gorsel": "https://www.donanimhaber.com/images/images/haber/214848/1200x675badminton-dunya-sampiyonu-cinli-robota-maglup-oldu.jpg"
-  },
-  {
-   "baslik": "Meta'nın yapay zeka şefinden olay sözler: “İnsanlar çok aptal”",
-   "link": "https://www.donanimhaber.com/meta-nin-yapay-zeka-sefinden-olay-sozler-insanlar-cok-aptal--214849",
-   "kaynak": "DonanımHaber",
-   "dil": "tr",
-   "tarih": "2026-12-30T17:50:00+00:00",
-   "ozet": "Meta'nın yapay zeka şefi Alexandr Wang, özel bir toplantıda insanları \"çok aptal\" olarak nitelendirerek yapay zekanın şirket kurma ve para kazanma konusunda insanları geride bırakacağını savundu.",
-   "gorsel": "https://www.donanimhaber.com/images/images/haber/214849/1200x675meta-nin-yapay-zeka-sefinden-olay-sozler-insanlar-cok-aptal.jpg"
-  },
-  {
-   "baslik": "1X, insansı robotu NEO’yu evlere teslim etmeye başladı",
-   "link": "https://www.donanimhaber.com/1x-insansi-robotu-neo-yu-evlere-teslim-etmeye-basladi--214862",
-   "kaynak": "DonanımHaber",
-   "dil": "tr",
-   "tarih": "2026-12-30T17:00:00+00:00",
-   "ozet": "1X'in insansı robotu NEO, ilk kullanıcılarına teslim edilmeye başlandı. Şimdilik sınırlı bir grupla yürütülen dağıtım sürecinin ardından robotun daha geniş kitlelere ulaştırılması planlanıyor.",
-   "gorsel": "https://www.donanimhaber.com/images/images/haber/214862/1200x6751x-insansi-robotu-neo-yu-evlere-teslim-etmeye-basladi.jpg"
-  },
-  {
-   "baslik": "İnsan gibi kaykay yapan bu robot, bunu gözleri olmadan başarıyor",
-   "link": "https://www.donanimhaber.com/insan-gibi-kaykay-yapan-robot-bunu-gozleri-olmadan-basariyor--214857",
-   "kaynak": "DonanımHaber",
-   "dil": "tr",
-   "tarih": "2026-12-30T15:20:00+00:00",
-   "ozet": "Kameraya veya özel dokunma sensörlerine ihtiyaç duymayan insansı robot, kaykaya çıkmayı, üzerinde dengede durmayı ve çeşitli akrobatik hareketler yapmayı öğrendi.",
-   "gorsel": "https://www.donanimhaber.com/images/images/haber/214857/1200x675insan-gibi-kaykay-yapan-robot-bunu-gozleri-olmadan-basariyor.jpg"
   },
   {
    "baslik": "Samsung, Apple’a Mobil RAM Fiyatlarında Yüzde 30 Zam Yaptı",
@@ -830,17 +830,6 @@
    "ceviri": true
   },
   {
-   "baslik": "Amazon S3'ten Hugging Face Buckets'a petabayt ölçeğinde akışlı kopyalama",
-   "link": "https://huggingface.co/blog/hf-s3ream",
-   "kaynak": "Hugging Face",
-   "dil": "en",
-   "tarih": "2026-12-11T00:00:00+00:00",
-   "ozet": "",
-   "gorsel": "",
-   "orijinal": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-   "ceviri": true
-  },
-  {
    "baslik": "SynthID Detector'a yeni güncellemeler",
    "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
    "kaynak": "Google Blog",
@@ -865,11 +854,18 @@
  ],
  "videolar": [
   {
+   "id": "mj1jH7aAgXU",
+   "baslik": "600 Liraya Yapay Zekâ Eğittik: Peki Türkiye'nin ChatGPT'si Kaça Mal Olur?",
+   "kanal": "Sıfırdan Ai Türkiye",
+   "tarih": "2026-12-31T17:34:41+00:00",
+   "ozet": "Türkiye kendi ChatGPT'sini yapmak istese, kaça mal olur? Bu videoda o faturayı kalem kalem yazıyoruz: önce kendi eğittiğimiz modelin 600 liralık faturası, sonra Amerika'nın…"
+  },
+  {
    "id": "xGcmDNNU07Q",
    "baslik": "2026 Bilim İçin Çılgın Bir Yıl Oldu!",
    "kanal": "Evrim Ağacı",
    "tarih": "2026-12-31T15:30:35+00:00",
-   "ozet": "✅ Abacus AI'ın Geliştirdiği ChatLLM ile tüm yapay zekâ modelleri tek yerde: ihttps://chatllm.abacus.ai/evm ❤️ Bu videolar tamamen izleyicilerimizin desteğiyle çekiliyor…"
+   "ozet": "✅ Abacus AI'ın Geliştirdiği ChatLLM ile tüm yapay zekâ modelleri tek yerde: https://chatllm.abacus.ai/evm ❤️ Bu videolar tamamen izleyicilerimizin desteğiyle çekiliyor…"
   },
   {
    "id": "mR9c7zNxEmg",
@@ -1213,13 +1209,6 @@
    "kanal": "Umut İlhan ile Sonraki Adım",
    "tarih": "2026-12-13T15:09:17+00:00",
    "ozet": "🎮 Zio Racers’ı oyna → https://kayraai.com/zio-racers-chatgpt-v2-9d3f6a81/ 🔔 Yeni yapay zekâ modellerini gerçek projelerde denediğim videoları kaçırmamak için Sonraki Adım’a abone…"
-  },
-  {
-   "id": "1y0wQaJFLk4",
-   "baslik": "Sıfırdan Yazdığımız Yapay Zekâ İlk Türkçe Cümlesini Kurdu! | 10 Videoda ChatGPT #9",
-   "kanal": "Sıfırdan Ai Türkiye",
-   "tarih": "2026-12-13T10:54:32+00:00",
-   "ozet": "Kendi GPT'mizi sıfırdan, satır satır yazıyoruz. 9. bölümde sekiz bölümdür topladığımız parçaları birleştiriyoruz: dikkat, ileri besleme, LayerNorm ve kısa yollardan bir…"
   },
   {
    "id": "z1TnNgNAjYg",

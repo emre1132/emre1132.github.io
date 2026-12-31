@@ -79,10 +79,6 @@
   "baslik": "Diffusers.js tanıtıldı: Tarayıcınızda yerel görüntü, video ve müzik üretimi",
   "ozet": ""
  },
- "https://huggingface.co/blog/hf-s3ream": {
-  "baslik": "Amazon S3'ten Hugging Face Buckets'a petabayt ölçeğinde akışlı kopyalama",
-  "ozet": ""
- },
  "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security": {
   "baslik": "Hugging Face not serisi",
   "ozet": ""
