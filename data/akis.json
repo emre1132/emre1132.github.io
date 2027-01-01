@@ -1,6 +1,42 @@
 {
- "guncellendi": "2027-01-01T17:27:46+00:00",
+ "guncellendi": "2027-01-01T23:41:14+00:00",
  "haberler": [
+  {
+   "baslik": "Claude sohbet başlıkları dış şirkete gönderildi",
+   "link": "https://shiftdelete.net/claude-sohbet-basliklari-sift",
+   "kaynak": "ShiftDelete",
+   "dil": "tr",
+   "tarih": "2027-01-01T20:44:09+00:00",
+   "ozet": "Anthropic'e göre web ve masaüstü uygulamasındaki proje ve artifact başlıkları da paylaşıldı, bazı durumlarda mobil konum bilgisi de gitti. Sohbetlerin tam içeriği ise aktarılmadı.",
+   "gorsel": "https://ares.shiftdelete.net/static/img/content/27-01/01/claude-sift-sohbet-basliklari-kapak-0101.jpg"
+  },
+  {
+   "baslik": "Bellek krizine rağmen yapay zekâ bilgisayarlarının sayısı artıyor",
+   "link": "https://www.donanimhaber.com/yapay-zek-bilgisayarlarin-artis--214914",
+   "kaynak": "DonanımHaber",
+   "dil": "tr",
+   "tarih": "2027-01-01T18:30:00+00:00",
+   "ozet": "Önce Chuwi markası şimdi de Geekom markası yerel olarak büyük dil modeli çalıştırmak isteyenler için 192GB RAM bellekli mini iş istasyonları geliştiriyor.",
+   "gorsel": "https://www.donanimhaber.com/images/images/haber/214914/1200x675yapay-zek-bilgisayarlarin-artis.jpg"
+  },
+  {
+   "baslik": "Halılı evler için robot süpürge seçimi: Emiş, fırça ve halı algılama neden önemli?",
+   "link": "https://www.donanimhaber.com/hali-icin-en-iyi-robot-supurge-hangisi-iste-onemli-ozellikler--214811",
+   "kaynak": "DonanımHaber",
+   "dil": "tr",
+   "tarih": "2027-01-01T18:00:00+00:00",
+   "ozet": "Robot süpürgeler halıyı iyi temizler ancak doğru modeli seçmek önemli. Peki, halı saçağına, püskülüne takılır mı derdi olmadan halı temizleme özelliği olan en iyi robot süpürge hangisi?",
+   "gorsel": "https://www.donanimhaber.com/images/images/haber/214811/1200x675hali-icin-en-iyi-robot-supurge-hangisi-iste-onemli-ozellikler.jpg"
+  },
+  {
+   "baslik": "Jeotermal enerji 2027'de elektrik şebekesini değiştirmeye hazırlanıyor",
+   "link": "https://www.donanimhaber.com/jeotermal-enerji-2027-de-sebekeleri-degistirmeye-hazirlaniyor--214915",
+   "kaynak": "DonanımHaber",
+   "dil": "tr",
+   "tarih": "2027-01-01T17:30:00+00:00",
+   "ozet": "Jeotermal enerji, derin sondaj ve yeni nesil teknolojilerle büyük bir dönüşüme hazırlanıyor. Yapay zeka veri merkezlerinin artan elektrik ihtiyacı, 2027'de sektöre ivme kazandırabilir.",
+   "gorsel": "https://www.donanimhaber.com/images/images/haber/214915/1200x675jeotermal-enerji-2027-de-sebekeleri-degistirmeye-hazirlaniyor.jpg"
+  },
   {
    "baslik": "OpenAI, Einstein evrenini sarsabilir: Kara delikler her şeyi gizleyemiyor mu?",
    "link": "https://www.donanimhaber.com/openai-einstein-fiziginde-57-yillik-varsayimi-curutmus-olabilir--214917",
@@ -182,24 +218,6 @@
    "gorsel": "https://www.donanimhaber.com/images/images/haber/214879/1200x675sony-playstation-kullanici-verileriyle-yapay-zekasini-egitti.jpg"
   },
   {
-   "baslik": "Tencent, Hy-World 3'ü tanıttı: Yapay zekâ ile 3D dünyalar oluşturmak artık daha kolay",
-   "link": "https://www.donanimhaber.com/tencent-hy-world-3-yapay-zeka-ile-3d-dunyalar-olusturuyor--214875",
-   "kaynak": "DonanımHaber",
-   "dil": "tr",
-   "tarih": "2026-12-31T10:56:00+00:00",
-   "ozet": "Tencent'in yeni yapay zekâsı Hy-World 3, metin ve görsellerden üç boyutlu dünyalar oluşturabiliyor. Üstelik kullanıcılar bu dünyaların içindeki nesneleri sonradan değiştirmesine de olanak tanıyor.",
-   "gorsel": "https://www.donanimhaber.com/images/images/haber/214875/1200x675tencent-hy-world-3-yapay-zeka-ile-3d-dunyalar-olusturuyor.jpg"
-  },
-  {
-   "baslik": "Google Gemini için çevrimdışı yapay zekâ özelliği geliyor!",
-   "link": "https://www.donanimhaber.com/gemini-internet-baglantisi-olmadan-da-calisabilecek--214874",
-   "kaynak": "DonanımHaber",
-   "dil": "tr",
-   "tarih": "2026-12-31T10:35:00+00:00",
-   "ozet": "Google, Gemini için çevrimdışı sohbet özelliği üzerinde çalışıyor. Gemma 4 modelini telefona indirerek internet bağlantısı olmadan yapay zekâ ile konuşmak mümkün olabilir.",
-   "gorsel": "https://www.donanimhaber.com/images/images/haber/214874/1200x675gemini-internet-baglantisi-olmadan-da-calisabilecek.jpg"
-  },
-  {
    "baslik": "Alibaba, aynı görsel üzerinde 100'den fazla düzenleme yapabilen yapay zeka modeli Qwen-Image-3.5'ı tanıttı",
    "link": "https://webrazzi.com/2026/12/31/alibaba-ayni-gorsel-uzerinde-100den-fazla-duzenleme-yapabilen-yapay-zeka-modeli-qwen-image-35i-tanitti/",
    "kaynak": "Webrazzi",
@@ -225,15 +243,6 @@
    "tarih": "2026-12-31T10:13:43+00:00",
    "ozet": "Xiaomi, robotların yeni ortamlarda ek eğitime gerek duymadan çalışmasını hedefleyen Xiaomi-Robotics-2'yi tanıttı. Fabrikadaki 20 saatlik sınav, genel amaçlı bu yapay zekâ modelinin iddiasını rakamlara döküyor.",
    "gorsel": "https://imgrosetta.webtekno.com/file/705331/705331-640xauto.jpg"
-  },
-  {
-   "baslik": "SpaceX, Grok'u eğitmek için Claude'u mu kullandı? Musk'tan açıklama",
-   "link": "https://www.donanimhaber.com/spacex-grok-u-egitmek-icin-claude-u-mu-kullandi-musk-yalanladi--214872",
-   "kaynak": "DonanımHaber",
-   "dil": "tr",
-   "tarih": "2026-12-31T09:32:14+00:00",
-   "ozet": "Elon Musk, SpaceX'in Claude modellerini kullanarak Grok'u eğittiği iddiasını reddetti. Anthropic'e erişimi kendisinin kestiğini açıklayan Musk, krizin \"kirli verilerden\" kaynaklandığını söyledi.",
-   "gorsel": "https://www.donanimhaber.com/images/images/haber/214872/1200x675spacex-grok-u-egitmek-icin-claude-u-mu-kullandi-musk-yalanladi.jpg"
   },
   {
    "baslik": "SpaceX'in Grok'u eğitmek için gizlice Claude'u kullandığı ortaya çıktı",
@@ -816,6 +825,20 @@
  ],
  "videolar": [
   {
+   "id": "cPapWqMRUg0",
+   "baslik": "QWEN4-35B GERÇEKTEN İŞ YAPABİLİYOR MU? Claude Opus Planladı, Yerel Model Yazdı: 130 Görev Tam Ölçüm",
+   "kanal": "Murat Karakaya Akademi",
+   "tarih": "2027-01-01T19:04:11+00:00",
+   "ozet": "Kanalımıza destek olmak ve tüm ayrıcalıklardan yararlanmak için Kanala Katılınız / Üye Olunuz: https://www.youtube.com/channel/UCrCxCxTFL2ytaDrDYrN4_eA/join Colab Notebook linki…"
+  },
+  {
+   "id": "U_JG3TTJwp8",
+   "baslik": "Platformumun Tanıtımı/ Ücretsiz Yapay Zeka Atölyelerine Şimdiden Hoşgeldiniz..",
+   "kanal": "Enes Özcan ile Yapay Zeka",
+   "tarih": "2027-01-01T17:45:49+00:00",
+   "ozet": "Bir dakikada size evi gezdirebiliyorum. Ama o salonu nasıl yaptığımı, hangi görselleri kullandığımı ve ilk denemede nerede takıldığımı anlatmaya pek vakit kalmıyor. 😊 O yüzden bu…"
+  },
+  {
    "id": "sv9jSkXml7U",
    "baslik": "Claude Opus 5.6’ya Unreal Engine’de 2 Oyun Yaptırdım!",
    "kanal": "Enes Özcan ile Yapay Zeka",
@@ -1075,13 +1098,6 @@
    "ozet": "https://www.topview.ai/?via=umut #Reklam · Topview iş birliği | Bir marka aynı Instagram reklamını neden 56 gün boyunca yayında tutar? Meta Reklam Kütüphanesi'nde bulduğum bu…"
   },
   {
-   "id": "qydkY7ileQI",
-   "baslik": "Opus 5.6 vs GPT-6.3 Astra! Hangisi Daha İyi?",
-   "kanal": "Enes Özcan ile Yapay Zeka",
-   "tarih": "2026-12-23T14:30:00+00:00",
-   "ozet": "🔥 Muse Video 2, tüm Higgsfield planlarında 7 gün boyunca ücretsiz ve sınırsız! 👉 https://higgsfield.ai/ab/mwpota Reklam • Bu video Higgsfield sponsorluğunda hazırlandı. Yalnızca…"
-  },
-  {
    "id": "RYzqTxEVEr8",
    "baslik": "Sıfırdan LLM Post-Training: SFT, LoRA, DPO ve GRPO (Saf PyTorch · 214M Türkçe Model)",
    "kanal": "Sıfırdan Ai Türkiye",
@@ -1227,13 +1243,6 @@
    "kanal": "Umut İlhan ile Sonraki Adım",
    "tarih": "2026-12-09T14:48:39+00:00",
    "ozet": "Sürekli yeni bir modelin çıktığı bu dönemde gerçekten her yapay zeka aracını takip etmek zorunda mısın? Claude, ChatGPT, Google Gemini ve Grok Bot arasında senin işini hangisi…"
-  },
-  {
-   "id": "vT7YA3Si41s",
-   "baslik": "Yapay zekânın asıl getirisi: Otomasyon | AI Gündem #2",
-   "kanal": "Tarık Buğra Yeter",
-   "tarih": "2026-12-08T20:17:15+00:00",
-   "ozet": "Claude'la web sitesi yapmak, içerik üretmek artık bilinen işler. Yeni trend otomasyon: Görüntü işleme ile bir mağazada ziyaretçi davranışını analiz etmekten fatura okumaya kadar…"
   }
  ]
 }
