@@ -1,14 +1,95 @@
 {
- "guncellendi": "2027-01-01T23:41:14+00:00",
+ "guncellendi": "2027-01-02T16:18:51+00:00",
  "haberler": [
   {
-   "baslik": "Claude sohbet başlıkları dış şirkete gönderildi",
+   "baslik": "Anthropic, kullanıcı bilgilerini “istemeden” paylaştığını açıkladı",
+   "link": "https://www.donanimhaber.com/anthropic-kullanici-bilgilerini-istemeden-paylastigini-acikladi--214938",
+   "kaynak": "DonanımHaber",
+   "dil": "tr",
+   "tarih": "2027-01-02T15:30:00+00:00",
+   "ozet": "Anthropic, Claude kullanıcılarının sohbet, proje ve içerik başlıklarını iki yılı aşkın süre Sift'e gönderdiğini kabul etti. Bazı mobil kullanıcıların konum verilerinin de paylaşıldığı ortaya çıktı.",
+   "gorsel": "https://www.donanimhaber.com/images/images/haber/214938/1200x675anthropic-kullanici-bilgilerini-istemeden-paylastigini-acikladi.jpg"
+  },
+  {
+   "baslik": "Uzayda dev yapay zeka ağı kuruluyor: 88 bin uyduya onay",
+   "link": "https://www.donanimhaber.com/uzayda-dev-yapay-zeka-agi-kuruluyor-88-bin-uyduya-onay--214950",
+   "kaynak": "DonanımHaber",
+   "dil": "tr",
+   "tarih": "2027-01-02T15:00:00+00:00",
+   "ozet": "Federal İletişim Komisyonu, Starcloud'un yapay zeka veri merkezleri kurmak amacıyla alçak Dünya yörüngesine 88 bin uydu yerleştirmesine onay verdi. İşte yeni kararın ayrıntıları:",
+   "gorsel": "https://www.donanimhaber.com/images/images/haber/214950/1200x675uzayda-dev-yapay-zeka-agi-kuruluyor-88-bin-uyduya-onay.jpg"
+  },
+  {
+   "baslik": "Grok 5 artık Ultra abonelerine açılıyor",
+   "link": "https://shiftdelete.net/grok-5-ultra-abonelik",
+   "kaynak": "ShiftDelete",
+   "dil": "tr",
+   "tarih": "2027-01-02T14:34:51+00:00",
+   "ozet": "Beta başvurusu beklemeden yeni modeli kullanmak isteyenler için en pahalı abonelik devreye girdi. Erişim hesaplara kademeli olarak ekleniyor.",
+   "gorsel": "https://ares.shiftdelete.net/static/sdnweb-rehber/2026/11/grok-imagine-kapandi-kapak-1711.webp"
+  },
+  {
+   "baslik": "Yapay zekâ destekli siber saldırılar dört ayda 91 kat arttı",
+   "link": "https://www.donanimhaber.com/yapay-zek-destekli-siber-saldirilar-dort-ayda-91-kat-artti--214943",
+   "kaynak": "DonanımHaber",
+   "dil": "tr",
+   "tarih": "2027-01-02T10:00:00+00:00",
+   "ozet": "Temmuz-Kasım 2026 döneminde yapay zekâ destekli siber saldırılar 91 kat arttı. Siber güvenlik şirketleri artan iş yükü ve personel eksikliğiyle mücadele ediyor.",
+   "gorsel": "https://www.donanimhaber.com/images/images/haber/214943/1200x675yapay-zek-destekli-siber-saldirilar-dort-ayda-91-kat-artti.jpg"
+  },
+  {
+   "baslik": "Tesla Optimus Gen 3 robotları futbol maçı yaptı",
+   "link": "https://shiftdelete.net/tesla-optimus-gen-3-futbol-videosu",
+   "kaynak": "ShiftDelete",
+   "dil": "tr",
+   "tarih": "2027-01-02T08:07:39+00:00",
+   "ozet": "Yeni nesil insansı robot ilk kez görüntülendi. Tesla'ya göre robotlar uzaktan kumanda olmadan yalnızca kendi kameralarıyla oynuyor, videoda kanepe taşıma ve raf düzenleme gibi görevler de var.",
+   "gorsel": "https://ares.shiftdelete.net/static/img/content/27-01/01/optimus-gen-3-futbol-kapak-0101.jpg"
+  },
+  {
+   "baslik": "Jeff Geerling, Nvidia ve AMD’nin masaüstü ekran kartlarının ARM tabanlı Mac’lere bağlanmasına olanak tanıyan “Windfall” isimli bir sürücü yayınladı",
+   "link": "https://www.log.com.tr/jeff-geerling-nvidia-ve-amdnin-masaustu-ekran-kartlarinin-arm-tabanli-maclere-baglanmasina-olanak-taniyan-windfall-isimli-bir-surucu-yayinladi/",
+   "kaynak": "LOG",
+   "dil": "tr",
+   "tarih": "2027-01-02T07:51:53+00:00",
+   "ozet": "YouTuber Jeff Geerling, Nvidia ve AMD’nin masaüstü ekran kartlarının ARM tabanlı Mac’lere bağlanmasına olanak tanıyan, Claude ile geliştirilen “Windfall” isimli bir sürücü yayınladı. Burada harici ekran kartları…",
+   "gorsel": "https://www.log.com.tr/wp-content/uploads/2027/01/2027-01-02_10-33-10_TTfPZ-660x371.jpg"
+  },
+  {
+   "baslik": "Xbox CEO’su Asha Sharma’dan oyun dünyasının yapay zeka destekli geleceğine yönelik açıklama",
+   "link": "https://www.log.com.tr/xbox-ceosu-asha-sharmadan-oyun-dunyasinin-yapay-zeka-destekli-gelecegine-yonelik-aciklama/",
+   "kaynak": "LOG",
+   "dil": "tr",
+   "tarih": "2027-01-02T07:29:22+00:00",
+   "ozet": "Xbox CEO’su Asha Sharma, kişisel X hesabından oyun dünyasının yapay zeka destekli geleceğine yönelik olarak uzun bir açıklama paylaştı. “Aralık ayında, 2026 öncesinde geliştirilen tüm oyunlardan daha fazla oyun…",
+   "gorsel": "https://www.log.com.tr/wp-content/uploads/2027/01/2027-01-02_10-24-15_T7Hai-660x371.jpg"
+  },
+  {
+   "baslik": "Anthropic, Claude sohbet başlıklarını ve bazı kullanıcıların konum verilerini yanlışlıkla üçüncü parti bir şirketle paylaştığını açıkladı",
+   "link": "https://www.log.com.tr/anthropic-claude-sohbet-basliklarini-ve-bazi-kullanicilarin-konum-verilerini-yanlislikla-ucuncu-parti-bir-sirketle-paylastigini-acikladi/",
+   "kaynak": "LOG",
+   "dil": "tr",
+   "tarih": "2027-01-02T07:16:13+00:00",
+   "ozet": "Anthropic, Claude kullanıcılarının sohbet, proje ve Artifact başlıklarını sahte hesap ve dolandırıcılık tespiti için destek aldığı şirket Sift’e yanlışlıkla gönderdiğini açıkladı. Başlıklar, Claude’un web sürümü ve…",
+   "gorsel": "https://www.log.com.tr/wp-content/uploads/2026/09/anthropic-cinli-yapay-zeka-sirketleri-icin-sasirtici-bilgiler-paylasti-660x371.jpg"
+  },
+  {
+   "baslik": "OpenAI, Codex’teki hata nedeniyle analiz kapalıyken bile yerel kod değişikliklerinin sunucularına yüklendiğini doğruladı",
+   "link": "https://www.log.com.tr/openai-codexteki-hata-nedeniyle-analiz-kapaliyken-bile-yerel-kod-degisikliklerinin-sunucularina-yuklendigini-dogruladi/",
+   "kaynak": "LOG",
+   "dil": "tr",
+   "tarih": "2027-01-02T07:00:08+00:00",
+   "ozet": "OpenAI, Codex masaüstü uygulamasındaki bir hata nedeniyle yaklaşık yedi ay boyunca yerel kod değişikliklerinin şirketin sunucularına yüklendiğini doğruladı. Değişikliklerin analiz amaçlı veri toplama devre dışı…",
+   "gorsel": "https://www.log.com.tr/wp-content/uploads/2026/03/openai-promptfooyu-satin-aliyor-660x371.jpg"
+  },
+  {
+   "baslik": "Claude sohbetleri başka şirkete gönderildi! Ortalık karıştı!",
    "link": "https://shiftdelete.net/claude-sohbet-basliklari-sift",
    "kaynak": "ShiftDelete",
    "dil": "tr",
    "tarih": "2027-01-01T20:44:09+00:00",
    "ozet": "Anthropic'e göre web ve masaüstü uygulamasındaki proje ve artifact başlıkları da paylaşıldı, bazı durumlarda mobil konum bilgisi de gitti. Sohbetlerin tam içeriği ise aktarılmadı.",
-   "gorsel": "https://ares.shiftdelete.net/static/img/content/27-01/01/claude-sift-sohbet-basliklari-kapak-0101.jpg"
+   "gorsel": "https://ares.shiftdelete.net/2026/08/yapay-zeka-karsilastirmasi-claude-rakiplerini-geride-birakti-2.webp"
   },
   {
    "baslik": "Bellek krizine rağmen yapay zekâ bilgisayarlarının sayısı artıyor",
@@ -101,15 +182,6 @@
    "gorsel": "https://ares.shiftdelete.net/static/sdnweb-rehber/2026/11/grok-imagine-kapandi-kapak-1711.webp"
   },
   {
-   "baslik": "Anthropic, “Umber Finch” skandalı nedeniyle dava edildi",
-   "link": "https://www.log.com.tr/anthropic-umber-finch-skandali-nedeniyle-dava-edildi/",
-   "kaynak": "LOG",
-   "dil": "tr",
-   "tarih": "2027-01-01T08:31:06+00:00",
-   "ozet": "Anthropic, geçtiğimiz hafta Claude’un masaüstü uygulamasındaki “Umber Finch” isimli cihaz inceleme modülü nedeniyle kullanıcıların büyük tepkisiyle karşılaşmıştı. Daha sonra doğrulanan bu modül hakkında şirketten…",
-   "gorsel": "https://www.log.com.tr/wp-content/uploads/2026/09/anthropic-cinli-yapay-zeka-sirketleri-icin-sasirtici-bilgiler-paylasti-660x371.jpg"
-  },
-  {
    "baslik": "Gemini Live, Android telefonlarda uygulamaları doğrudan kontrol edebilecek",
    "link": "https://www.donanimhaber.com/gemini-live-a-gercek-zamanli-ekran-kontrolu-ozelligi-geliyor--214906",
    "kaynak": "DonanımHaber",
@@ -164,24 +236,6 @@
    "gorsel": "https://www.donanimhaber.com/images/images/haber/214892/1200x675epic-games-ceo-su-yapay-zeka-oyunlar-icin-yeni-alternatif.jpg"
   },
   {
-   "baslik": "FBI, Gemini yapay zeka modellerine yönelik siber saldırıya el attı",
-   "link": "https://www.donanimhaber.com/fbi-gemini-yapay-zekalarina-yonelik-siber-saldiriya-el-atti--214883",
-   "kaynak": "DonanımHaber",
-   "dil": "tr",
-   "tarih": "2026-12-31T16:29:00+00:00",
-   "ozet": "FBI, Google'ın iki Gemini yapay zeka modelinin kaynak kodlarının çalındığı siber saldırıyı soruşturuyor. Saldırganların ele geçirdiği verilerin kapsamı henüz bilinmiyor.",
-   "gorsel": "https://www.donanimhaber.com/images/images/haber/214883/1200x675fbi-gemini-yapay-zekalarina-yonelik-siber-saldiriya-el-atti.jpg"
-  },
-  {
-   "baslik": "Yapay zeka çipleri o kadar ısınıyor ki bu özel soğutma gerekiyor: LiquidJet",
-   "link": "https://www.donanimhaber.com/yapay-zeka-cipleri-o-kadar-isiniyor-ki-ozel-sogutma-gerekiyor--214903",
-   "kaynak": "DonanımHaber",
-   "dil": "tr",
-   "tarih": "2026-12-31T16:08:00+00:00",
-   "ozet": "Broadcom'un 3.000W'ın üzerinde güç tüketen yeni nesil yapay zeka çipleri için özel sıvı soğutma geliştirildi. Teknolojinin watt başına performansı yüzde 25'e kadar artırabileceği belirtiliyor.",
-   "gorsel": "https://www.donanimhaber.com/images/images/haber/214903/1200x675yapay-zeka-cipleri-o-kadar-isiniyor-ki-ozel-sogutma-gerekiyor.jpg"
-  },
-  {
    "baslik": "Yüz Felcini Ses Dalgalarıyla Ölçen Akıllı Gözlük Geliştirildi",
    "link": "https://www.webtekno.com/yuz-felci-takibi-yapan-yapay-zekali-akilli-gozluk-h231649.html",
    "kaynak": "Webtekno",
@@ -207,15 +261,6 @@
    "tarih": "2026-12-31T12:57:29+00:00",
    "ozet": "Google'ın Gemini kodları çalınırken, Anthropic'in de benzer saldırıyla karşı karşıya kaldığı ortaya çıktı.",
    "gorsel": "https://imgrosetta.webtekno.com/file/705730/705730-640xauto.jpg"
-  },
-  {
-   "baslik": "Sony, aylardır PlayStation kullanıcılarının verileriyle yapay zekasını eğitiyor",
-   "link": "https://www.donanimhaber.com/sony-playstation-kullanici-verileriyle-yapay-zekasini-egitti--214879",
-   "kaynak": "DonanımHaber",
-   "dil": "tr",
-   "tarih": "2026-12-31T11:17:00+00:00",
-   "ozet": "Sony, eylülde yürürlüğe giren gizlilik politikasıyla PlayStation kullanıcılarının kişisel verilerini yapay zeka eğitimi için kullanmaya başladı. Değişiklik aylar sonra kullanıcılara bildirildi.",
-   "gorsel": "https://www.donanimhaber.com/images/images/haber/214879/1200x675sony-playstation-kullanici-verileriyle-yapay-zekasini-egitti.jpg"
   },
   {
    "baslik": "Alibaba, aynı görsel üzerinde 100'den fazla düzenleme yapabilen yapay zeka modeli Qwen-Image-3.5'ı tanıttı",
@@ -270,42 +315,6 @@
    "tarih": "2026-12-31T07:20:36+00:00",
    "ozet": "Claude Desktop’ta ortaya çıkan Umber Finch modülü, Anthropic’i ABD’de toplu dava başvurusuyla karşı karşıya bıraktı.",
    "gorsel": "https://imgrosetta.webtekno.com/file/705301/705301-640xauto.jpg"
-  },
-  {
-   "baslik": "Samsung, Apple’a Mobil RAM Fiyatlarında Yüzde 30 Zam Yaptı",
-   "link": "https://www.webtekno.com/samsung-apple-mobil-ram-yuzde-30-zam-h231485.html",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-30T15:08:12+00:00",
-   "ozet": "Yapay zekâ rüzgarı akıllı telefon dünyasında parça krizini büyütürken yeni sektör raporları, Samsung’un Apple’a sattığı mobil RAM fiyatlarında sert bir artışa gittiğini gösteriyor.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/705277/705277-640xauto.jpg"
-  },
-  {
-   "baslik": "GM’den Araba Hırsızlarını Karakola Götüren Yapay Zekâ Sistemi",
-   "link": "https://www.webtekno.com/gm-araba-hirsizlarini-karakola-goturen-yapay-zeka-sistemi-h231490.html",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-30T15:06:04+00:00",
-   "ozet": "General Motors'un yeni patenti, araç gasbı girişimlerini sensörlerle tespit edip şüphelileri en yakın polis karakoluna götürebiliyor.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/705280/705280-640xauto.jpg"
-  },
-  {
-   "baslik": "OpenAI Başkanı Özellikle Bir Mesleği İşaret Etti: ‘’Yapay Zeka İşinizi Elinizden Alabilir’'",
-   "link": "https://www.webtekno.com/bret-taylor-yapay-zeka-satis-gelistirme-h231475.html",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-30T14:36:11+00:00",
-   "ozet": "OpenAI yönetim kurulu başkanı Bret Taylor, katıldığı bir podcast'te yapay zekânın özellikle bir mesleği dönüştürebileceğine dikkat çekti.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/705268/705268-640xauto.jpg"
-  },
-  {
-   "baslik": "GPS Olmadan Yolunu Bulan Robotlar Geliştirildi: Peki Bunu Nasıl Yapıyorlar?",
-   "link": "https://www.webtekno.com/gps-olmadan-yolunu-bulan-robotlar-gelistirildi-h231463.html",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-30T14:35:33+00:00",
-   "ozet": "MIT mühendislerinin geliştirdiği Meridian, robotun yerden gördüklerini havadan çekilmiş görüntülerle eşleştiriyor. Sistem, uydu fotoğrafı farklı bir mevsime ait olduğunda da konumu bulabildi.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/705227/705227-640xauto.jpg"
   },
   {
    "baslik": "Microsoft AI CEO'su Mustafa Süleyman'ın 2027 yılına ilişkin 15 yapay zeka öngörüsü",
@@ -825,11 +834,25 @@
  ],
  "videolar": [
   {
+   "id": "LWwvRpPse4E",
+   "baslik": "İşini Yapay Zekaya Öğretsen Patrona Söyler miydin?",
+   "kanal": "Umut İlhan ile Sonraki Adım",
+   "tarih": "2027-01-02T10:03:19+00:00",
+   "ozet": "İşini yapay zekayla hızlandırdın. Patronuna anlatır mısın? Betül Üsküdar anlattı. Ürün yöneticisi olarak çalışırken Figma’daki tasarımlara bakıp ekibe görev yazan bir sistem…"
+  },
+  {
    "id": "cPapWqMRUg0",
    "baslik": "QWEN4-35B GERÇEKTEN İŞ YAPABİLİYOR MU? Claude Opus Planladı, Yerel Model Yazdı: 130 Görev Tam Ölçüm",
    "kanal": "Murat Karakaya Akademi",
-   "tarih": "2027-01-01T19:04:11+00:00",
+   "tarih": "2027-01-02T09:26:42+00:00",
    "ozet": "Kanalımıza destek olmak ve tüm ayrıcalıklardan yararlanmak için Kanala Katılınız / Üye Olunuz: https://www.youtube.com/channel/UCrCxCxTFL2ytaDrDYrN4_eA/join Colab Notebook linki…"
+  },
+  {
+   "id": "0Sk1XPoHRFQ",
+   "baslik": "Yapay zekâ kendi ürettiği sahte fotoğrafı tespit edebiliyor mu?",
+   "kanal": "ShiftDelete.Net",
+   "tarih": "2027-01-02T09:00:07+00:00",
+   "ozet": "Biri gerçek kamerayla çekilmiş, diğeri ise yapay zekâyla üretilmiş iki fotoğrafı 4 farklı yapay zekâ modeline gösterdik! Peki yapay zekâ kendi ürettiği sahte görseli gerçek…"
   },
   {
    "id": "U_JG3TTJwp8",
@@ -847,7 +870,7 @@
   },
   {
    "id": "73NbbwJ7E0k",
-   "baslik": "Telefonların Yerini Alacak mı? Meta Muse Charm İnceleme!",
+   "baslik": "Meta Muse Charm İnceleme! Telefonların Yerini Alacak mı?",
    "kanal": "ShiftDelete.Net",
    "tarih": "2027-01-01T15:00:06+00:00",
    "ozet": "Bu videomuz da sizlerle Meta'nın yapay zeka ajanlarını fiziksel cihazlara getirdiği yeni ürünü Muse Charm'a göz atacağız! Muse Charm, Meta’nın kişisel yapay zeka ajanı Muse için…"
@@ -1229,20 +1252,6 @@
    "kanal": "Murat Karakaya Akademi",
    "tarih": "2026-12-10T21:22:22+00:00",
    "ozet": "Kanalımıza destek olmak ve tüm ayrıcalıklardan yararlanmak için Kanala Katılınız / Üye Olunuz: https://www.youtube.com/channel/UCrCxCxTFL2ytaDrDYrN4_eA/join Colab Notebook linki…"
-  },
-  {
-   "id": "OVPBMc0P9Hw",
-   "baslik": "Veri Bilimi ve Makine Öğrenmesi Bootcamp | 2. Mentörlük Toplantısı",
-   "kanal": "Türkiye Yapay Zeka Akademisi",
-   "tarih": "2026-12-10T19:50:42+00:00",
-   "ozet": "Veri Bilimi ve Makine Öğrenmesi Bootcamp | 2. Mentörlük Toplantısı"
-  },
-  {
-   "id": "iDHBakdtJys",
-   "baslik": "Bütün Yapay Zekaları Öğrenmene Gerek Yok",
-   "kanal": "Umut İlhan ile Sonraki Adım",
-   "tarih": "2026-12-09T14:48:39+00:00",
-   "ozet": "Sürekli yeni bir modelin çıktığı bu dönemde gerçekten her yapay zeka aracını takip etmek zorunda mısın? Claude, ChatGPT, Google Gemini ve Grok Bot arasında senin işini hangisi…"
   }
  ]
 }
